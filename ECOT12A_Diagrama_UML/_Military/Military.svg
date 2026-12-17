@@ -1,0 +1,1004 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/PR-SVG-20010719/DTD/svg10.dtd">
+<svg width="238cm" height="107cm" viewBox="-666 -411 4757 2129" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <g>
+    <rect style="fill: #ffffff" x="-664.742" y="-389.874" width="4754.51" height="2106.82"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-664.742" y="-389.874" width="4754.51" height="2106.82"/>
+    <rect style="fill: #ffffff" x="-664.742" y="-409.874" width="327.4" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-664.742" y="-409.874" width="327.4" height="20"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-662.742" y="-394.874">br/edu/unifei/ecot12/finalproject/military
+</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="490.5" y="216.092" width="279.5" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="490.5" y="216.092" width="279.5" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="630.25" y="235.092">DepartmentofDefense</text>
+    <rect style="fill: #ffffff" x="490.5" y="244.092" width="279.5" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="490.5" y="244.092" width="279.5" height="36"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="493.5" y="258.092">-budget: float</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="493.5" y="274.092">-boss: String</text>
+    <rect style="fill: #ffffff" x="490.5" y="280.092" width="279.5" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="490.5" y="280.092" width="279.5" height="36"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="493.5" y="294.092">-DepartmentofDefense()</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="493.5" y="310.092">+getInstance(): DepartmentofDefense</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="428.724" y="436.67" width="94.7" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="428.724" y="436.67" width="94.7" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="476.074" y="455.67">Navy</text>
+    <rect style="fill: #ffffff" x="428.724" y="464.67" width="94.7" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="428.724" y="464.67" width="94.7" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="431.724" y="478.67">-quota: int</text>
+    <rect style="fill: #ffffff" x="428.724" y="484.67" width="94.7" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="428.724" y="484.67" width="94.7" height="8"/>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="582.562" y="436.086" width="94.7" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="582.562" y="436.086" width="94.7" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="629.912" y="455.086">AirForce</text>
+    <rect style="fill: #ffffff" x="582.562" y="464.086" width="94.7" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="582.562" y="464.086" width="94.7" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="585.562" y="478.086">-quota: int</text>
+    <rect style="fill: #ffffff" x="582.562" y="484.086" width="94.7" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="582.562" y="484.086" width="94.7" height="8"/>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="750.656" y="437.334" width="94.7" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="750.656" y="437.334" width="94.7" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="798.006" y="456.334">Army</text>
+    <rect style="fill: #ffffff" x="750.656" y="465.334" width="94.7" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="750.656" y="465.334" width="94.7" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="753.656" y="479.334">-quota: int</text>
+    <rect style="fill: #ffffff" x="750.656" y="485.334" width="94.7" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="750.656" y="485.334" width="94.7" height="8"/>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="4.95564" y="622.118" width="148.6" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="4.95564" y="622.118" width="148.6" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="79.2556" y="641.118">Military</text>
+    <rect style="fill: #ffffff" x="4.95564" y="650.118" width="148.6" height="68"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="4.95564" y="650.118" width="148.6" height="68"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="7.95564" y="664.118">-name: String</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="7.95564" y="680.118">-patent: String</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="7.95564" y="696.118">-registration: int</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="7.95564" y="712.118">-entrydate: Date</text>
+    <rect style="fill: #ffffff" x="4.95564" y="718.118" width="148.6" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="4.95564" y="718.118" width="148.6" height="8"/>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="1266" y="290" width="110.1" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1266" y="290" width="110.1" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="1321.05" y="309">Firearm</text>
+    <rect style="fill: #ffffff" x="1266" y="318" width="110.1" height="52"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1266" y="318" width="110.1" height="52"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1269" y="332">-name: String</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1269" y="348">-type: String</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1269" y="364">-ammo: float</text>
+    <rect style="fill: #ffffff" x="1266" y="370" width="110.1" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1266" y="370" width="110.1" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1269" y="384">#Firearm()</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="1427" y="290.352" width="110.1" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1427" y="290.352" width="110.1" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="1482.05" y="309.352">Explosives</text>
+    <rect style="fill: #ffffff" x="1427" y="318.352" width="110.1" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1427" y="318.352" width="110.1" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1430" y="332.352">-type: String</text>
+    <rect style="fill: #ffffff" x="1427" y="338.352" width="110.1" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1427" y="338.352" width="110.1" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1430" y="352.352">#Explosives()</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="1594" y="290" width="247.5" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1594" y="290" width="247.5" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="1717.75" y="309">CommunicationEquipment</text>
+    <rect style="fill: #ffffff" x="1594" y="318" width="247.5" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1594" y="318" width="247.5" height="36"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1597" y="332">-type: String</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1597" y="348">-distance: float</text>
+    <rect style="fill: #ffffff" x="1594" y="354" width="247.5" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1594" y="354" width="247.5" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1597" y="368">#CommunicationEquipment()</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="1939" y="289.622" width="133.2" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1939" y="289.622" width="133.2" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="2005.6" y="308.622">BallisticVest</text>
+    <rect style="fill: #ffffff" x="1939" y="317.622" width="133.2" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1939" y="317.622" width="133.2" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1942" y="331.622">-type: boolean</text>
+    <rect style="fill: #ffffff" x="1939" y="337.622" width="133.2" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1939" y="337.622" width="133.2" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1942" y="351.622">#BallisticVest()</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="3055.5" y="724.704" width="410.4" height="44"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="3055.5" y="724.704" width="410.4" height="44"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="3260.7" y="740.704">&lt;&lt;interface&gt;&gt;</text>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="3260.7" y="759.704">DefenseContractor</text>
+    <rect style="fill: #ffffff" x="3055.5" y="768.704" width="410.4" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="3055.5" y="768.704" width="410.4" height="8"/>
+    <rect style="fill: #ffffff" x="3055.5" y="776.704" width="410.4" height="68"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="3055.5" y="776.704" width="410.4" height="68"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="3058.5" y="790.704">+makeMetalPlatforms(s:StructuralFeatures): void</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="3058.5" y="806.704">+makeIntegratedArmament(s:StructuralFeatures): void</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="3058.5" y="822.704">+makeSecuritySystems(s:makeIntegratedArmament): void</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="3058.5" y="838.704">+makeVehicles(s:makeIntegratedArmament): void</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="322.064" y="797.144" width="141.4" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="322.064" y="797.144" width="141.4" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="392.764" y="816.144">NavalShipyard</text>
+    <rect style="fill: #ffffff" x="322.064" y="825.144" width="141.4" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="322.064" y="825.144" width="141.4" height="8"/>
+    <rect style="fill: #ffffff" x="322.064" y="833.144" width="141.4" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="322.064" y="833.144" width="141.4" height="8"/>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="560.628" y="798.32" width="141.8" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="560.628" y="798.32" width="141.8" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="631.528" y="817.32">AerospaceUnit</text>
+    <rect style="fill: #ffffff" x="560.628" y="826.32" width="141.8" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="560.628" y="826.32" width="141.8" height="8"/>
+    <rect style="fill: #ffffff" x="560.628" y="834.32" width="141.8" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="560.628" y="834.32" width="141.8" height="8"/>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="762.882" y="798.298" width="214.1" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="762.882" y="798.298" width="214.1" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="869.932" y="817.298">DefenseIndustrialBase</text>
+    <rect style="fill: #ffffff" x="762.882" y="826.298" width="214.1" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="762.882" y="826.298" width="214.1" height="8"/>
+    <rect style="fill: #ffffff" x="762.882" y="834.298" width="214.1" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="762.882" y="834.298" width="214.1" height="8"/>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="-519.454" y="1211.15" width="86.75" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-519.454" y="1211.15" width="86.75" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="-476.079" y="1230.15">Logbook</text>
+    <rect style="fill: #ffffff" x="-519.454" y="1239.15" width="86.75" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-519.454" y="1239.15" width="86.75" height="8"/>
+    <rect style="fill: #ffffff" x="-519.454" y="1247.15" width="86.75" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-519.454" y="1247.15" width="86.75" height="8"/>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="-310.714" y="1195.52" width="194.8" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-310.714" y="1195.52" width="194.8" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="-213.314" y="1214.52">War</text>
+    <rect style="fill: #ffffff" x="-310.714" y="1223.52" width="194.8" height="84"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-310.714" y="1223.52" width="194.8" height="84"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-307.714" y="1237.52">-name: String</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-307.714" y="1253.52">-period: int</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-307.714" y="1269.52">-countries: List&lt;String&gt;</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-307.714" y="1285.52">-winner: String</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-307.714" y="1301.52">-deaths: int</text>
+    <rect style="fill: #ffffff" x="-310.714" y="1307.52" width="194.8" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-310.714" y="1307.52" width="194.8" height="8"/>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="200.126" y="1211.35" width="125.5" height="44"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="200.126" y="1211.35" width="125.5" height="44"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="262.876" y="1227.35">&lt;&lt;interface&gt;&gt;</text>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="262.876" y="1246.35">Strategy</text>
+    <rect style="fill: #ffffff" x="200.126" y="1255.35" width="125.5" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="200.126" y="1255.35" width="125.5" height="8"/>
+    <rect style="fill: #ffffff" x="200.126" y="1263.35" width="125.5" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="200.126" y="1263.35" width="125.5" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="203.126" y="1277.35">+attack(): void</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="-16.7842" y="1335.13" width="125.5" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-16.7842" y="1335.13" width="125.5" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="45.9658" y="1354.13">AirStrategy</text>
+    <rect style="fill: #ffffff" x="-16.7842" y="1363.13" width="125.5" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-16.7842" y="1363.13" width="125.5" height="8"/>
+    <rect style="fill: #ffffff" x="-16.7842" y="1371.13" width="125.5" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="-16.7842" y="1371.13" width="125.5" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-13.7842" y="1385.13">+attack(): void</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="198.585" y="1347.57" width="139.2" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="198.585" y="1347.57" width="139.2" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="268.185" y="1366.57">NavalStrategy</text>
+    <rect style="fill: #ffffff" x="198.585" y="1375.57" width="139.2" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="198.585" y="1375.57" width="139.2" height="8"/>
+    <rect style="fill: #ffffff" x="198.585" y="1383.57" width="139.2" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="198.585" y="1383.57" width="139.2" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="201.585" y="1397.57">+attack(): void</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="398.48" y="1335.91" width="132.1" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="398.48" y="1335.91" width="132.1" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="464.53" y="1354.91">LandStrategy</text>
+    <rect style="fill: #ffffff" x="398.48" y="1363.91" width="132.1" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="398.48" y="1363.91" width="132.1" height="8"/>
+    <rect style="fill: #ffffff" x="398.48" y="1371.91" width="132.1" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="398.48" y="1371.91" width="132.1" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="401.48" y="1385.91">+attack(): void</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="2695.16" y="-46.182" width="310.3" height="44"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="2695.16" y="-46.182" width="310.3" height="44"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="2850.31" y="-30.182">&lt;&lt;interface&gt;&gt;</text>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="2850.31" y="-11.182">MilitaryIndustry</text>
+    <rect style="fill: #ffffff" x="2695.16" y="-2.182" width="310.3" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="2695.16" y="-2.182" width="310.3" height="8"/>
+    <rect style="fill: #ffffff" x="2695.16" y="5.818" width="310.3" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="2695.16" y="5.818" width="310.3" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2698.16" y="19.818">+makeEquipements(type:int): Equipements</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="1552.65" y="90.4148" width="115.05" height="44"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1552.65" y="90.4148" width="115.05" height="44"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="1610.17" y="106.415">&lt;&lt;Abstract&gt;&gt;</text>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="1610.17" y="125.415">Equipements</text>
+    <rect style="fill: #ffffff" x="1552.65" y="134.415" width="115.05" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1552.65" y="134.415" width="115.05" height="8"/>
+    <rect style="fill: #ffffff" x="1552.65" y="142.415" width="115.05" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1552.65" y="142.415" width="115.05" height="8"/>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="2479.32" y="76.4962" width="310.3" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="2479.32" y="76.4962" width="310.3" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="2634.47" y="95.4962">Imbel</text>
+    <rect style="fill: #ffffff" x="2479.32" y="104.496" width="310.3" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="2479.32" y="104.496" width="310.3" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2482.32" y="118.496">-cnpj: int</text>
+    <rect style="fill: #ffffff" x="2479.32" y="124.496" width="310.3" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="2479.32" y="124.496" width="310.3" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2482.32" y="138.496">+makeEquipements(type:int): Equipements</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="2867.92" y="76.2714" width="310.3" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="2867.92" y="76.2714" width="310.3" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="3023.07" y="95.2714">Inatel</text>
+    <rect style="fill: #ffffff" x="2867.92" y="104.271" width="310.3" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="2867.92" y="104.271" width="310.3" height="8"/>
+    <rect style="fill: #ffffff" x="2867.92" y="112.271" width="310.3" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="2867.92" y="112.271" width="310.3" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2870.92" y="126.271">+makeEquipements(type:int): Equipements</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="1433.72" y="927.608" width="148.6" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1433.72" y="927.608" width="148.6" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="1508.02" y="946.608">MetalPlatforms</text>
+    <rect style="fill: #ffffff" x="1433.72" y="955.608" width="148.6" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1433.72" y="955.608" width="148.6" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1436.72" y="969.608">-resistance: float</text>
+    <rect style="fill: #ffffff" x="1433.72" y="975.608" width="148.6" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1433.72" y="975.608" width="148.6" height="8"/>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="1657.51" y="927.294" width="200.25" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1657.51" y="927.294" width="200.25" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="1757.64" y="946.294">IntegratedArmament</text>
+    <rect style="fill: #ffffff" x="1657.51" y="955.294" width="200.25" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1657.51" y="955.294" width="200.25" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1660.51" y="969.294">-type: String</text>
+    <rect style="fill: #ffffff" x="1657.51" y="975.294" width="200.25" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1657.51" y="975.294" width="200.25" height="8"/>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="1928.78" y="927.546" width="160.85" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1928.78" y="927.546" width="160.85" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="2009.21" y="946.546">SecuritySystems</text>
+    <rect style="fill: #ffffff" x="1928.78" y="955.546" width="160.85" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1928.78" y="955.546" width="160.85" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1931.78" y="969.546">-type: String</text>
+    <rect style="fill: #ffffff" x="1928.78" y="975.546" width="160.85" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1928.78" y="975.546" width="160.85" height="8"/>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="2166.48" y="926.844" width="110.1" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="2166.48" y="926.844" width="110.1" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="2221.53" y="945.844">Vehicles</text>
+    <rect style="fill: #ffffff" x="2166.48" y="954.844" width="110.1" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="2166.48" y="954.844" width="110.1" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2169.48" y="968.844">-type: String</text>
+    <rect style="fill: #ffffff" x="2166.48" y="974.844" width="110.1" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="2166.48" y="974.844" width="110.1" height="8"/>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="803.894,278.19 963.894,278.19 975.894,290.19 975.894,312.19 803.894,312.19 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="803.894,278.19 963.894,278.19 975.894,290.19 975.894,312.19 803.894,312.19 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" points="963.894,278.19 963.894,290.19 975.894,290.19 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="810.894" y="303.09">
+      <tspan x="810.894" y="303.09">return uniqueObject;</tspan>
+    </text>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="2465.32,173.771 2794.72,173.771 2806.72,185.771 2806.72,303.771 2465.32,303.771 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="2465.32,173.771 2794.72,173.771 2806.72,185.771 2806.72,303.771 2465.32,303.771 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" points="2794.72,173.771 2794.72,185.771 2806.72,185.771 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2472.32" y="198.671">
+      <tspan x="2472.32" y="198.671">switch(type)</tspan>
+      <tspan x="2472.32" y="214.671">{</tspan>
+      <tspan x="2472.32" y="230.671">case 0: return new Firearm(); break;</tspan>
+      <tspan x="2472.32" y="246.671">case 1: return new Explosives(); break;</tspan>
+      <tspan x="2472.32" y="262.671">case 2: return new BallisticVest(); break;</tspan>
+      <tspan x="2472.32" y="278.671">default: return 0; break;</tspan>
+      <tspan x="2472.32" y="294.671">}</tspan>
+    </text>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="2866.96,176.601 3150.16,176.601 3162.16,188.601 3162.16,210.601 2866.96,210.601 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="2866.96,176.601 3150.16,176.601 3162.16,188.601 3162.16,210.601 2866.96,210.601 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" points="3150.16,176.601 3150.16,188.601 3162.16,188.601 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2873.96" y="201.501">
+      <tspan x="2873.96" y="201.501">return new CommunicationEquipment();</tspan>
+    </text>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="2001.54,-267.586 2115.34,-267.586 2127.34,-255.586 2127.34,-233.586 2001.54,-233.586 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="2001.54,-267.586 2115.34,-267.586 2127.34,-255.586 2127.34,-233.586 2001.54,-233.586 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" points="2115.34,-267.586 2115.34,-255.586 2127.34,-255.586 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2008.54" y="-242.686">
+      <tspan x="2008.54" y="-242.686">padrão fabrica</tspan>
+    </text>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="-45.5022,1006.08 91.3978,1006.08 103.398,1018.08 103.398,1040.08 -45.5022,1040.08 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="-45.5022,1006.08 91.3978,1006.08 103.398,1018.08 103.398,1040.08 -45.5022,1040.08 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" points="91.3978,1006.08 91.3978,1018.08 103.398,1018.08 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-38.5022" y="1030.98">
+      <tspan x="-38.5022" y="1030.98">padrão estratégia</tspan>
+    </text>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="548.284,145.565 700.584,145.565 712.584,157.565 712.584,179.565 548.284,179.565 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="548.284,145.565 700.584,145.565 712.584,157.565 712.584,179.565 548.284,179.565 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" points="700.584,145.565 700.584,157.565 712.584,157.565 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="555.284" y="170.465">
+      <tspan x="555.284" y="170.465">padrão objeto único</tspan>
+    </text>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="2421.98,348.576 2566.58,348.576 2578.58,360.576 2578.58,382.576 2421.98,382.576 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="2421.98,348.576 2566.58,348.576 2578.58,360.576 2578.58,382.576 2421.98,382.576 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" points="2566.58,348.576 2566.58,360.576 2578.58,360.576 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2428.98" y="373.476">
+      <tspan x="2428.98" y="373.476">padrão empreiteiro</tspan>
+    </text>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="-208.342,1420.88 128.758,1420.88 140.758,1432.88 140.758,1454.88 -208.342,1454.88 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="-208.342,1420.88 128.758,1420.88 140.758,1432.88 140.758,1454.88 -208.342,1454.88 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" points="128.758,1420.88 128.758,1432.88 140.758,1432.88 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-201.342" y="1445.78">
+      <tspan x="-201.342" y="1445.78">System.out.println("calling air force...");</tspan>
+    </text>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="113.754,1486.39 473.954,1486.39 485.954,1498.39 485.954,1520.39 113.754,1520.39 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="113.754,1486.39 473.954,1486.39 485.954,1498.39 485.954,1520.39 113.754,1520.39 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" points="473.954,1486.39 473.954,1498.39 485.954,1498.39 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="120.754" y="1511.29">
+      <tspan x="120.754" y="1511.29">System.out.println("calling naval forces...");</tspan>
+    </text>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="380.042,1424.26 724.842,1424.26 736.842,1436.26 736.842,1458.26 380.042,1458.26 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="380.042,1424.26 724.842,1424.26 736.842,1436.26 736.842,1458.26 380.042,1458.26 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" points="724.842,1424.26 724.842,1436.26 736.842,1436.26 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="387.042" y="1449.16">
+      <tspan x="387.042" y="1449.16">System.out.println("calling land force...");</tspan>
+    </text>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1610.17,168.651 1610.17,228.207 1717.75,228.207 1717.75,290 "/>
+    <polygon style="fill: #ffffff" points="1618.17,168.651 1610.17,152.651 1602.17,168.651 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1618.17,168.651 1610.17,152.651 1602.17,168.651 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1610.17,168.651 1610.17,228.018 2005.6,228.018 2005.6,289.622 "/>
+    <polygon style="fill: #ffffff" points="1618.17,168.651 1610.17,152.651 1602.17,168.651 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1618.17,168.651 1610.17,152.651 1602.17,168.651 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1610.17,168.651 1610.17,228.383 1482.05,228.383 1482.05,290.352 "/>
+    <polygon style="fill: #ffffff" points="1618.17,168.651 1610.17,152.651 1602.17,168.651 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1618.17,168.651 1610.17,152.651 1602.17,168.651 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1610.17,168.651 1610.17,228.207 1321.05,228.207 1321.05,290 "/>
+    <polygon style="fill: #ffffff" points="1618.17,168.651 1610.17,152.651 1602.17,168.651 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1618.17,168.651 1610.17,152.651 1602.17,168.651 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="2850.31,44.0541 2850.31,59.0447 3023.07,59.0447 3023.07,76.2714 "/>
+    <polygon style="fill: #ffffff" points="2858.31,44.0541 2850.31,28.0541 2842.31,44.0541 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="2858.31,44.0541 2850.31,28.0541 2842.31,44.0541 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="2850.31,44.0541 2850.31,59.1571 2634.47,59.1571 2634.47,76.4962 "/>
+    <polygon style="fill: #ffffff" points="2858.31,44.0541 2850.31,28.0541 2842.31,44.0541 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="2858.31,44.0541 2850.31,28.0541 2842.31,44.0541 "/>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="2636.02" y1="173.771" x2="2634.46" y2="144.496"/>
+    <ellipse style="fill: #ffffff" cx="2634.83" cy="151.486" rx="7" ry="7"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="2634.83" cy="151.486" rx="7" ry="7"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2628.46" y="144.496"></text>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="3014.56" y1="176.601" x2="3023.06" y2="132.271"/>
+    <ellipse style="fill: #ffffff" cx="3021.74" cy="139.146" rx="7" ry="7"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="3021.74" cy="139.146" rx="7" ry="7"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="3017.06" y="132.271"></text>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="2064.44" y1="-233.586" x2="1610.17" y2="90.4148"/>
+    <ellipse style="fill: #ffffff" cx="1615.87" cy="86.3501" rx="7" ry="7"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="1615.87" cy="86.3501" rx="7" ry="7"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1604.17" y="90.4148"></text>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="2064.44" y1="-233.586" x2="2850.32" y2="-46.182"/>
+    <ellipse style="fill: #ffffff" cx="2843.51" cy="-47.8057" rx="7" ry="7"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="2843.51" cy="-47.8057" rx="7" ry="7"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2844.32" y="-46.182"></text>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="803.894" y1="295.19" x2="770" y2="290.092"/>
+    <ellipse style="fill: #ffffff" cx="776.922" cy="291.133" rx="7" ry="7"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="776.922" cy="291.133" rx="7" ry="7"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="764" y="290.092"></text>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="630.434" y1="179.565" x2="630.358" y2="215.086"/>
+    <ellipse style="fill: #ffffff" cx="630.373" cy="208.086" rx="7" ry="7"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="630.373" cy="208.086" rx="7" ry="7"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="624.358" y="215.088"></text>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="630.25,341.264 630.25,375.881 476.074,375.881 476.074,432.198 "/>
+    <polygon style="fill: #ffffff" points="630.25,316.092 635.05,330.092 630.25,344.092 625.45,330.092 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="630.25,316.092 635.05,330.092 630.25,344.092 625.45,330.092 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="468.074,418.434 476.074,434.434 484.074,418.434 "/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="553.162" y="372.881"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="641.25" y="328.092"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="487.074" y="432.67">1</text>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="630.25,341.264 630.25,375.589 629.912,375.589 629.912,431.614 "/>
+    <polygon style="fill: #ffffff" points="630.25,316.092 635.05,330.092 630.25,344.092 625.45,330.092 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="630.25,316.092 635.05,330.092 630.25,344.092 625.45,330.092 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="621.912,417.85 629.912,433.85 637.912,417.85 "/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="630.081" y="372.589"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="641.25" y="328.092"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="640.912" y="432.086">1</text>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="630.25,341.264 630.25,376.213 798.006,376.213 798.006,432.862 "/>
+    <polygon style="fill: #ffffff" points="630.25,316.092 635.05,330.092 630.25,344.092 625.45,330.092 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="630.25,316.092 635.05,330.092 630.25,344.092 625.45,330.092 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="790.006,419.098 798.006,435.098 806.006,419.098 "/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="714.128" y="373.213"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="641.25" y="328.092"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="809.006" y="433.334">1</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="1788.88" y="743.72" width="159.25" height="44"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1788.88" y="743.72" width="159.25" height="44"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="1868.51" y="759.72">&lt;&lt;abstract&gt;&gt;</text>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="1868.51" y="778.72">StructuralFeatures</text>
+    <rect style="fill: #ffffff" x="1788.88" y="787.72" width="159.25" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1788.88" y="787.72" width="159.25" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1791.88" y="801.72">-price: double</text>
+    <rect style="fill: #ffffff" x="1788.88" y="807.72" width="159.25" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1788.88" y="807.72" width="159.25" height="8"/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1868.51,833.956 1868.51,879.664 1508.02,879.664 1508.02,927.608 "/>
+    <polygon style="fill: #ffffff" points="1876.51,833.956 1868.51,817.956 1860.51,833.956 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1876.51,833.956 1868.51,817.956 1860.51,833.956 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1868.51,833.956 1868.51,879.507 1757.64,879.507 1757.64,927.294 "/>
+    <polygon style="fill: #ffffff" points="1876.51,833.956 1868.51,817.956 1860.51,833.956 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1876.51,833.956 1868.51,817.956 1860.51,833.956 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1868.51,833.956 1868.51,879.633 2009.21,879.633 2009.21,927.546 "/>
+    <polygon style="fill: #ffffff" points="1876.51,833.956 1868.51,817.956 1860.51,833.956 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1876.51,833.956 1868.51,817.956 1860.51,833.956 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1868.51,833.956 1868.51,879.282 2221.53,879.282 2221.53,926.844 "/>
+    <polygon style="fill: #ffffff" points="1876.51,833.956 1868.51,817.956 1860.51,833.956 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1876.51,833.956 1868.51,817.956 1860.51,833.956 "/>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="2500.28" y1="382.576" x2="1948.13" y2="743.72"/>
+    <ellipse style="fill: #ffffff" cx="1953.99" cy="739.888" rx="7" ry="7"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="1953.99" cy="739.888" rx="7" ry="7"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1942.13" y="743.72"></text>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="2500.28" y1="382.576" x2="3055.5" y2="724.704"/>
+    <ellipse style="fill: #ffffff" cx="3049.54" cy="721.032" rx="7" ry="7"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="3049.54" cy="721.032" rx="7" ry="7"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="3049.5" y="724.704"></text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="2569.34" y="959.6" width="371.9" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="2569.34" y="959.6" width="371.9" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="2755.29" y="978.6">NavalComplexBuilder</text>
+    <rect style="fill: #ffffff" x="2569.34" y="987.6" width="371.9" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="2569.34" y="987.6" width="371.9" height="8"/>
+    <rect style="fill: #ffffff" x="2569.34" y="995.6" width="371.9" height="68"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="2569.34" y="995.6" width="371.9" height="68"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2572.34" y="1009.6">+makeMetalPlatforms(s:CombatPlatform): void</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2572.34" y="1025.6">+makeIntegratedArmament(s:CombatPlatform): void</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2572.34" y="1041.6">+makeSecuritySystems(s:CombatPlatform): void</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2572.34" y="1057.6">+makeVehicles(s:CombatPlatform): void</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="3078.88" y="962.086" width="371.9" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="3078.88" y="962.086" width="371.9" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="3264.83" y="981.086">AerospaceComplexBuilder</text>
+    <rect style="fill: #ffffff" x="3078.88" y="990.086" width="371.9" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="3078.88" y="990.086" width="371.9" height="8"/>
+    <rect style="fill: #ffffff" x="3078.88" y="998.086" width="371.9" height="68"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="3078.88" y="998.086" width="371.9" height="68"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="3081.88" y="1012.09">+makeMetalPlatforms(s:CombatPlatform): void</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="3081.88" y="1028.09">+makeIntegratedArmament(s:CombatPlatform): void</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="3081.88" y="1044.09">+makeSecuritySystems(s:CombatPlatform): void</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="3081.88" y="1060.09">+makeVehicles(s:CombatPlatform): void</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="3590.38" y="960.938" width="371.9" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="3590.38" y="960.938" width="371.9" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="3776.33" y="979.938">GroundComplexBuilder</text>
+    <rect style="fill: #ffffff" x="3590.38" y="988.938" width="371.9" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="3590.38" y="988.938" width="371.9" height="8"/>
+    <rect style="fill: #ffffff" x="3590.38" y="996.938" width="371.9" height="68"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="3590.38" y="996.938" width="371.9" height="68"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="3593.38" y="1010.94">+makeMetalPlatforms(s:CombatPlatform): void</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="3593.38" y="1026.94">+makeIntegratedArmament(s:CombatPlatform): void</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="3593.38" y="1042.94">+makeSecuritySystems(s:CombatPlatform): void</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="3593.38" y="1058.94">+makeVehicles(s:CombatPlatform): void</text>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke-dasharray: 8; stroke: #000000" points="3260.7,862.94 3260.7,910.152 2755.29,910.152 2755.29,959.6 "/>
+    <polygon style="fill: #ffffff" points="3268.7,862.94 3260.7,846.94 3252.7,862.94 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="3268.7,862.94 3260.7,846.94 3252.7,862.94 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke-dasharray: 8; stroke: #000000" points="3260.7,862.94 3260.7,911.395 3264.83,911.395 3264.83,962.086 "/>
+    <polygon style="fill: #ffffff" points="3268.7,862.94 3260.7,846.94 3252.7,862.94 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="3268.7,862.94 3260.7,846.94 3252.7,862.94 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke-dasharray: 8; stroke: #000000" points="3260.7,862.94 3260.7,910.821 3776.33,910.821 3776.33,960.938 "/>
+    <polygon style="fill: #ffffff" points="3268.7,862.94 3260.7,846.94 3252.7,862.94 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="3268.7,862.94 3260.7,846.94 3252.7,862.94 "/>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="2278.66" y="566.416" width="410.4" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="2278.66" y="566.416" width="410.4" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="2483.86" y="585.416">Contractor</text>
+    <rect style="fill: #ffffff" x="2278.66" y="594.416" width="410.4" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="2278.66" y="594.416" width="410.4" height="8"/>
+    <rect style="fill: #ffffff" x="2278.66" y="602.416" width="410.4" height="52"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="2278.66" y="602.416" width="410.4" height="52"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2281.66" y="616.416">+buildNavalShipyard(): NavalShipyard</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2281.66" y="632.416">+buildAerospaceUnit(): AerospaceUnit</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2281.66" y="648.416">+buildDefenseIndustrialBase(): DefenseIndustrialBase</text>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="2714.23,628.416 2871.78,628.416 2871.78,802.704 3051.03,802.704 "/>
+    <polygon style="fill: #000000" points="2689.06,628.416 2703.06,623.616 2717.06,628.416 2703.06,633.216 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="2689.06,628.416 2703.06,623.616 2717.06,628.416 2703.06,633.216 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="3037.26,810.704 3053.26,802.704 3037.26,794.704 "/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2873.78" y="712.56"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2721.06" y="625.416"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="3035.5" y="799.704">3</text>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="2500.28" y1="382.576" x2="2483.86" y2="566.416"/>
+    <ellipse style="fill: #ffffff" cx="2484.48" cy="559.444" rx="7" ry="7"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="2484.48" cy="559.444" rx="7" ry="7"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2477.86" y="566.416"></text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="1678.96" y="1127.16" width="356.5" height="44"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1678.96" y="1127.16" width="356.5" height="44"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="1857.21" y="1143.16">&lt;&lt;interface&gt;&gt;</text>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="1857.21" y="1162.16">MilitaryIndustrialComplex</text>
+    <rect style="fill: #ffffff" x="1678.96" y="1171.16" width="356.5" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1678.96" y="1171.16" width="356.5" height="8"/>
+    <rect style="fill: #ffffff" x="1678.96" y="1179.16" width="356.5" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1678.96" y="1179.16" width="356.5" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1681.96" y="1193.16">+makeStructuralFeatures(): StructuralFeatures</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="977.052" y="1394.86" width="356.5" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="977.052" y="1394.86" width="356.5" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="1155.3" y="1413.86">Metallurgy</text>
+    <rect style="fill: #ffffff" x="977.052" y="1422.86" width="356.5" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="977.052" y="1422.86" width="356.5" height="8"/>
+    <rect style="fill: #ffffff" x="977.052" y="1430.86" width="356.5" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="977.052" y="1430.86" width="356.5" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="980.052" y="1444.86">+makeStructuralFeatures(): StructuralFeatures</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="1469.61" y="1395.46" width="356.5" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1469.61" y="1395.46" width="356.5" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="1647.86" y="1414.46">WarComplex</text>
+    <rect style="fill: #ffffff" x="1469.61" y="1423.46" width="356.5" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1469.61" y="1423.46" width="356.5" height="8"/>
+    <rect style="fill: #ffffff" x="1469.61" y="1431.46" width="356.5" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1469.61" y="1431.46" width="356.5" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1472.61" y="1445.46">+makeStructuralFeatures(): StructuralFeatures</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="1883" y="1394.94" width="356.5" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1883" y="1394.94" width="356.5" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="2061.25" y="1413.94">MilitaryCyberDefense</text>
+    <rect style="fill: #ffffff" x="1883" y="1422.94" width="356.5" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1883" y="1422.94" width="356.5" height="8"/>
+    <rect style="fill: #ffffff" x="1883" y="1430.94" width="356.5" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1883" y="1430.94" width="356.5" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1886" y="1444.94">+makeStructuralFeatures(): StructuralFeatures</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="2310.08" y="1395.68" width="356.5" height="28"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="2310.08" y="1395.68" width="356.5" height="28"/>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="2488.33" y="1414.68">MilitaryVehicleIndustry</text>
+    <rect style="fill: #ffffff" x="2310.08" y="1423.68" width="356.5" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="2310.08" y="1423.68" width="356.5" height="8"/>
+    <rect style="fill: #ffffff" x="2310.08" y="1431.68" width="356.5" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="2310.08" y="1431.68" width="356.5" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2313.08" y="1445.68">+makeStructuralFeatures(): StructuralFeatures</text>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke-dasharray: 8; stroke: #000000" points="1857.21,1217.4 1857.21,1305.01 1155.3,1305.01 1155.3,1394.86 "/>
+    <polygon style="fill: #ffffff" points="1865.21,1217.4 1857.21,1201.4 1849.21,1217.4 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1865.21,1217.4 1857.21,1201.4 1849.21,1217.4 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke-dasharray: 8; stroke: #000000" points="1857.21,1217.4 1857.21,1305.31 1647.86,1305.31 1647.86,1395.46 "/>
+    <polygon style="fill: #ffffff" points="1865.21,1217.4 1857.21,1201.4 1849.21,1217.4 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1865.21,1217.4 1857.21,1201.4 1849.21,1217.4 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke-dasharray: 8; stroke: #000000" points="1857.21,1217.4 1857.21,1305.05 2061.25,1305.05 2061.25,1394.94 "/>
+    <polygon style="fill: #ffffff" points="1865.21,1217.4 1857.21,1201.4 1849.21,1217.4 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1865.21,1217.4 1857.21,1201.4 1849.21,1217.4 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke-dasharray: 8; stroke: #000000" points="1857.21,1217.4 1857.21,1305.42 2488.33,1305.42 2488.33,1395.68 "/>
+    <polygon style="fill: #ffffff" points="1865.21,1217.4 1857.21,1201.4 1849.21,1217.4 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1865.21,1217.4 1857.21,1201.4 1849.21,1217.4 "/>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="903.506,981.256 1017.31,981.256 1029.31,993.256 1029.31,1015.26 903.506,1015.26 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="903.506,981.256 1017.31,981.256 1029.31,993.256 1029.31,1015.26 903.506,1015.26 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" points="1017.31,981.256 1017.31,993.256 1029.31,993.256 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="910.506" y="1006.16">
+      <tspan x="910.506" y="1006.16">padrão fabrica</tspan>
+    </text>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1029.31" y1="981.256" x2="1788.88" y2="765.72"/>
+    <ellipse style="fill: #ffffff" cx="1782.15" cy="767.631" rx="7" ry="7"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="1782.15" cy="767.631" rx="7" ry="7"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1782.88" y="765.72"></text>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1029.31" y1="1015.26" x2="1678.96" y2="1149.16"/>
+    <ellipse style="fill: #ffffff" cx="1672.1" cy="1147.75" rx="7" ry="7"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="1672.1" cy="1147.75" rx="7" ry="7"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1672.96" y="1149.16"></text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="557.284" y="638.688" width="148.6" height="44"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="557.284" y="638.688" width="148.6" height="44"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="631.584" y="654.688">&lt;&lt;abstract&gt;&gt;</text>
+    <text font-size="16" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="631.584" y="673.688">CombatPlatform</text>
+    <rect style="fill: #ffffff" x="557.284" y="682.688" width="148.6" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="557.284" y="682.688" width="148.6" height="20"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="560.284" y="696.688">-serialNumber: int</text>
+    <rect style="fill: #ffffff" x="557.284" y="702.688" width="148.6" height="8"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="557.284" y="702.688" width="148.6" height="8"/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="476.074,517.842 476.074,572.68 631.584,572.68 631.584,634.216 "/>
+    <polygon style="fill: #ffffff" points="476.074,492.67 480.874,506.67 476.074,520.67 471.274,506.67 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="476.074,492.67 480.874,506.67 476.074,520.67 471.274,506.67 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="623.584,620.452 631.584,636.452 639.584,620.452 "/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="553.829" y="569.68"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="487.074" y="504.67"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="642.584" y="634.688">*</text>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="629.912,517.258 629.912,564.887 631.584,564.887 631.584,634.216 "/>
+    <polygon style="fill: #ffffff" points="629.912,492.086 634.712,506.086 629.912,520.086 625.112,506.086 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="629.912,492.086 634.712,506.086 629.912,520.086 625.112,506.086 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="623.584,620.452 631.584,636.452 639.584,620.452 "/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="630.748" y="561.887"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="640.912" y="504.086"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="642.584" y="634.688">*</text>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="798.006,518.506 798.006,573.012 631.584,573.012 631.584,634.216 "/>
+    <polygon style="fill: #ffffff" points="798.006,493.334 802.806,507.334 798.006,521.334 793.206,507.334 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="798.006,493.334 802.806,507.334 798.006,521.334 793.206,507.334 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="623.584,620.452 631.584,636.452 639.584,620.452 "/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="714.795" y="570.012"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="809.006" y="505.334"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="642.584" y="634.688">*</text>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="731.056,660.688 1868.51,660.688 1868.51,739.248 "/>
+    <polygon style="fill: #ffffff" points="705.884,660.688 719.884,655.888 733.884,660.688 719.884,665.488 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="705.884,660.688 719.884,655.888 733.884,660.688 719.884,665.488 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1860.51,725.484 1868.51,741.484 1876.51,725.484 "/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="1287.2" y="657.688"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="737.884" y="657.688"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1879.51" y="739.72">*</text>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="631.584,728.924 631.584,761.916 392.764,761.916 392.764,797.144 "/>
+    <polygon style="fill: #ffffff" points="639.584,728.924 631.584,712.924 623.584,728.924 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="639.584,728.924 631.584,712.924 623.584,728.924 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="631.584,728.924 631.584,762.504 631.528,762.504 631.528,798.32 "/>
+    <polygon style="fill: #ffffff" points="639.584,728.924 631.584,712.924 623.584,728.924 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="639.584,728.924 631.584,712.924 623.584,728.924 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="631.584,728.924 631.584,762.493 869.932,762.493 869.932,798.298 "/>
+    <polygon style="fill: #ffffff" points="639.584,728.924 631.584,712.924 623.584,728.924 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="639.584,728.924 631.584,712.924 623.584,728.924 "/>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="986.954,1482.18 1208.55,1482.18 1220.55,1494.18 1220.55,1516.18 986.954,1516.18 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="986.954,1482.18 1208.55,1482.18 1220.55,1494.18 1220.55,1516.18 986.954,1516.18 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" points="1208.55,1482.18 1208.55,1494.18 1220.55,1494.18 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="993.954" y="1507.08">
+      <tspan x="993.954" y="1507.08">return new MetalPlatforms();</tspan>
+    </text>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="1497.47,1481.48 1749.87,1481.48 1761.87,1493.48 1761.87,1515.48 1497.47,1515.48 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1497.47,1481.48 1749.87,1481.48 1761.87,1493.48 1761.87,1515.48 1497.47,1515.48 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" points="1749.87,1481.48 1749.87,1493.48 1761.87,1493.48 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1504.47" y="1506.38">
+      <tspan x="1504.47" y="1506.38">return new IntegratedArmament();</tspan>
+    </text>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="1947.18,1482.18 2176.48,1482.18 2188.48,1494.18 2188.48,1516.18 1947.18,1516.18 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1947.18,1482.18 2176.48,1482.18 2188.48,1494.18 2188.48,1516.18 1947.18,1516.18 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" points="2176.48,1482.18 2176.48,1494.18 2188.48,1494.18 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1954.18" y="1507.08">
+      <tspan x="1954.18" y="1507.08">return new SecuritySystems();</tspan>
+    </text>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="2405.38,1476.53 2580.78,1476.53 2592.78,1488.53 2592.78,1510.53 2405.38,1510.53 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="2405.38,1476.53 2580.78,1476.53 2592.78,1488.53 2592.78,1510.53 2405.38,1510.53 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" points="2580.78,1476.53 2580.78,1488.53 2592.78,1488.53 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2412.38" y="1501.43">
+      <tspan x="2412.38" y="1501.43">return new Vehicles();</tspan>
+    </text>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1103.75" y1="1482.18" x2="1155.3" y2="1450.86"/>
+    <ellipse style="fill: #ffffff" cx="1149.32" cy="1454.49" rx="7" ry="7"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="1149.32" cy="1454.49" rx="7" ry="7"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1149.3" y="1450.86"></text>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1629.67" y1="1481.48" x2="1647.86" y2="1451.46"/>
+    <ellipse style="fill: #ffffff" cx="1644.23" cy="1457.44" rx="7" ry="7"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="1644.23" cy="1457.44" rx="7" ry="7"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1641.86" y="1451.46"></text>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="2067.84" y1="1482.18" x2="2061.26" y2="1450.94"/>
+    <ellipse style="fill: #ffffff" cx="2062.7" cy="1457.79" rx="7" ry="7"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="2062.7" cy="1457.79" rx="7" ry="7"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2055.26" y="1450.94"></text>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="2499.08" y1="1476.53" x2="2488.34" y2="1451.68"/>
+    <ellipse style="fill: #ffffff" cx="2491.12" cy="1458.11" rx="7" ry="7"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="2491.12" cy="1458.11" rx="7" ry="7"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2482.34" y="1451.68"></text>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="3280.64" y1="1140.52" x2="3264.82" y2="1066.09"/>
+    <ellipse style="fill: #ffffff" cx="3266.28" cy="1072.93" rx="7" ry="7"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="3266.28" cy="1072.93" rx="7" ry="7"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="3258.82" y="1066.09"></text>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="3280.64" y1="1140.52" x2="3776.34" y2="1064.94"/>
+    <ellipse style="fill: #ffffff" cx="3769.42" cy="1065.99" rx="7" ry="7"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="3769.42" cy="1065.99" rx="7" ry="7"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="3770.34" y="1064.94"></text>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="3280.64" y1="1140.52" x2="2755.3" y2="1063.6"/>
+    <ellipse style="fill: #ffffff" cx="2762.23" cy="1064.61" rx="7" ry="7"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="2762.23" cy="1064.61" rx="7" ry="7"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2749.28" y="1063.6"></text>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="2971.34,1140.52 3577.94,1140.52 3589.94,1152.52 3589.94,1222.52 2971.34,1222.52 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="2971.34,1140.52 3577.94,1140.52 3589.94,1152.52 3589.94,1222.52 2971.34,1222.52 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" points="3577.94,1140.52 3577.94,1152.52 3589.94,1152.52 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2978.34" y="1165.42">
+      <tspan x="2978.34" y="1165.42">s.getMetalPlatformsList().add(metallurgy.makeStructuralFeatures());</tspan>
+      <tspan x="2978.34" y="1181.42">s.getIntegratedArmamentList().add(warComplex.makeStructuralFeatures());</tspan>
+      <tspan x="2978.34" y="1197.42">s.getSecuritySystemsList().add(militaryCyberDefense.makeStructuralFeatures());</tspan>
+      <tspan x="2978.34" y="1213.42">s.getVehiclesList().add(militaryVehicleIndustry.makeStructuralFeatures());</tspan>
+    </text>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="2461.66" y1="685.334" x2="2483.86" y2="654.416"/>
+    <ellipse style="fill: #ffffff" cx="2479.78" cy="660.102" rx="7" ry="7"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="2479.78" cy="660.102" rx="7" ry="7"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2477.86" y="654.416"></text>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="-406.527,1233.15 -371.706,1233.15 -371.706,1233.52 -315.186,1233.52 "/>
+    <polygon style="fill: #ffffff" points="-431.699,1233.15 -417.699,1228.35 -403.699,1233.15 -417.699,1237.95 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="-431.699,1233.15 -417.699,1228.35 -403.699,1233.15 -417.699,1237.95 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="-328.95,1241.52 -312.95,1233.52 -328.95,1225.52 "/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-369.706" y="1230.34"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-399.699" y="1230.15"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="-330.714" y="1230.52">*</text>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="-90.7424,1233.52 41.606,1233.52 41.606,1233.35 195.654,1233.35 "/>
+    <polygon style="fill: #ffffff" points="-115.914,1233.52 -101.914,1228.72 -87.914,1233.52 -101.914,1238.32 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="-115.914,1233.52 -101.914,1228.72 -87.914,1233.52 -101.914,1238.32 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="181.89,1241.35 197.89,1233.35 181.89,1225.35 "/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="43.606" y="1230.44"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-83.914" y="1230.52"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="180.126" y="1230.35">3</text>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="28.9478" y1="1040.08" x2="262.876" y2="1211.35"/>
+    <ellipse style="fill: #ffffff" cx="257.228" cy="1207.21" rx="7" ry="7"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="257.228" cy="1207.21" rx="7" ry="7"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="256.876" y="1211.35"></text>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="28.9478" y1="1040.08" x2="-213.314" y2="1195.52"/>
+    <ellipse style="fill: #ffffff" cx="-207.422" cy="1191.74" rx="7" ry="7"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="-207.422" cy="1191.74" rx="7" ry="7"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-219.314" y="1195.52"></text>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke-dasharray: 8; stroke: #000000" points="262.876,1301.58 262.876,1317.63 464.53,1317.63 464.53,1335.91 "/>
+    <polygon style="fill: #ffffff" points="270.876,1301.58 262.876,1285.58 254.876,1301.58 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="270.876,1301.58 262.876,1285.58 254.876,1301.58 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke-dasharray: 8; stroke: #000000" points="262.876,1301.58 262.876,1323.46 268.185,1323.46 268.185,1347.57 "/>
+    <polygon style="fill: #ffffff" points="270.876,1301.58 262.876,1285.58 254.876,1301.58 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="270.876,1301.58 262.876,1285.58 254.876,1301.58 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke-dasharray: 8; stroke: #000000" points="262.876,1301.58 262.876,1317.24 45.9658,1317.24 45.9658,1335.13 "/>
+    <polygon style="fill: #ffffff" points="270.876,1301.58 262.876,1285.58 254.876,1301.58 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="270.876,1301.58 262.876,1285.58 254.876,1301.58 "/>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="299.854" y1="1486.39" x2="268.186" y2="1403.57"/>
+    <ellipse style="fill: #ffffff" cx="270.686" cy="1410.11" rx="7" ry="7"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="270.686" cy="1410.11" rx="7" ry="7"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="262.184" y="1403.57"></text>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="558.442" y1="1424.26" x2="464.53" y2="1391.91"/>
+    <ellipse style="fill: #ffffff" cx="471.148" cy="1394.19" rx="7" ry="7"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="471.148" cy="1394.19" rx="7" ry="7"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="458.53" y="1391.91"></text>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="-33.7928" y1="1420.88" x2="45.9658" y2="1391.13"/>
+    <ellipse style="fill: #ffffff" cx="39.4072" cy="1393.58" rx="7" ry="7"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="39.4072" cy="1393.58" rx="7" ry="7"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="39.9658" y="1391.13"></text>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="532.112,660.688 355.92,660.688 355.92,660.118 158.028,660.118 "/>
+    <polygon style="fill: #ffffff" points="557.284,660.688 543.284,665.488 529.284,660.688 543.284,655.888 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="557.284,660.688 543.284,665.488 529.284,660.688 543.284,655.888 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="171.792,652.118 155.792,660.118 171.792,668.118 "/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="357.92" y="657.403"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="525.284" y="657.688"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="173.556" y="657.118">*</text>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="465.328,270.092 -476.079,270.092 -476.079,1206.67 "/>
+    <polygon style="fill: #ffffff" points="490.5,270.092 476.5,274.892 462.5,270.092 476.5,265.292 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="490.5,270.092 476.5,274.892 462.5,270.092 476.5,265.292 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="-484.079,1192.91 -476.079,1208.91 -468.079,1192.91 "/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="7.2105" y="267.092"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="458.5" y="267.092"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="-465.079" y="1207.15">1</text>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="3030.33,834.704 2545.98,834.704 2545.98,1189.16 2039.93,1189.16 "/>
+    <polygon style="fill: #000000" points="3055.5,834.704 3041.5,839.504 3027.5,834.704 3041.5,829.904 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="3055.5,834.704 3041.5,839.504 3027.5,834.704 3041.5,829.904 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="2053.7,1181.16 2037.7,1189.16 2053.7,1197.16 "/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2547.98" y="1008.93"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="3023.5" y="831.704"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2055.46" y="1186.16">3</text>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="3144.66,657.214 3851.36,657.214 3863.36,669.214 3863.36,691.214 3144.66,691.214 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="3144.66,657.214 3851.36,657.214 3863.36,669.214 3863.36,691.214 3144.66,691.214 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" points="3851.36,657.214 3851.36,669.214 3863.36,669.214 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="3151.66" y="682.114">
+      <tspan x="3151.66" y="682.114">Sei que interfaces não podem ter composição, mas fiz assim para facilitar a visualização :)</tspan>
+    </text>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="3504.02" y1="691.214" x2="3260.7" y2="724.704"/>
+    <ellipse style="fill: #ffffff" cx="3267.63" cy="723.75" rx="7" ry="7"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="3267.63" cy="723.75" rx="7" ry="7"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="3254.7" y="724.704"></text>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="2210.1,685.334 2701.2,685.334 2713.2,697.334 2713.2,863.334 2210.1,863.334 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="2210.1,685.334 2701.2,685.334 2713.2,697.334 2713.2,863.334 2210.1,863.334 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" points="2701.2,685.334 2701.2,697.334 2713.2,697.334 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2217.1" y="710.234">
+      <tspan x="2217.1" y="710.234">public NavalShipyard buildNavalShipyard()</tspan>
+      <tspan x="2217.1" y="726.234">	{</tspan>
+      <tspan x="2217.1" y="742.234">		NavalShipyard c = new NavalShipyard(); </tspan>
+      <tspan x="2217.1" y="758.234">		navalComplexBuilder.makeMetalPlatforms(c); </tspan>
+      <tspan x="2217.1" y="774.234">		navalComplexBuilder.makeIntegratedArmament(c); </tspan>
+      <tspan x="2217.1" y="790.234">		navalComplexBuilder.makeSecuritySystems(c); </tspan>
+      <tspan x="2217.1" y="806.234">		navalComplexBuilder.makeVehicles(c); </tspan>
+      <tspan x="2217.1" y="822.234">		</tspan>
+      <tspan x="2217.1" y="838.234">		return c;</tspan>
+      <tspan x="2217.1" y="854.234">	};</tspan>
+    </text>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="795.172,254.092 1178.3,254.092 1178.3,612.416 2274.19,612.416 "/>
+    <polygon style="fill: #000000" points="770,254.092 784,249.292 798,254.092 784,258.892 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="770,254.092 784,249.292 798,254.092 784,258.892 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="2260.42,620.416 2276.42,612.416 2260.42,604.416 "/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1180.3" y="430.254"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="802" y="251.092"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="2258.66" y="609.416">1</text>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="79.2556,596.946 79.2556,112.415 1548.17,112.415 "/>
+    <polygon style="fill: #ffffff" points="79.2556,622.118 74.4556,608.118 79.2556,594.118 84.0556,608.118 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="79.2556,622.118 74.4556,608.118 79.2556,594.118 84.0556,608.118 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1534.41,120.415 1550.41,112.415 1534.41,104.415 "/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="815.951" y="109.415"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="90.2556" y="618.118"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="1532.65" y="109.415">*</text>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="795.172,254.092 1178.21,254.092 1178.21,-24.182 2690.69,-24.182 "/>
+    <polygon style="fill: #000000" points="770,254.092 784,249.292 798,254.092 784,258.892 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="770,254.092 784,249.292 798,254.092 784,258.892 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="2676.92,-16.182 2692.92,-24.182 2676.92,-32.182 "/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1180.21" y="111.955"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="802" y="251.092"></text>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="2675.16" y="-27.182">1</text>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="79.2556,596.946 79.2556,290.092 486.028,290.092 "/>
+    <polygon style="fill: #ffffff" points="79.2556,622.118 74.4556,608.118 79.2556,594.118 84.0556,608.118 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="79.2556,622.118 74.4556,608.118 79.2556,594.118 84.0556,608.118 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="472.264,298.092 488.264,290.092 472.264,282.092 "/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="470.5" y="287.092">1</text>
+  </g>
+</svg>

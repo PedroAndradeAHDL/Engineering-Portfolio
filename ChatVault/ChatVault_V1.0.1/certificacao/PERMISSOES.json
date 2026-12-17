@@ -1,0 +1,16 @@
+{
+  "manifest_v3": true,
+  "permissions": [
+    "activeTab",
+    "downloads",
+    "scripting",
+    "storage"
+  ],
+  "optional_origins": [
+    "https://chat.openai.com/*",
+    "https://chatgpt.com/*",
+    "https://images.openai.com/*"
+  ],
+  "issues": [],
+  "static_only": true
+}

@@ -1,0 +1,1 @@
+Este projeto experimental já finalizado buscava explorar a implementação de um somador 100% carry free. Obviamente fracassado mas com mecanismos muito interessantes

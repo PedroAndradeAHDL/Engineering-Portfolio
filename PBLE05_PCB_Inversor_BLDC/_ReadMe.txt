@@ -1,0 +1,1 @@
+Resumo: Projeto e validação de uma PCB para atuasr com  o controlador especificado que controla um inversor para motores BLDC

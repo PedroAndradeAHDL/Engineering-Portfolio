@@ -1,0 +1,5 @@
+Objetivo: Exportar em PDF uma conversa do ChatGPT.
+
+Funcionalidades: Exportar em lotes, 100% automático ou supervisionado a cada chat.
+
+Uso: Abrir o chatgpt no chrome com a extensão instalada. Clicar na extensão e ir em "Abrir painel + autorizar imagens.openai.com". Habilitar a opção de recuperação de imagem, manter os 1500 passos por padrão (recomendado). A opção "Detecção manual" é somente utilizada para debug. Ao clicar em iniciar , se der erro, recarregue a página da conversa. O processo de detectar o inicio da conversá começará e um pedido de verirficação sera feito ao final, para o usuário. Ao confirmar o processo de extração começará. Ao final, salve o JSON localmente. No .bat execute a instalação e use a opção 3 para exportar o JSON como PDF. Os resultados ficam na pasta raiz do sistema "C:/users/user/CHATVAULT_LIBRARY". O modo de exportação em lote conta com a opção de automatizar a verificação de inicio de conversa. É uma opção bastante madura, mas ainda requer cuidados de 

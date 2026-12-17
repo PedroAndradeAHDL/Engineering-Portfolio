@@ -1,0 +1,71 @@
+## _V01_Versions
+
+### _Fase_01
+
+| Nomenclatura dos autores | Nomenclatura de desenvolvimento |
+|---|---|
+| Fase 01 | GPU inicial — desenvolvimento modular |
+
+### _Fase_02
+
+| Nomenclatura dos autores | Nomenclatura de desenvolvimento |
+|---|---|
+| V01_ZBuffer | Fase 02 — Z-buffer |
+| V02_Interpolator | Fase 02 — Interpolação baricêntrica |
+| V03_Texture_Mapping | Fase 02 — Mapeamento de textura |
+
+### _Fase_03
+
+| Nomenclatura dos autores | Nomenclatura de desenvolvimento |
+|---|---|
+| V01_Rotation | Fase 03 — Rotação |
+| V02_Scalar_Product | Fase 03 — Produto escalar |
+| V03_Pixel_Illumination | Fase 03 — Flat shading |
+| V04_Integration | Fase 03 — Integração |
+| V05_Simulation_16_FPS | Fase 03 — Simulação integrada |
+| V06_Simulation_Rotation_Y | Fase 03 — Rotação em Y |
+| V07_SSRAM_Controller | Integração SSRAM — Fase 01 |
+| V08_ZBuffer_SSRAM | Integração SSRAM — Fase 02 |
+| V09_Raster_Update | Integração SSRAM — Fase 03 |
+| V10_Framebuffer_Compare | Integração SSRAM — Fase 04 |
+
+
+### _Fase_04_Implementation
+
+| Nomenclatura dos autores | Nomenclatura de desenvolvimento |
+|---|---|
+| V01_Tearing_and_Rotation_Continuous_Problem | V07 Dual Clock |
+| V02_Rotation_Continuous_Problem_Solved | V07.1 |
+| V03_Residual_Texture | V08 |
+| V04_Tearing_Poeira__e_Luz_Resolvidos | V08.2 |
+| V05_Controls_Implemented | V08.3.1 |
+| V06_Velociity_Fixed | V08.3 |
+| V07_FPS_Counter | V08.3.2 |
+| V08_Paralelism_Max | V08.4 |
+| V09_Incremental_Interpolator | V08.5.3-R4 |
+| V10_Campfire | V08.5.4-R4 |
+| V11_CampfirePlus | V08.5.5-R4 |
+| V12_Tifa | V08.5.6.4-R4 |
+| V13_Earth | V08.5.7-R4 |
+| V14_Flash_Models_Load | V5.2.1 — Fence Only |
+| V15_Controls_Restored | V5.2.5 |
+| V16_All_Earths | V5.2.8 |
+| V17_All_Models_V01 | V5.2.9 |
+| V18_All_Models_V02 | V5.3.0 — Revisão de testes 2 |
+| V19_All_Models_V03 | V5.3.0 — Revisão de testes 4 |
+
+## _V02_Optimizations
+
+| Nomenclatura dos autores | Nomenclatura de desenvolvimento |
+|---|---|
+| V0_Base | V5.3.2 |
+| V01_Clock_Increase | V5.4.0 |
+| V02_Clock_Increase | V5.4.1 |
+| V03_Clock_Increase | V5.4.3 |
+| V04_Burst_Add | V5.5.0 |
+| V05_Raster_Pipelined | V5.6.0 |
+| V06_Pipepipepipepipe | V5.7.0 / V5.7.0.1 |
+| V07_Animation_Models | V5.8.0 |
+| V08_Entregaveis_v1 → _GPU_8_Lanes.rar | V5.8.1 |
+| V08_Entregaveis_v1 → GPU_16_Lanes_e_Otimizações_Equivalentes.rar | V5.16.0 |
+| Versão congelada definitiva (pacote separado) | V5.17.0 — Benchmark Mode |

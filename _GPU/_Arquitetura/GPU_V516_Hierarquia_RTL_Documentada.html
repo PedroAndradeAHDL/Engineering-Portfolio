@@ -1,0 +1,1401 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>GPU V5.16.0 FINAL — Inventário e hierarquia RTL</title><style>
+:root{font-family:system-ui,sans-serif;color:#182d40;background:#f2f5f7}body{margin:0}header{background:#182d40;color:white;padding:28px 5vw}main{max-width:1500px;margin:auto;padding:24px}h1{margin:0 0 8px}h2{padding:10px;background:#e5edf2;font-size:20px}h3{font-size:15px;color:#456378}code{font-size:14px;overflow-wrap:anywhere}small{display:block;color:#567080;margin:4px 0;font-size:12px;overflow-wrap:anywhere}section{background:white;border:1px solid #d5e0e6;border-radius:8px;padding:12px 18px;margin-bottom:15px}ul{list-style:none;padding:0}li{padding:7px 0;border-bottom:1px solid #e8edf0}.columns{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px;align-items:start}details{margin:6px 0}summary{cursor:pointer;padding:5px 0}.branch{margin-left:17px;border-left:1px solid #beced8;padding-left:12px}.leaf{padding:5px 0}.sub{color:#597083;font-size:12px;overflow-wrap:anywhere}.note{font-size:12px;color:#905c22}button{padding:8px 14px;border:1px solid #a5bac7;background:white;border-radius:5px;cursor:pointer}a{color:#126d85}.topbar{display:flex;gap:10px;flex-wrap:wrap}@media print{header{background:white;color:black}button{display:none}} 
+.module-link{color:inherit;text-decoration:none;border-bottom:1px dotted #7596a4}.module-link:hover{color:#126d85;border-bottom-style:solid}.catalog{padding:20px}.catalog-title{display:flex;align-items:start;justify-content:space-between;gap:12px;flex-wrap:wrap}.catalog-title h2{margin:0;background:transparent;padding:0;font-size:23px}.catalog-title p{max-width:850px;color:#456378}.catalog-tools{display:grid;grid-template-columns:minmax(200px,2fr) minmax(180px,1fr) auto;gap:8px 12px;align-items:end;background:#edf3f6;padding:14px;border-radius:7px;margin-top:10px}.catalog-tools label{font-size:12px;font-weight:650;grid-row:1}.catalog-tools input,.catalog-tools select{font:inherit;min-width:0;box-sizing:border-box;padding:10px;border:1px solid #a5bac7;border-radius:5px;background:white;color:#182d40}.catalog-tools button{padding:11px}.catalog-tools #mod-count{grid-column:1/-1;font-size:13px;color:#456378}.catalog-note{font-size:13px;color:#456378}.mod-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,390px),1fr));gap:14px;align-items:start}.mod-card{background:#fff;border:1px solid #d5e0e6;border-top:3px solid #355c7d;border-radius:7px;padding:15px;scroll-margin-top:14px}.mod-card[data-system="02"]{border-top-color:#137c80}.mod-card[data-system="03"]{border-top-color:#555c9a}.mod-card[data-system="04"]{border-top-color:#9a6528}.mod-card[data-system="05"]{border-top-color:#486b53}.mod-card:target{outline:3px solid #126d85;outline-offset:3px}.mod-heading{display:flex;justify-content:space-between;gap:8px;color:#456378;font-size:12px}.mod-card h3{margin:10px 0 4px;color:#182d40;font-size:17px}.mod-card h3 code{font-size:inherit}.mod-purpose{font-weight:650;margin:14px 0}.mod-card dl{margin:0}.mod-card dt{font-size:11px;font-weight:750;text-transform:uppercase;letter-spacing:.05em;color:#456378;margin-top:13px}.mod-card dd{margin:4px 0;font-size:14px;line-height:1.5}.mod-parents{overflow-wrap:anywhere}.mod-interface{border-top:1px solid #e1e8ed;margin-top:14px;padding-top:6px;font-size:12px}.mod-interface pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#edf3f6;padding:10px;border-radius:4px;font-size:11px;max-height:400px;overflow:auto}.mod-top{font-size:12px}.mod-card[hidden],#mod-empty[hidden]{display:none!important}@media(max-width:650px){.catalog-tools{grid-template-columns:1fr}.catalog-tools label{grid-row:auto}.catalog-tools #mod-count{grid-column:auto}.catalog{padding:12px}.mod-grid{grid-template-columns:1fr}}@media print{.catalog-tools,.mod-top,.catalog-title>a{display:none}.mod-card{break-inside:avoid}.mod-grid{display:block}.mod-card{margin:10px 0}}
+</style></head>
+<body><header><h1>GPU V5.16.0 FINAL — Inventário e hierarquia RTL</h1>65 tipos RTL · 65 arquivos .v · 177 instâncias (incluindo top-level) · GPU 60 MHz / SSRAM 110 MHz / VGA 40 MHz · 16 lanes</header><main><p>O mapa funcional organiza cada entidade uma única vez. A árvore foi reconstruída a partir do relatório Map da V5.16.0 e complementada pelas duas entidades elaboradas que não aparecem individualmente na tabela de recursos. Não inclui primitivas Intel. <a class="module-link" href="#mod-DE2i150_GPU_Top"><code>DE2i150_GPU_Top</code></a> é o top-level.</p><div class="topbar"><a href="#funcional">Organização funcional</a> · <a href="#hierarquia">Hierarquia V5.16</a> · <a href="#catalogo">Catálogo dos 65 módulos</a></div><section id="resumo"><h2>Configuração final e principais evoluções</h2><div class="columns"><div><h3>Núcleo gráfico</h3><p><b>60 MHz · 16 lanes</b><br/>Pipeline elástico com preparação de atributos antecipada, rasterização adaptativa (16/64 pixels) e aritmética especializada.</p><p><a href="#mod-GPU">GPU</a> · <a href="#mod-GPU_Command_Controller">Controle</a> · <a href="#mod-Raster_Pipeline">Raster</a></p></div><div><h3>Memória e vídeo</h3><p><b>SSRAM 110 MHz · VGA 40 MHz</b><br/>800 × 600 RGB332, double framebuffer, Z9 em quatro bancos, oito réplicas lógicas de textura, burst nativo de quatro palavras.</p><p><a href="#mod-Z_Buffer_Banked">Z-buffer</a> · <a href="#mod-Texture_Cache">Texturas</a> · <a href="#mod-Framebuffer_Command_Serializer">Burst</a></p></div><div><h3>Implementação e recursos</h3><p><b>97.040 / 149.760 LEs</b><br/>651 / 720 M9K; 442 / 720 multiplicadores de 9 bits; 2 / 8 PLLs. Fitter Successful, 30/11/2026.</p><p>25 modelos · 17 texturas · 90.590 triângulos no catálogo. Dados do Fit e manifesto de assets.</p></div></div><p class="catalog-note">O limite ideal de 960 milhões de posições candidatas/s (16 × 60 MHz) não equivale à taxa efetiva de pixels gravados. A organização de módulos abaixo distingue a hierarquia RTL da divisão funcional dos estágios.</p></section><h2 id="funcional">Organização funcional</h2><div class="columns"><section><h2 style="border-left:5px solid #355C7D">01 · Plataforma e cena</h2><h3>Clocks e reset</h3><ul><li><a class="module-link" href="#mod-GPU_Clock_Generator" title="Consultar função e funcionamento"><code>GPU_Clock_Generator</code></a> <b>×1</b><small>rtl/platform/clock_reset/GPU_Clock_Generator.v — Gera os clocks necessários à arquitetura.</small></li><li><a class="module-link" href="#mod-Reset_Synchronizer" title="Consultar função e funcionamento"><code>Reset_Synchronizer</code></a> <b>×3</b><small>rtl/platform/clock_reset/Reset_Synchronizer.v — Distribui reset seguro em um domínio de clock.</small></li><li><a class="module-link" href="#mod-Scene_Start_Stretch" title="Consultar função e funcionamento"><code>Scene_Start_Stretch</code></a> <b>×1</b><small>rtl/platform/clock_reset/Scene_Start_Stretch.v — Prolonga o comando de início de cena.</small></li></ul><h3>Interface do usuário</h3><ul><li><a class="module-link" href="#mod-Button_Pulse" title="Consultar função e funcionamento"><code>Button_Pulse</code></a> <b>×3</b><small>rtl/platform/input/Button_Pulse.v — Converte acionamentos dos botões em eventos digitais.</small></li><li><a class="module-link" href="#mod-Button_ShortLong" title="Consultar função e funcionamento"><code>Button_ShortLong</code></a> <b>×1</b><small>rtl/platform/input/Button_ShortLong.v — Distingue toque curto de pressionamento longo do KEY3.</small></li><li><a class="module-link" href="#mod-Control_Switch_Sync" title="Consultar função e funcionamento"><code>Control_Switch_Sync</code></a> <b>×1</b><small>rtl/platform/input/Control_Switch_Sync.v — Estabiliza os switches de modo e direção.</small></li></ul><h3>Gerenciamento da cena</h3><ul><li><a class="module-link" href="#mod-Scene_Render_System" title="Consultar função e funcionamento"><code>Scene_Render_System</code></a> <b>×1</b><small>rtl/scene/Scene_Render_System.v — Integra gerenciamento de cena, assets, animação e GPU.</small></li><li><a class="module-link" href="#mod-Scene_Controller" title="Consultar função e funcionamento"><code>Scene_Controller</code></a> <b>×1</b><small>rtl/scene/Scene_Controller.v — Controla a cena e a sequência de renderização.</small></li><li><a class="module-link" href="#mod-Model_Light_Direction" title="Consultar função e funcionamento"><code>Model_Light_Direction</code></a> <b>×1</b><small>rtl/scene/Model_Light_Direction.v — Seleciona a direção da luz para cada modelo.</small></li></ul><h3>Telemetria e saída física VGA</h3><ul><li><a class="module-link" href="#mod-GPU_Performance_Counter" title="Consultar função e funcionamento"><code>GPU_Performance_Counter</code></a> <b>×1</b><small>rtl/platform/display/GPU_Performance_Counter.v — Mede desempenho e eventos internos da renderização.</small></li><li><a class="module-link" href="#mod-Hex7Seg" title="Consultar função e funcionamento"><code>Hex7Seg</code></a> <b>×8</b><small>rtl/platform/display/Hex7Seg.v — Decodifica um dígito hexadecimal para display de sete segmentos.</small></li><li><a class="module-link" href="#mod-VGA_HUD" title="Consultar função e funcionamento"><code>VGA_HUD</code></a> <b>×1</b><small>rtl/platform/display/VGA_HUD.v — Sobrepõe informações de desempenho à imagem.</small></li><li><a class="module-link" href="#mod-VGA_RGB332_Adapter" title="Consultar função e funcionamento"><code>VGA_RGB332_Adapter</code></a> <b>×1</b><small>rtl/platform/display/VGA_RGB332_Adapter.v — Adapta a cor e os sinais para o DAC VGA.</small></li></ul></section><section><h2 style="border-left:5px solid #137C80">02 · Assets e animação</h2><h3>Boot e catálogo</h3><ul><li><a class="module-link" href="#mod-Asset_System" title="Consultar função e funcionamento"><code>Asset_System</code></a> <b>×1</b><small>rtl/assets/boot/Asset_System.v — Integra o boot, carga e streaming dos recursos.</small></li><li><a class="module-link" href="#mod-Flash_Controller" title="Consultar função e funcionamento"><code>Flash_Controller</code></a> <b>×1</b><small>rtl/assets/boot/Flash_Controller.v — Executa leituras na Flash paralela da placa.</small></li><li><a class="module-link" href="#mod-Asset_Bootloader" title="Consultar função e funcionamento"><code>Asset_Bootloader</code></a> <b>×1</b><small>rtl/assets/boot/Asset_Bootloader.v — Copia e valida a imagem de assets na inicialização.</small></li><li><a class="module-link" href="#mod-Asset_Address_Map" title="Consultar função e funcionamento"><code>Asset_Address_Map</code></a> <b>×2</b><small>rtl/assets/boot/Asset_Address_Map.v — Traduz endereços lógicos dos assets em endereços físicos da SSRAM.</small></li><li><a class="module-link" href="#mod-Model_Manager" title="Consultar função e funcionamento"><code>Model_Manager</code></a> <b>×1</b><small>rtl/assets/boot/Model_Manager.v — Gerencia a disponibilidade do modelo selecionado.</small></li><li><a class="module-link" href="#mod-Model_DMA" title="Consultar função e funcionamento"><code>Model_DMA</code></a> <b>×1</b><small>rtl/assets/boot/Model_DMA.v — Carrega os descritores e a textura do modelo ativo.</small></li><li><a class="module-link" href="#mod-Model_Catalog" title="Consultar função e funcionamento"><code>Model_Catalog</code></a> <b>×1</b><small>rtl/assets/boot/Model_Catalog.v — Localiza os campos dos descritores dos modelos.</small></li></ul><h3>Streaming e transporte</h3><ul><li><a class="module-link" href="#mod-Geometry_SSRAM_Stream" title="Consultar função e funcionamento"><code>Geometry_SSRAM_Stream</code></a> <b>×1</b><small>rtl/assets/stream/Geometry_SSRAM_Stream.v — Entrega faces e poses sob demanda.</small></li><li><a class="module-link" href="#mod-Geometry_Word_Decoder" title="Consultar função e funcionamento"><code>Geometry_Word_Decoder</code></a> <b>×1</b><small>rtl/assets/stream/Geometry_Word_Decoder.v — Converte o formato compactado da face no formato do pipeline.</small></li><li><a class="module-link" href="#mod-Model_Read_Arbiter_GPU" title="Consultar função e funcionamento"><code>Model_Read_Arbiter_GPU</code></a> <b>×1</b><small>rtl/assets/stream/Model_Read_Arbiter_GPU.v — Compartilha a porta de leitura entre DMA e geometria.</small></li><li><a class="module-link" href="#mod-Model_Read_Bridge" title="Consultar função e funcionamento"><code>Model_Read_Bridge</code></a> <b>×1</b><small>rtl/assets/stream/Model_Read_Bridge.v — Transporta leituras de assets entre GPU e memória.</small></li><li><a class="module-link" href="#mod-Memory_Request_CDC" title="Consultar função e funcionamento"><code>Memory_Request_CDC</code></a> <b>×2</b><small>rtl/assets/stream/Memory_Request_CDC.v — Transporta pedidos e respostas completos do boot entre domínios.</small></li></ul><h3>Animação local</h3><ul><li><a class="module-link" href="#mod-Animation_Timer" title="Consultar função e funcionamento"><code>Animation_Timer</code></a> <b>×1</b><small>rtl/assets/animation/Animation_Timer.v — Determina o instante da animação usado no quadro.</small></li><li><a class="module-link" href="#mod-Animation_Track_Address" title="Consultar função e funcionamento"><code>Animation_Track_Address</code></a> <b>×1</b><small>rtl/assets/animation/Animation_Track_Address.v — Calcula o endereço da pose de um grupo animado.</small></li><li><a class="module-link" href="#mod-Animation_Face_Adapter" title="Consultar função e funcionamento"><code>Animation_Face_Adapter</code></a> <b>×1</b><small>rtl/assets/animation/Animation_Face_Adapter.v — Transforma a geometria local das peças animadas.</small></li></ul></section><section><h2 style="border-left:5px solid #555C9A">03 · Núcleo e geometria</h2><h3>Controle do núcleo</h3><ul><li><a class="module-link" href="#mod-GPU" title="Consultar função e funcionamento"><code>GPU</code></a> <b>×1</b><small>rtl/graphics/core/GPU.v — Integra o pipeline gráfico elástico de 16 lanes e o subsistema de memória.</small></li><li><a class="module-link" href="#mod-GPU_Command_Controller" title="Consultar função e funcionamento"><code>GPU_Command_Controller</code></a> <b>×1</b><small>rtl/graphics/core/GPU_Command_Controller.v — Coordena os estágios elásticos e o fluxo de triângulos.</small></li><li><a class="module-link" href="#mod-GPU_Stage_Registers" title="Consultar função e funcionamento"><code>GPU_Stage_Registers</code></a> <b>×1</b><small>rtl/graphics/core/GPU_Stage_Registers.v — Armazena dados entre estágios do pipeline.</small></li><li><a class="module-link" href="#mod-GPU_Triangle_Area" title="Consultar função e funcionamento"><code>GPU_Triangle_Area</code></a> <b>×1</b><small>rtl/graphics/core/GPU_Triangle_Area.v — Calcula a área orientada usada pelo rasterizador.</small></li></ul><h3>Vertex Shader</h3><ul><li><a class="module-link" href="#mod-Vertex_Shader" title="Consultar função e funcionamento"><code>Vertex_Shader</code></a> <b>×1</b><small>rtl/graphics/vertex/Vertex_Shader.v — Transforma e projeta os vértices da face.</small></li><li><a class="module-link" href="#mod-Rotation_Axis" title="Consultar função e funcionamento"><code>Rotation_Axis</code></a> <b>×1</b><small>rtl/graphics/vertex/Rotation_Axis.v — Seleciona rotação global em X ou Y.</small></li><li><a class="module-link" href="#mod-Rotation_X" title="Consultar função e funcionamento"><code>Rotation_X</code></a> <b>×1</b><small>rtl/graphics/vertex/Rotation_X.v — Executa a rotação em torno de X.</small></li><li><a class="module-link" href="#mod-SinCos_LUT" title="Consultar função e funcionamento"><code>SinCos_LUT</code></a> <b>×1</b><small>rtl/graphics/vertex/SinCos_LUT.v — Fornece seno e cosseno quantizados.</small></li><li><a class="module-link" href="#mod-Vertex_Projector" title="Consultar função e funcionamento"><code>Vertex_Projector</code></a> <b>×1</b><small>rtl/graphics/vertex/Vertex_Projector.v — Converte coordenadas 3D em coordenadas de tela.</small></li></ul><h3>Triangle Setup e iluminação</h3><ul><li><a class="module-link" href="#mod-Triangle_Setup" title="Consultar função e funcionamento"><code>Triangle_Setup</code></a> <b>×1</b><small>rtl/graphics/triangle/Triangle_Setup.v — Prepara a geometria do triângulo para a rasterização.</small></li><li><a class="module-link" href="#mod-Face_Lighting" title="Consultar função e funcionamento"><code>Face_Lighting</code></a> <b>×1</b><small>rtl/graphics/triangle/Face_Lighting.v — Calcula iluminação direcional por face.</small></li><li><a class="module-link" href="#mod-Model_Light_Fill" title="Consultar função e funcionamento"><code>Model_Light_Fill</code></a> <b>×1</b><small>rtl/graphics/triangle/Model_Light_Fill.v — Aplica luz de preenchimento a modelos específicos.</small></li></ul><h3>Biblioteca aritmética compartilhada</h3><ul><li><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <b>×37</b><small>rtl/common/arithmetic/mul_full_parallel.v — Produz o produto completo de dois operandos signed.</small></li><li><a class="module-link" href="#mod-mul_q_fixed_parallel" title="Consultar função e funcionamento"><code>mul_q_fixed_parallel</code></a> <b>×22</b><small>rtl/common/arithmetic/mul_q_fixed_parallel.v — Multiplica dois números em ponto fixo.</small></li><li><a class="module-link" href="#mod-fixed_point_product" title="Consultar função e funcionamento"><code>fixed_point_product</code></a> <b>×22</b><small>rtl/common/arithmetic/fixed_point_product.v — Formata o resultado de uma multiplicação em ponto fixo.</small></li><li><a class="module-link" href="#mod-div_q_fixed_parallel" title="Consultar função e funcionamento"><code>div_q_fixed_parallel</code></a> <b>×3</b><small>rtl/common/arithmetic/div_q_fixed_parallel.v — Divide operandos em ponto fixo com pipeline independente.</small></li><li><a class="module-link" href="#mod-fixed_point_division" title="Consultar função e funcionamento"><code>fixed_point_division</code></a> <b>×3</b><small>rtl/common/arithmetic/fixed_point_division.v — Formata o quociente obtido pelo divisor.</small></li></ul></section><section><h2 style="border-left:5px solid #9A6528">04 · Raster e pixels</h2><h3>Rasterização e atributos</h3><ul><li><a class="module-link" href="#mod-Raster_Pipeline" title="Consultar função e funcionamento"><code>Raster_Pipeline</code></a> <b>×1</b><small>rtl/graphics/raster/Raster_Pipeline.v — Rasteriza triângulos em grupos de 16 posições candidatas.</small></li><li><a class="module-link" href="#mod-Incremental_Interpolator_Pipeline" title="Consultar função e funcionamento"><code>Incremental_Interpolator_Pipeline</code></a> <b>×1</b><small>rtl/graphics/raster/Incremental_Interpolator_Pipeline.v — Interpola os atributos dos pixels cobertos.</small></li><li><a class="module-link" href="#mod-Triangle_Attribute_Setup" title="Consultar função e funcionamento"><code>Triangle_Attribute_Setup</code></a> <b>×1</b><small>rtl/graphics/raster/Triangle_Attribute_Setup.v — Prepara antecipadamente os coeficientes baricêntricos por triângulo.</small></li><li><a class="module-link" href="#mod-Attribute_Step_Divider" title="Consultar função e funcionamento"><code>Attribute_Step_Divider</code></a> <b>×6</b><small>rtl/graphics/raster/Attribute_Step_Divider.v — Calcula quociente e resto exatos para os passos baricêntricos.</small></li></ul><h3>Textura e pixel shader</h3><ul><li><a class="module-link" href="#mod-Pixel_Shader_Pipeline" title="Consultar função e funcionamento"><code>Pixel_Shader_Pipeline</code></a> <b>×1</b><small>rtl/graphics/pixel/Pixel_Shader_Pipeline.v — Atribui cor final aos pixels aprovados pelo raster.</small></li><li><a class="module-link" href="#mod-Texture_Cache" title="Consultar função e funcionamento"><code>Texture_Cache</code></a> <b>×1</b><small>rtl/graphics/pixel/Texture_Cache.v — Armazena a textura ativa e atende até 16 leituras paralelas.</small></li></ul><h3>Memória de profundidade</h3><ul><li><a class="module-link" href="#mod-Z_Buffer_Banked" title="Consultar função e funcionamento"><code>Z_Buffer_Banked</code></a> <b>×1</b><small>rtl/graphics/depth/Z_Buffer_Banked.v — Distribui o armazenamento de profundidade para 16 lanes.</small></li><li><a class="module-link" href="#mod-Z_Buffer_BRAM" title="Consultar função e funcionamento"><code>Z_Buffer_BRAM</code></a> <b>×4</b><small>rtl/graphics/depth/Z_Buffer_BRAM.v — Armazena quatro valores de profundidade por palavra de BRAM.</small></li></ul></section><section><h2 style="border-left:5px solid #486B53">05 · Framebuffer e memória</h2><h3>Integração e escrita</h3><ul><li><a class="module-link" href="#mod-SSRAM_Framebuffer_System" title="Consultar função e funcionamento"><code>SSRAM_Framebuffer_System</code></a> <b>×1</b><small>rtl/memory/framebuffer/SSRAM_Framebuffer_System.v — Integra armazenamento de cor e saída de vídeo.</small></li><li><a class="module-link" href="#mod-Framebuffer_Write_Port" title="Consultar função e funcionamento"><code>Framebuffer_Write_Port</code></a> <b>×1</b><small>rtl/memory/framebuffer/Framebuffer_Write_Port.v — Converte operações gráficas em comandos de framebuffer.</small></li><li><a class="module-link" href="#mod-Framebuffer_Command_Serializer" title="Consultar função e funcionamento"><code>Framebuffer_Command_Serializer</code></a> <b>×1</b><small>rtl/memory/framebuffer/Framebuffer_Command_Serializer.v — Adapta os comandos de 16 lanes à interface da SSRAM.</small></li><li><a class="module-link" href="#mod-Async_FIFO" title="Consultar função e funcionamento"><code>Async_FIFO</code></a> <b>×10</b><small>rtl/common/cdc/Async_FIFO.v — Transfere dados entre dois domínios de clock.</small></li></ul><h3>Arbitragem e execução</h3><ul><li><a class="module-link" href="#mod-Boot_Engine_Gate" title="Consultar função e funcionamento"><code>Boot_Engine_Gate</code></a> <b>×1</b><small>rtl/memory/arbiter/Boot_Engine_Gate.v — Bloqueia pedidos do engine durante a inicialização da memória.</small></li><li><a class="module-link" href="#mod-SSRAM_Access_Arbiter" title="Consultar função e funcionamento"><code>SSRAM_Access_Arbiter</code></a> <b>×1</b><small>rtl/memory/arbiter/SSRAM_Access_Arbiter.v — Arbitra o acesso compartilhado à SSRAM.</small></li><li><a class="module-link" href="#mod-SSRAM_Fence_Ready_Gate" title="Consultar função e funcionamento"><code>SSRAM_Fence_Ready_Gate</code></a> <b>×1</b><small>rtl/memory/arbiter/SSRAM_Fence_Ready_Gate.v — Permite finalizar a fence sem exigir transação física fictícia.</small></li><li><a class="module-link" href="#mod-SSRAM_Framebuffer_Engine" title="Consultar função e funcionamento"><code>SSRAM_Framebuffer_Engine</code></a> <b>×1</b><small>rtl/memory/framebuffer/SSRAM_Framebuffer_Engine.v — Executa comandos de escrita e coordena o framebuffer duplo.</small></li></ul><h3>Leitura VGA e interface física</h3><ul><li><a class="module-link" href="#mod-VGA_FIFO_Controller" title="Consultar função e funcionamento"><code>VGA_FIFO_Controller</code></a> <b>×1</b><small>rtl/memory/video/VGA_FIFO_Controller.v — Consome os pixels da FIFO e gera timing VGA.</small></li><li><a class="module-link" href="#mod-SSRAM_Controller" title="Consultar função e funcionamento"><code>SSRAM_Controller</code></a> <b>×1</b><small>rtl/memory/interface/SSRAM_Controller.v — Transforma pedidos lógicos em transações SSRAM.</small></li><li><a class="module-link" href="#mod-Shared_Memory_PHY" title="Consultar função e funcionamento"><code>Shared_Memory_PHY</code></a> <b>×1</b><small>rtl/memory/interface/Shared_Memory_PHY.v — Conecta de forma registrada os controladores aos pinos compartilhados da placa.</small></li></ul></section></div><section class="catalog" id="catalogo"><div class="catalog-title"><div><h2>Catálogo funcional dos módulos</h2><p>Função, entradas, funcionamento e saídas dos 65 módulos RTL. Selecione um nome na árvore ou no mapa para consultar sua ficha.</p></div><a href="#hierarquia">Ir à hierarquia ↑</a></div><div class="catalog-tools"><label for="mod-search">Pesquisar módulo, função ou sinal</label><input autocomplete="off" id="mod-search" placeholder="Ex.: iluminação, FIFO, Z-buffer, theta" type="search"/><label for="mod-system">Filtrar por sistema</label><select id="mod-system"><option value="">Todos os sistemas</option><option value="00">00 · Integração superior</option><option value="01">01 · Plataforma e cena</option><option value="02">02 · Assets e animação</option><option value="03">03 · Núcleo e geometria</option><option value="04">04 · Raster e pixels</option><option value="05">05 · Framebuffer e memória</option></select><button id="mod-reset" type="button">Limpar filtros</button><div aria-live="polite" id="mod-count" role="status">65 de 65 módulos</div></div><p class="catalog-note">Entradas e saídas resumem os sinais funcionais; a interface Verilog reproduz a declaração do RTL final, sem comentários. Parâmetros padrão não são necessariamente os valores sobrescritos na instância ativa. As multiplicidades são globais, derivadas da compilação V5.16.</p><div class="mod-grid" id="mod-grid"><article class="mod-card" data-system="00" id="mod-DE2i150_GPU_Top"><div class="mod-heading"><span>Integração superior</span><span>×1</span></div><h3><code>DE2i150_GPU_Top</code></h3><small class="mod-path">rtl/platform/DE2i150_GPU_Top.v</small><p class="mod-purpose">Integra toda a GPU à placa DE2i-150.</p><dl><dt>Entradas principais</dt><dd>Clock de 50 MHz, botões, switches e barramento de memória.</dd><dt>Funcionamento</dt><dd>Integra a placa, clocks, resets, controles, PHY compartilhado, cena, vídeo e telemetria. A configuração de topo usa RASTER_LANES=16; SW17 habilita o HUD expandido.</dd><dt>Saídas principais</dt><dd>VGA RGB888, Flash/SSRAM, LEDs e displays HEX.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">Top-level da compilação</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module DE2i150_GPU_Top #(parameter integer RASTER_LANES=16)
+    (
+        input CLOCK_50,
+        input [3:0] KEY,
+        input [6:0] SW,
+        input SW17,
+        output [6:0] HEX0, HEX1, HEX2, HEX3,
+        output [6:0] HEX4, HEX5, HEX6, HEX7,
+        output [17:0] LEDR,
+        output [8:0] LEDG,
+        output [7:0] VGA_R, VGA_G, VGA_B,
+        output VGA_CLK, VGA_HS, VGA_VS, VGA_BLANK_N, VGA_SYNC_N,
+        output SSRAM_CLK,
+        output [3:0] SSRAM_BE,
+        output SSRAM0_CE_N,
+        output SSRAM1_CE_N,
+        output SSRAM_OE_N,
+        output SSRAM_WE_N,
+        output SSRAM_ADSC_N,
+        output SSRAM_ADSP_N,
+        output SSRAM_ADV_N,
+        output SSRAM_GW_N,
+        output [26:1] FS_ADDR,
+        inout [31:0] FS_DQ,
+        output FL_CE_N,
+        output FL_OE_N,
+        output FL_WE_N,
+        output FL_RST_N,
+        output FL_WP_N
+    );</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="01" id="mod-GPU_Clock_Generator"><div class="mod-heading"><span>Clocks e reset</span><span>×1</span></div><h3><code>GPU_Clock_Generator</code></h3><small class="mod-path">rtl/platform/clock_reset/GPU_Clock_Generator.v</small><p class="mod-purpose">Gera os clocks necessários à arquitetura.</p><dl><dt>Entradas principais</dt><dd>CLOCK_50 e reset.</dd><dt>Funcionamento</dt><dd>Duas PLLs geram os clocks de GPU a 60 MHz, VGA a 40 MHz e SSRAM a 110 MHz, com fases específicas para DAC e PHY. A referência externa CLOCK_50 permanece em 50 MHz.</dd><dt>Saídas principais</dt><dd>Clocks c0 a c4, rx_clk e indicador locked.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">DE2i150_GPU_Top (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module GPU_Clock_Generator
+    (
+        input inclk0,
+        input reset_n,
+        output c0,
+        output c1,
+        output c2,
+        output c3,
+        output c4,
+        output rx_clk,
+        output locked
+    );</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="01" id="mod-Reset_Synchronizer"><div class="mod-heading"><span>Clocks e reset</span><span>×3</span></div><h3><code>Reset_Synchronizer</code></h3><small class="mod-path">rtl/platform/clock_reset/Reset_Synchronizer.v</small><p class="mod-purpose">Distribui reset seguro em um domínio de clock.</p><dl><dt>Entradas principais</dt><dd>Clock local e reset assíncrono ativo baixo.</dd><dt>Funcionamento</dt><dd>Ativa o reset assincronamente e libera sua saída por uma cadeia de três flip-flops sincronizados ao clock local.</dd><dt>Saídas principais</dt><dd>Reset local ativo baixo.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">DE2i150_GPU_Top (3)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Reset_Synchronizer
+    (
+        input clk,
+        input rst_n_async,
+        output rst_n
+    );</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="01" id="mod-Scene_Start_Stretch"><div class="mod-heading"><span>Clocks e reset</span><span>×1</span></div><h3><code>Scene_Start_Stretch</code></h3><small class="mod-path">rtl/platform/clock_reset/Scene_Start_Stretch.v</small><p class="mod-purpose">Prolonga o comando de início de cena.</p><dl><dt>Entradas principais</dt><dd>Pulso de start, clock e reset.</dd><dt>Funcionamento</dt><dd>Mantém o comando em nível alto por três ciclos para permitir a transição do controlador de cena até o reinício da execução.</dd><dt>Saídas principais</dt><dd>start_level.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">DE2i150_GPU_Top (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Scene_Start_Stretch
+    (
+        input clk,
+        input rst,
+        input start_pulse,
+        output start_level
+    );</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="01" id="mod-Button_Pulse"><div class="mod-heading"><span>Interface do usuário</span><span>×3</span></div><h3><code>Button_Pulse</code></h3><small class="mod-path">rtl/platform/input/Button_Pulse.v</small><p class="mod-purpose">Converte acionamentos dos botões em eventos digitais.</p><dl><dt>Entradas principais</dt><dd>Botão ativo baixo, clock e reset.</dd><dt>Funcionamento</dt><dd>Sincroniza a entrada e gera um pulso de um ciclo ao pressionar; se habilitado, repete pulsos enquanto o botão permanece pressionado. KEY0/1: 350 ms de espera e 120 ms de repetição; KEY2: 500/400 ms.</dd><dt>Saídas principais</dt><dd>Pulso de comando.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">DE2i150_GPU_Top (3)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Button_Pulse
+    #(
+        parameter integer REPEAT_ENABLE = 0,
+        parameter integer FIRST_CYCLES = 17500000,
+        parameter integer REPEAT_CYCLES = 6000000
+    )
+    (
+        input clk,
+        input rst,
+        input button_n,
+        output pulse
+    );</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="01" id="mod-Button_ShortLong"><div class="mod-heading"><span>Interface do usuário</span><span>×1</span></div><h3><code>Button_ShortLong</code></h3><small class="mod-path">rtl/platform/input/Button_ShortLong.v</small><p class="mod-purpose">Distingue toque curto de pressionamento longo do KEY3.</p><dl><dt>Entradas principais</dt><dd>Botão ativo baixo, clock e reset.</dd><dt>Funcionamento</dt><dd>Conta o tempo pressionado; toque curto gera pulso ao soltar e toque longo (1 s na placa) mantém o reset acionado até soltar.</dd><dt>Saídas principais</dt><dd>short_pulse e long_reset_hold.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">DE2i150_GPU_Top (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Button_ShortLong
+    #(
+        parameter integer LONG_PRESS_CYCLES = 30000000
+    )
+    (
+        input clk,
+        input rst_n,
+        input button_n,
+        output reg short_pulse,
+        output reg long_reset_hold
+    );</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="01" id="mod-Control_Switch_Sync"><div class="mod-heading"><span>Interface do usuário</span><span>×1</span></div><h3><code>Control_Switch_Sync</code></h3><small class="mod-path">rtl/platform/input/Control_Switch_Sync.v</small><p class="mod-purpose">Estabiliza os switches de modo e direção.</p><dl><dt>Entradas principais</dt><dd>SW[1:0], clock e reset.</dd><dt>Funcionamento</dt><dd>Sincroniza o vetor e só atualiza o estado de saída após 10 ms de estabilidade na configuração da placa.</dd><dt>Saídas principais</dt><dd>Estados estáveis de SW0 e SW1.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">DE2i150_GPU_Top (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Control_Switch_Sync
+    #(
+        parameter integer STABLE_CYCLES = 500000
+    )
+    (
+        input clk,
+        input rst,
+        input [1:0] switches,
+        output reg [1:0] stable
+    );</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="01" id="mod-Scene_Render_System"><div class="mod-heading"><span>Gerenciamento da cena</span><span>×1</span></div><h3><code>Scene_Render_System</code></h3><small class="mod-path">rtl/scene/Scene_Render_System.v</small><p class="mod-purpose">Integra gerenciamento de cena, assets, animação e GPU.</p><dl><dt>Entradas principais</dt><dd>Comandos de usuário, clocks/resets, luz padrão e dados de memória.</dd><dt>Funcionamento</dt><dd>Coordena carga de modelos, streaming com prefetch, transformação local, decodificação e entrega ordenada das faces ao pipeline. Integra a GPU de 16 lanes, interfaces de memória/textura e eventos de profiling.</dd><dt>Saídas principais</dt><dd>Vídeo RGB332, status, eventos de quadro e interface de memória.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">DE2i150_GPU_Top (1)</dd></dl><p class="note">A interface mostra os parâmetros padrão declarados no módulo; a configuração de topo V5.16 utiliza 16 lanes e sobrescreve os parâmetros necessários.</p><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Scene_Render_System
+    #(
+        parameter integer FRAME_COUNT = 128,
+        parameter [9:0] THETA_STEP = 10'd8,
+        parameter integer AUTO_REPEAT = 0,
+        parameter integer WAIT_FOR_SWAP = 0,
+        parameter signed [31:0] CAMERA_Z_Q16 = 32'sh0008_0000,
+        parameter integer ROTATE_Y = 1,
+        parameter integer LIVE_CONTROLS = 0,
+        parameter integer EXTENDED_CONTROLS = 0,
+        parameter integer RASTER_LANES = 8,
+        parameter integer EXTERNAL_PHY = 0,
+        parameter integer COMMON_FIFO_RESET = 0,
+        parameter integer MEM_CLOCK_MHZ = 60,
+        parameter integer ANIMATION_TICK_CYCLES = 2500000,
+        parameter integer TIME_ROTATION_ENABLE = 0,
+        parameter integer ANGLE_TICK_CYCLES = 117188,
+        parameter signed [31:0] Z_STEP_Q16 = 32'sh0000_8000,
+        parameter signed [31:0] Z_MIN_Q16 = 32'sh0004_0000,
+        parameter signed [31:0] Z_MAX_Q16 = 32'sh0010_0000
+    )
+    (
+        input clk,
+        input clk_vga,
+        input clk_mem,
+        input [1:0] diag_mode,
+        output [31:0] diag_engine_counts,
+        output [31:0] diag_arbit_counts,
+        output [31:0] diag448_flash,
+        output [31:0] diag448_write,
+        output [31:0] diag448_read,
+        output [2:0] diag448_seen,
+        input [3:0] diag_dma_page,
+        output [31:0] diag_dma_gpu_data,
+        output [31:0] diag_dma_mem_data,
+        input rst_mem,
+        input fifo_reset_n,
+        input rst,
+        input rst_vga,
+        input start_run,
+        input zoom_out_pulse,
+        input zoom_in_pulse,
+        input toggle_axis_pulse,
+        input toggle_model_pulse,
+        input reverse_models,
+        input speed_mode,
+        output [4:0] model_select_active,
+        input signed [31:0] light_x,
+        input signed [31:0] light_y,
+        input signed [31:0] light_z,
+        output [7:0] vga_rgb332,
+        output vga_hsync,
+        output vga_vsync,
+        output [10:0] vga_pixel_x,
+        output [9:0] vga_pixel_y,
+        output vga_pixel_active,
+        output [10:0] profile_events,
+        output profile_group_launch,
+        output [RASTER_LANES-1:0] profile_coverage,
+        output [2:0] profile_mem_events,
+        output render_start_pulse,
+        output frame_swap_pulse,
+        output frame_done,
+        output rotation_done,
+        output running,
+        output [7:0] frame_index,
+        output [9:0] theta,
+        output [13:0] face_index,
+        output ssram_clk,
+        output [18:0] ssram_addr,
+        inout [31:0] ssram_dq,
+        input [31:0] phy_rdata,
+        output [31:0] phy_wdata,
+        output phy_drive,
+        output [1:0] ssram_ce_n,
+        output ssram_oe_n,
+        output ssram_we_n,
+        output ssram_adsc_n,
+        output ssram_adsp_n,
+        output ssram_adv_n,
+        output ssram_gw_n,
+        output [3:0] ssram_be_n,
+        output flash_ce_n,
+        output flash_oe_n,
+        output flash_we_n,
+        output flash_rst_n,
+        output flash_wp_n,
+        output [21:0] flash_word_addr,
+        output boot_ready,
+        output boot_error,
+        output model_loading,
+        output [3:0] boot_error_code,
+        output [19:0] boot_words_copied,
+        output [19:0] boot_words_mem_diag,
+        output [31:0] boot_flash_header,
+        output [31:0] fault_expected_data,
+        output [31:0] fault_actual_data,
+        output [19:0] fault_word_index,
+        output [19:0] fault_ssram_addr,
+        output z_fault,
+        output video_underflow,
+        output mem_fault
+    );</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="01" id="mod-Scene_Controller"><div class="mod-heading"><span>Gerenciamento da cena</span><span>×1</span></div><h3><code>Scene_Controller</code></h3><small class="mod-path">rtl/scene/Scene_Controller.v</small><p class="mod-purpose">Controla a cena e a sequência de renderização.</p><dl><dt>Entradas principais</dt><dd>Eventos dos botões, modo/direção dos switches, modelo e geometria prontos, status da GPU e troca de quadro.</dd><dt>Funcionamento</dt><dd>Seleciona 25 modelos circularmente, ajusta zoom, eixo e velocidade; mantém fase angular independente do FPS. Coordena limpeza, envio de faces e término do quadro com o pipeline e o swap. Modelos mecânicos iniciam sem rotação global.</dd><dt>Saídas principais</dt><dd>ID ativo, índice de face, theta, câmera Z, eixo, comandos de limpeza/start e status de quadro.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">Scene_Render_System (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Scene_Controller
+    #(
+        parameter integer FRAME_COUNT = 128,
+        parameter [9:0] THETA_STEP = 10'd8,
+        parameter integer WAIT_FOR_SWAP = 0,
+        parameter integer AUTO_REPEAT = 0,
+        parameter integer LIVE_CONTROLS = 0,
+        parameter integer TIME_ROTATION_ENABLE = 0,
+
+        parameter integer ANGLE_TICK_CYCLES = 117188,
+        parameter signed [31:0] CAMERA_Z_INIT_Q16 = 32'sh0008_0000,
+        parameter signed [31:0] Z_STEP_Q16 = 32'sh0000_8000,
+        parameter signed [31:0] Z_MIN_Q16 = 32'sh0004_0000,
+        parameter signed [31:0] Z_MAX_Q16 = 32'sh0010_0000,
+        parameter integer ROTATE_Y_INIT = 1,
+        parameter integer USE_CATALOG = 0,
+        parameter integer EXTENDED_CONTROLS = 0,
+        parameter integer PIPELINED_SUBMIT = 0,
+        parameter integer OVERLAP_CLEAR = 0
+    )
+    (
+        input clk,
+        input rst,
+        input start_run,
+        input gpu_ready,
+        input gpu_done,
+        input gpu_busy,
+        input frame_swapped,
+        input zoom_out_pulse,
+        input zoom_in_pulse,
+        input toggle_axis_pulse,
+        input toggle_model_pulse,
+        input reverse_models,
+        input speed_mode,
+        input model_ready,
+        input geometry_ready,
+        input [13:0] catalog_face_count,
+        output reg signed [31:0] camera_z_live,
+        output reg rotate_y_live,
+        output gpu_clear_frame,
+        output gpu_start,
+        output [13:0] face_index,
+        output reg [4:0] model_select_active,
+        output [9:0] theta,
+        output [7:0] frame_index,
+        output frame_done,
+        output reg rotation_done,
+        output running,
+        output [2:0] profile_scene_events
+    );</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="01" id="mod-Model_Light_Direction"><div class="mod-heading"><span>Gerenciamento da cena</span><span>×1</span></div><h3><code>Model_Light_Direction</code></h3><small class="mod-path">rtl/scene/Model_Light_Direction.v</small><p class="mod-purpose">Seleciona a direção da luz para cada modelo.</p><dl><dt>Entradas principais</dt><dd>ID do modelo e vetor de luz padrão Q16.16.</dd><dt>Funcionamento</dt><dd>Multiplexa vetores direcionais constantes por ID; usa o vetor padrão quando não há configuração específica.</dd><dt>Saídas principais</dt><dd>Componentes Lx, Ly e Lz em Q16.16.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">Scene_Render_System (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Model_Light_Direction
+(
+    input [4:0] model_id,
+    input signed [31:0] default_x,
+    input signed [31:0] default_y,
+    input signed [31:0] default_z,
+    output reg signed [31:0] out_x,
+    output reg signed [31:0] out_y,
+    output reg signed [31:0] out_z
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="01" id="mod-GPU_Performance_Counter"><div class="mod-heading"><span>Telemetria e saída física VGA</span><span>×1</span></div><h3><code>GPU_Performance_Counter</code></h3><small class="mod-path">rtl/platform/display/GPU_Performance_Counter.v</small><p class="mod-purpose">Mede desempenho e eventos internos da renderização.</p><dl><dt>Entradas principais</dt><dd>Eventos de início/fim do quadro, swaps, eventos dos estágios, cobertura das lanes, eventos de memória e ready da FIFO.</dd><dt>Funcionamento</dt><dd>Calibrado para 60 MHz e 16 lanes. Conta swaps confirmados por segundo e duração da renderização (inclui limpeza, exclui espera de VBlank). Acumula tempos de eventos sobrepostos, cobertura com popcount balanceado e estatísticas do domínio de memória. Publica snapshots coerentes.</dd><dt>Saídas principais</dt><dd>Mailbox de 170 bits e mailbox_valid para a FIFO de telemetria.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">DE2i150_GPU_Top (1)</dd></dl><p class="note">A interface mostra os parâmetros padrão declarados no módulo; a configuração de topo V5.16 utiliza 16 lanes e sobrescreve os parâmetros necessários.</p><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module GPU_Performance_Counter
+    #(
+        parameter integer CLOCK_HZ = 30000000,
+        parameter integer LANES = 16,
+        parameter integer MEM_WINDOW_BITS = 24
+    )
+    (
+        input clk,
+        input rst_n,
+        input render_start,
+        input render_done,
+        input frame_swapped,
+        input mailbox_ready,
+        input fifo_reset_n,
+        input [10:0] profile_events,
+        input profile_group_launch,
+        input [LANES-1:0] profile_coverage,
+        input clk_mem, input rst_mem, input [2:0] profile_mem_events,
+        output reg [169:0] mailbox_data,
+        output reg mailbox_valid
+    );</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="01" id="mod-Hex7Seg"><div class="mod-heading"><span>Telemetria e saída física VGA</span><span>×8</span></div><h3><code>Hex7Seg</code></h3><small class="mod-path">rtl/platform/display/Hex7Seg.v</small><p class="mod-purpose">Decodifica um dígito hexadecimal para display de sete segmentos.</p><dl><dt>Entradas principais</dt><dd>Nibble de 4 bits.</dd><dt>Funcionamento</dt><dd>Tabela combinacional seleciona o padrão dos segmentos ativos em nível baixo.</dd><dt>Saídas principais</dt><dd>Vetor de 7 segmentos.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">DE2i150_GPU_Top (8)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Hex7Seg
+(
+    input [3:0] nibble,
+    output reg [6:0] seg
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="01" id="mod-VGA_HUD"><div class="mod-heading"><span>Telemetria e saída física VGA</span><span>×1</span></div><h3><code>VGA_HUD</code></h3><small class="mod-path">rtl/platform/display/VGA_HUD.v</small><p class="mod-purpose">Sobrepõe informações de desempenho à imagem.</p><dl><dt>Entradas principais</dt><dd>RGB332, coordenadas/sincronismos VGA, snapshot de 170 bits e habilitação assíncrona do profiling.</dd><dt>Funcionamento</dt><dd>Recebe snapshots já no domínio VGA por FIFO, sincroniza a habilitação do painel expandido e congela as informações no VBlank. Sobrepõe caracteres e fundo sem interromper o consumo de pixels.</dd><dt>Saídas principais</dt><dd>RGB332 com HUD e sincronismos registrados.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">DE2i150_GPU_Top (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module VGA_HUD
+    #(
+        parameter integer PANEL_X = 12,
+        parameter integer PANEL_Y = 12
+    )
+    (
+        input clk,
+        input rst_n,
+        input [10:0] pixel_x,
+        input [9:0] pixel_y,
+        input pixel_active,
+        input [7:0] rgb_in,
+        input hsync_in, input vsync_in,
+        input [169:0] mailbox_data,
+        input mailbox_valid,
+        input profile_enable_async,
+        output reg [7:0] rgb_out,
+        output reg hsync_out, output reg vsync_out
+    );</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="01" id="mod-VGA_RGB332_Adapter"><div class="mod-heading"><span>Telemetria e saída física VGA</span><span>×1</span></div><h3><code>VGA_RGB332_Adapter</code></h3><small class="mod-path">rtl/platform/display/VGA_RGB332_Adapter.v</small><p class="mod-purpose">Adapta a cor e os sinais para o DAC VGA.</p><dl><dt>Entradas principais</dt><dd>RGB332, HS, VS e clock de pixel.</dd><dt>Funcionamento</dt><dd>Expande os 3 bits de R/G e 2 bits de B para 8 bits por canal mediante replicação de bits; encaminha sinais de vídeo. Não acrescenta detalhe cromático.</dd><dt>Saídas principais</dt><dd>RGB888 e sinais físicos VGA.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">DE2i150_GPU_Top (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module VGA_RGB332_Adapter
+    (
+        input [7:0] rgb332,
+        input hsync,
+        input vsync,
+        input pixel_clk,
+        output [7:0] VGA_R,
+        output [7:0] VGA_G,
+        output [7:0] VGA_B,
+        output VGA_CLK,
+        output VGA_HS,
+        output VGA_VS,
+        output VGA_BLANK_N,
+        output VGA_SYNC_N
+    );</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="02" id="mod-Asset_System"><div class="mod-heading"><span>Boot e catálogo</span><span>×1</span></div><h3><code>Asset_System</code></h3><small class="mod-path">rtl/assets/boot/Asset_System.v</small><p class="mod-purpose">Integra o boot, carga e streaming dos recursos.</p><dl><dt>Entradas principais</dt><dd>Modelo selecionado, índice de face, tempo de animação, clocks/resets e respostas de memória.</dd><dt>Funcionamento</dt><dd>Coordena Flash, bootloader, DMA e streamer; utiliza pontes CDC e arbitra leituras compartilhadas. Mantém a geometria na SSRAM e carrega a textura ativa.</dd><dt>Saídas principais</dt><dd>Face de 224 bits, pose de 128 bits, escritas de textura, requisições de memória e status.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">Scene_Render_System (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Asset_System
+#(parameter integer MEM_CLOCK_MHZ=60, parameter integer REGISTERED_PHY=0, parameter integer COMMON_FIFO_RESET=0, parameter integer ENABLE_ANIMATION=0, parameter integer FAST_STATIC=0)
+(
+    input clk_gpu, input clk_mem,
+    input rst_gpu_n, input rst_mem_n, input fifo_reset_n,
+    input [4:0] selected_model,
+    input [13:0] geometry_face_index,
+    input geometry_render_start,
+    output geometry_face_valid,
+    output [223:0] geometry_face_word,
+    output geometry_stream_fault,
+    input [16:0] animation_tick, input animation_frame_open,
+    output [127:0] geometry_face_pose, output geometry_face_pose_quad,
+    input [15:0] flash_dq_in,
+    output [21:0] flash_word_addr,
+    output flash_ce_n,output flash_oe_n,output flash_we_n,
+    output flash_rst_n,output flash_wp_n,
+    output b_req_valid,input b_req_ready,output b_req_write,
+    output [19:0] b_req_addr,output [31:0] b_req_wdata,
+    input b_rsp_valid,input [31:0] b_rsp_rdata,
+    output d_req_valid,input d_req_ready,output [19:0] d_req_addr,
+    input d_rsp_valid,input [31:0] d_rsp_rdata,
+    output geom_wr_en,output [13:0] geom_wr_addr,output [223:0] geom_wr_data,
+    output tex_wr_en,output [11:0] tex_wr_addr,output [31:0] tex_wr_data,
+    output model_ready,output model_busy,output boot_ready_gpu,
+    output error,output [3:0] error_code,
+    output [19:0] words_copied,
+    output [31:0] flash_header_observed,
+    output [31:0] fault_expected_data,
+    output [31:0] fault_actual_data,
+    output [19:0] fault_word_index,
+    output [19:0] fault_ssram_addr,
+    output [13:0] catalog_face_count,
+    output boot_done_mem_diag,
+    output [19:0] boot_words_mem_diag,
+    output [31:0] diag448_flash,
+    output [31:0] diag448_write,
+    output [31:0] diag448_read,
+    output [2:0] diag448_seen,
+    input [3:0] diag_dma_page,
+    output [31:0] diag_dma_gpu_data,
+    output [31:0] diag_dma_mem_data
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="02" id="mod-Flash_Controller"><div class="mod-heading"><span>Boot e catálogo</span><span>×1</span></div><h3><code>Flash_Controller</code></h3><small class="mod-path">rtl/assets/boot/Flash_Controller.v</small><p class="mod-purpose">Executa leituras na Flash paralela da placa.</p><dl><dt>Entradas principais</dt><dd>Pedido de leitura com endereço de 22 bits, dados físicos de 16 bits e clock/reset.</dd><dt>Funcionamento</dt><dd>Sequencia reset, seleção, espera e captura de dados da Flash; não realiza gravação.</dd><dt>Saídas principais</dt><dd>Resposta de 16 bits e sinais físicos de controle/endereço da Flash.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">Asset_System (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Flash_Controller
+#(parameter integer WAIT_CYCLES = 12,
+  parameter integer RESET_LOW_CYCLES = 128,
+  parameter integer RESET_RECOVERY_CYCLES = 256,
+  parameter integer RELEASE_CYCLES = 0)
+(
+    input clk,
+    input rst_n,
+    input req_valid,
+    output req_ready,
+    input [21:0] req_addr,
+    output reg rsp_valid,
+    output reg [15:0] rsp_data,
+    input [15:0] flash_dq_in,
+    output [21:0] flash_word_addr,
+    output flash_ce_n,
+    output flash_oe_n,
+    output flash_we_n,
+    output flash_rst_n,
+    output flash_wp_n
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="02" id="mod-Asset_Bootloader"><div class="mod-heading"><span>Boot e catálogo</span><span>×1</span></div><h3><code>Asset_Bootloader</code></h3><small class="mod-path">rtl/assets/boot/Asset_Bootloader.v</small><p class="mod-purpose">Copia e valida a imagem de assets na inicialização.</p><dl><dt>Entradas principais</dt><dd>Respostas da Flash x16 e da SSRAM x32, sinais de aceite e reset.</dd><dt>Funcionamento</dt><dd>Lê o cabeçalho, reúne duas metades em palavras de 32 bits, mapeia endereços e transfere os dados para a SSRAM; verifica a integridade e sinaliza falhas.</dd><dt>Saídas principais</dt><dd>Pedidos de leitura Flash, escrita/leitura SSRAM, boot_done, códigos e contagem de diagnóstico.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">Asset_System (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Asset_Bootloader
+#(
+    parameter [21:0] FLASH_BASE_WORD = 22'h080000,
+    parameter [19:0] SSRAM_BASE_WORD = 20'h20000,
+    parameter [19:0] MAX_WORDS = 20'd786431,
+    parameter [27:0] TIMEOUT_CYCLES = 28'd240000000
+)
+(
+    input clk,
+    input rst_n,
+    output flash_req_valid,
+    input flash_req_ready,
+    output [21:0] flash_req_addr,
+    input flash_rsp_valid,
+    input [15:0] flash_rsp_data,
+    output boot_req_valid,
+    output boot_req_write,
+    input boot_req_ready,
+    output [19:0] boot_req_addr,
+    output [31:0] boot_req_wdata,
+    input boot_rsp_valid,
+    input [31:0] boot_rsp_rdata,
+    output reg boot_done,
+    output reg boot_fault,
+    output reg [3:0] fault_code,
+    output reg [19:0] words_copied,
+    output [31:0] flash_header_observed,
+
+    output reg [31:0] fault_expected_data,
+    output reg [31:0] fault_actual_data,
+    output reg [19:0] fault_word_index,
+    output reg [19:0] fault_ssram_addr
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="02" id="mod-Asset_Address_Map"><div class="mod-heading"><span>Boot e catálogo</span><span>×2</span></div><h3><code>Asset_Address_Map</code></h3><small class="mod-path">rtl/assets/boot/Asset_Address_Map.v</small><p class="mod-purpose">Traduz endereços lógicos dos assets em endereços físicos da SSRAM.</p><dl><dt>Entradas principais</dt><dd>Offset lógico em palavras de 32 bits.</dd><dt>Funcionamento</dt><dd>Mapeia os offsets em duas regiões de assets, desviando das regiões reservadas aos framebuffers, e verifica se o offset está dentro da capacidade.</dd><dt>Saídas principais</dt><dd>Endereço físico de 20 bits e valid.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">Asset_Bootloader (1), Geometry_SSRAM_Stream (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Asset_Address_Map
+(
+    input [19:0] logical_word,
+    output [19:0] physical_word,
+    output valid
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="02" id="mod-Model_Manager"><div class="mod-heading"><span>Boot e catálogo</span><span>×1</span></div><h3><code>Model_Manager</code></h3><small class="mod-path">rtl/assets/boot/Model_Manager.v</small><p class="mod-purpose">Gerencia a disponibilidade do modelo selecionado.</p><dl><dt>Entradas principais</dt><dd>ID solicitado, status do boot e conclusão/falha do DMA.</dd><dt>Funcionamento</dt><dd>Espera o boot, dispara a carga quando necessário e impede o uso do modelo até o DMA finalizar a transferência correspondente.</dd><dt>Saídas principais</dt><dd>Comando e ID para DMA, model_ready, load_busy e fault.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">Asset_System (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Model_Manager
+(
+    input clk,
+    input rst_n,
+    input boot_done_sync,
+    input boot_fault_sync,
+    input [4:0] selected_model,
+    output dma_start,
+    output [4:0] dma_model,
+    input dma_done,
+    input dma_fault,
+    output model_ready,
+    output reg load_busy,
+    output reg fault
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="02" id="mod-Model_DMA"><div class="mod-heading"><span>Boot e catálogo</span><span>×1</span></div><h3><code>Model_DMA</code></h3><small class="mod-path">rtl/assets/boot/Model_DMA.v</small><p class="mod-purpose">Carrega os descritores e a textura do modelo ativo.</p><dl><dt>Entradas principais</dt><dd>ID e comando de carga, respostas de leitura SSRAM.</dd><dt>Funcionamento</dt><dd>Lê quatro campos do descritor, valida os limites e copia 4096 palavras de textura para o cache. A geometria permanece na SSRAM para streaming sob demanda.</dd><dt>Saídas principais</dt><dd>Endereço base da geometria, número de faces, escritas do cache e done/fault/busy.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">Asset_System (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Model_DMA
+#(parameter [19:0] SSRAM_BASE_WORD = 20'h20000)
+(
+    input clk,
+    input rst_n,
+    input start,
+    input [4:0] model_id,
+    output read_req_valid,
+    input read_req_ready,
+    output [19:0] read_req_addr,
+    input read_rsp_valid,
+    input [31:0] read_rsp_data,
+    output geom_wr_en,
+    output [13:0] geom_wr_addr,
+    output [223:0] geom_wr_data,
+    output tex_wr_en,
+    output [11:0] tex_wr_addr,
+    output [31:0] tex_wr_data,
+    output reg done,
+    output reg fault,
+    output reg busy,
+    output reg [13:0] loaded_face_count,
+    output reg [19:0] geometry_base_word
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="02" id="mod-Model_Catalog"><div class="mod-heading"><span>Boot e catálogo</span><span>×1</span></div><h3><code>Model_Catalog</code></h3><small class="mod-path">rtl/assets/boot/Model_Catalog.v</small><p class="mod-purpose">Localiza os campos dos descritores dos modelos.</p><dl><dt>Entradas principais</dt><dd>ID do modelo e índice do campo (0 a 3).</dd><dt>Funcionamento</dt><dd>Calcula offset lógico 4 + 4 × ID + campo e usa Asset_Address_Map para tradução física; valida IDs 0 a 24.</dd><dt>Saídas principais</dt><dd>Endereço físico do descritor e indicador de validade.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">Model_DMA (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Model_Catalog
+(
+    input [4:0] model_id,
+    input [1:0] field_id,
+    output [19:0] descriptor_addr,
+    output model_id_valid
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="02" id="mod-Geometry_SSRAM_Stream"><div class="mod-heading"><span>Streaming e transporte</span><span>×1</span></div><h3><code>Geometry_SSRAM_Stream</code></h3><small class="mod-path">rtl/assets/stream/Geometry_SSRAM_Stream.v</small><p class="mod-purpose">Entrega faces e poses sob demanda.</p><dl><dt>Entradas principais</dt><dd>ID, índice e quantidade de faces, base geométrica, tick e respostas de leitura.</dd><dt>Funcionamento</dt><dd>Para modelos estáticos (IDs 0–20), antecipa até oito palavras pendentes e mantém FIFO de 32 faces; cada face contém sete palavras. Nos modelos de animação (21–24), usa o caminho serial de faces/poses, com prefetch de face e estabilidade até o consumo.</dd><dt>Saídas principais</dt><dd>Face de 224 bits, pose, modo compacto, validade e falha.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">Asset_System (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Geometry_SSRAM_Stream
+#(parameter integer ENABLE_ANIMATION=0, parameter integer FAST_STATIC=0)
+(
+    input clk,
+    input rst_n,
+    input model_ready,
+    input [4:0] model_select,
+    input [13:0] face_index,
+    input [13:0] face_count,
+    input [19:0] geometry_base_word,
+    input render_start,
+    output read_req_valid,
+    input read_req_ready,
+    output [19:0] read_req_addr,
+    input read_rsp_valid,
+    input [31:0] read_rsp_data,
+    output face_valid,
+    output [223:0] face_word,
+    output fault,
+    input [16:0] animation_tick,
+    output [127:0] face_pose,
+    output face_pose_quad
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="02" id="mod-Geometry_Word_Decoder"><div class="mod-heading"><span>Streaming e transporte</span><span>×1</span></div><h3><code>Geometry_Word_Decoder</code></h3><small class="mod-path">rtl/assets/stream/Geometry_Word_Decoder.v</small><p class="mod-purpose">Converte o formato compactado da face no formato do pipeline.</p><dl><dt>Entradas principais</dt><dd>Face de 224 bits, índice da face, frame e ID do modelo.</dd><dt>Funcionamento</dt><dd>Extrai coordenadas Q3.9, UV, normal Q1.10 e intensidade; expande coordenadas e normal para Q16.16. Nas partículas da fogueira aplica também um deslocamento vertical dependente do frame.</dd><dt>Saídas principais</dt><dd>Três vértices, seis componentes UV, normal e intensidade de luz predefinida.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">Scene_Render_System (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Geometry_Word_Decoder
+(
+    input [223:0] face_word,
+    input [13:0] face_index,
+    input [7:0] frame_index,
+    input [4:0] model_select,
+    output signed [31:0] v1x,v1y,v1z,
+    output signed [31:0] v2x,v2y,v2z,
+    output signed [31:0] v3x,v3y,v3z,
+    output signed [31:0] u0,v0,u1,v1,u2,v2,
+    output signed [31:0] normal_x,normal_y,normal_z,
+    output [16:0] light_intensity
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="02" id="mod-Model_Read_Arbiter_GPU"><div class="mod-heading"><span>Streaming e transporte</span><span>×1</span></div><h3><code>Model_Read_Arbiter_GPU</code></h3><small class="mod-path">rtl/assets/stream/Model_Read_Arbiter_GPU.v</small><p class="mod-purpose">Compartilha a porta de leitura entre DMA e geometria.</p><dl><dt>Entradas principais</dt><dd>Requisições dos dois clientes e resposta da ponte de leitura.</dd><dt>Funcionamento</dt><dd>Concede prioridade ao DMA quando ocioso. Permite até oito leituras de geometria pendentes na configuração final, mantendo o proprietário até drenar todas as respostas; não mistura respostas de DMA e geometria.</dd><dt>Saídas principais</dt><dd>Pedido à ponte e respostas individuais ao DMA ou streamer.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">Asset_System (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Model_Read_Arbiter_GPU #(parameter integer GEOM_WINDOW=1)
+(
+    input clk,
+    input rst_n,
+    input dma_req_valid,
+    output dma_req_ready,
+    input [19:0] dma_req_addr,
+    output dma_rsp_valid,
+    output [31:0] dma_rsp_data,
+    input geom_req_valid,
+    output geom_req_ready,
+    input [19:0] geom_req_addr,
+    output geom_rsp_valid,
+    output [31:0] geom_rsp_data,
+    output bridge_req_valid,
+    input bridge_req_ready,
+    output [19:0] bridge_req_addr,
+    input bridge_rsp_valid,
+    input [31:0] bridge_rsp_data
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="02" id="mod-Model_Read_Bridge"><div class="mod-heading"><span>Streaming e transporte</span><span>×1</span></div><h3><code>Model_Read_Bridge</code></h3><small class="mod-path">rtl/assets/stream/Model_Read_Bridge.v</small><p class="mod-purpose">Transporta leituras de assets entre GPU e memória.</p><dl><dt>Entradas principais</dt><dd>Pedidos de endereço no clock GPU e respostas de 32 bits no clock memória.</dd><dt>Funcionamento</dt><dd>Duas Async_FIFO de 16 entradas (pedidos de 20 bits e respostas de 32 bits) cruzam os clocks GPU e memória, preservando valid/ready e suportando o fluxo de leituras pendentes.</dd><dt>Saídas principais</dt><dd>Pedidos no domínio de memória e respostas no domínio GPU.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">Asset_System (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Model_Read_Bridge
+#(parameter integer COMMON_FIFO_RESET=0)
+(
+    input clk_gpu, input clk_mem, input rst_gpu_n, input fifo_reset_n,
+    input gpu_req_valid, output gpu_req_ready, input [19:0] gpu_req_addr,
+    output gpu_rsp_valid, input gpu_rsp_ready, output [31:0] gpu_rsp_data,
+    output mem_req_valid, input mem_req_ready, output [19:0] mem_req_addr,
+    input mem_rsp_valid, output mem_rsp_ready, input [31:0] mem_rsp_data
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="02" id="mod-Memory_Request_CDC"><div class="mod-heading"><span>Streaming e transporte</span><span>×2</span></div><h3><code>Memory_Request_CDC</code></h3><small class="mod-path">rtl/assets/stream/Memory_Request_CDC.v</small><p class="mod-purpose">Transporta pedidos e respostas completos do boot entre domínios.</p><dl><dt>Entradas principais</dt><dd>Pacote de requisição, resposta e clocks lento/rápido.</dd><dt>Funcionamento</dt><dd>Duas FIFOs assíncronas cruzam os dados em sentidos opostos; controla um pedido pendente por cliente.</dd><dt>Saídas principais</dt><dd>Pedido no domínio rápido e resposta no domínio lento, com handshake.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">Asset_System (2)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Memory_Request_CDC
+#(parameter integer REQ_WIDTH=53, parameter integer RSP_WIDTH=32, parameter integer COMMON_FIFO_RESET=0)
+(
+    input slow_clk, input fast_clk, input rst_n, input fifo_reset_n,
+    input slow_valid, output slow_ready, input [REQ_WIDTH-1:0] slow_request,
+    output slow_rsp_valid, output [RSP_WIDTH-1:0] slow_response,
+    output fast_valid, input fast_ready, output [REQ_WIDTH-1:0] fast_request,
+    input fast_rsp_valid, input [RSP_WIDTH-1:0] fast_response
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="02" id="mod-Animation_Timer"><div class="mod-heading"><span>Animação local</span><span>×1</span></div><h3><code>Animation_Timer</code></h3><small class="mod-path">rtl/assets/animation/Animation_Timer.v</small><p class="mod-purpose">Determina o instante da animação usado no quadro.</p><dl><dt>Entradas principais</dt><dd>ID do modelo, clear_frame, frame_done e clock.</dd><dt>Funcionamento</dt><dd>Avança a base temporal a 20 Hz, reinicia ao trocar de modelo e congela o tick no início do quadro. O período é selecionado por modelo.</dd><dt>Saídas principais</dt><dd>frame_tick de 17 bits e frame_open.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">Scene_Render_System (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Animation_Timer # (parameter integer TICK_CYCLES=2500000)
+(
+ input clk, rst_n,
+ input [4:0] model_id,
+ input clear_frame, frame_done,
+ output reg [16:0] frame_tick,
+ output reg frame_open
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="02" id="mod-Animation_Track_Address"><div class="mod-heading"><span>Animação local</span><span>×1</span></div><h3><code>Animation_Track_Address</code></h3><small class="mod-path">rtl/assets/animation/Animation_Track_Address.v</small><p class="mod-purpose">Calcula o endereço da pose de um grupo animado.</p><dl><dt>Entradas principais</dt><dd>ID do modelo, grupo de 10 bits, tick e start.</dd><dt>Funcionamento</dt><dd>Consulta constantes de localização/período das tracks e calcula o índice temporal e o endereço com aritmética sequencial; seleciona formato de pose.</dd><dt>Saídas principais</dt><dd>Endereço de 20 bits, quad_mode, valid e fault.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">Geometry_SSRAM_Stream (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Animation_Track_Address
+(
+ input clk,rst_n,start,
+ input [4:0] model_id,input [9:0] group_id,input [16:0] tick,
+ output reg valid, output reg [19:0] addr, output reg quad_mode,
+ output reg fault
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="02" id="mod-Animation_Face_Adapter"><div class="mod-heading"><span>Animação local</span><span>×1</span></div><h3><code>Animation_Face_Adapter</code></h3><small class="mod-path">rtl/assets/animation/Animation_Face_Adapter.v</small><p class="mod-purpose">Transforma a geometria local das peças animadas.</p><dl><dt>Entradas principais</dt><dd>Face original, pose, modo de pose, ID e índice da face.</dd><dt>Funcionamento</dt><dd>Aplica R·v+t aos três vértices e R·n à normal, reutilizando três multiplicadores 12×9. Também trata poses compactas; faces sem animação passam diretamente.</dd><dt>Saídas principais</dt><dd>Face transformada de 224 bits e ready.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">Scene_Render_System (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Animation_Face_Adapter
+(
+ input clk,rst_n,frame_open,
+ input [4:0] model_id,
+ input [13:0] face_index,
+ input face_valid,
+ input [223:0] face_word,
+ input [127:0] face_pose,
+ input face_pose_quad,
+ output ready,
+ output [223:0] transformed_word
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="03" id="mod-GPU"><div class="mod-heading"><span>Controle do núcleo</span><span>×1</span></div><h3><code>GPU</code></h3><small class="mod-path">rtl/graphics/core/GPU.v</small><p class="mod-purpose">Integra o pipeline gráfico elástico de 16 lanes e o subsistema de memória.</p><dl><dt>Entradas principais</dt><dd>Triângulos, UV, normal, luz, câmera, theta, comandos, clocks e dados de memória/textura.</dd><dt>Funcionamento</dt><dd>Sobrepõe Vertex Shader, Triangle Setup, preparação antecipada de atributos e rasterização de triângulos distintos. O caminho ativo usa EARLY_ATTR, OPT_TRAVERSAL e PIPE_Z_READ; integra teste Z, textura, cor, double framebuffer e profiling.</dd><dt>Saídas principais</dt><dd>Ready/busy/done, vídeo RGB332, swap, interfaces de memória e sinais de profiling.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">Scene_Render_System (1)</dd></dl><p class="note">A interface mostra os parâmetros padrão declarados no módulo; a configuração de topo V5.16 utiliza 16 lanes e sobrescreve os parâmetros necessários.</p><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module GPU
+    #(
+        parameter signed [31:0] CAMERA_Z_Q16 = 32'sd0,
+        parameter integer ROTATE_Y = 0,
+        parameter integer LIVE_TRANSFORM = 0,
+        parameter integer EXTERNAL_PHY = 0,
+        parameter integer COMMON_FIFO_RESET = 0,
+        parameter integer RASTER_LANES = 8
+    )(
+        input clk,
+        input clk_vga,
+        input clk_mem,
+        input [1:0] diag_mode,
+        input diag_boot_done_mem,
+        input [19:0] diag_boot_words_copied,
+        output [31:0] diag_engine_counts,
+        output [31:0] diag_arbit_counts,
+        input rst_mem,
+        input fifo_reset_n,
+        input frame_complete,
+        output frame_swapped,
+        output video_underflow,
+        output mem_fault,
+        input rst,
+        input rst_vga,
+        input clear_frame,
+        input start,
+        input [9:0] theta,
+        input [4:0] model_select,
+        input light_override_valid,
+        input [16:0] light_override_intensity,
+        input signed [31:0] camera_z_live,
+        input rotate_y_live,
+        input signed [31:0] v1x, v1y, v1z,
+        input signed [31:0] v2x, v2y, v2z,
+        input signed [31:0] v3x, v3y, v3z,
+        input signed [31:0] u0, u1, u2,
+        input signed [31:0] v0, v1, v2,
+        input signed [31:0] normal_x, normal_y, normal_z,
+        input signed [31:0] light_x, light_y, light_z,
+        output ready,
+        output busy,
+        output done,
+        output draw_valid,
+        output vga_hsync,
+        output vga_vsync,
+        output [7:0] vga_rgb332,
+        output [10:0] vga_pixel_x,
+        output [9:0] vga_pixel_y,
+        output vga_pixel_active,
+
+        output ssram_clk,
+        output [18:0] ssram_addr,
+        inout [31:0] ssram_dq,
+        input [31:0] phy_rdata,
+        output [31:0] phy_wdata,
+        output phy_drive,
+        output [1:0] ssram_ce_n,
+        output ssram_oe_n,
+        output ssram_we_n,
+        output ssram_adsc_n,
+        output ssram_adsp_n,
+        output ssram_adv_n,
+        output ssram_gw_n,
+        output [3:0] ssram_be_n,
+        output flash_ce_n,
+        output flash_oe_n,
+        output flash_we_n,
+        output flash_rst_n,
+        output flash_wp_n,
+        input asset_b_req_valid,output asset_b_req_ready,input asset_b_req_write,
+        input [19:0] asset_b_req_addr,input [31:0] asset_b_req_wdata,
+        output asset_b_rsp_valid,output [31:0] asset_b_rsp_rdata,
+        input asset_d_req_valid,output asset_d_req_ready,
+        input [19:0] asset_d_req_addr,output asset_d_rsp_valid,
+        output [31:0] asset_d_rsp_rdata,
+        input asset_tex_wr_en,input [11:0] asset_tex_wr_addr,
+        input [31:0] asset_tex_wr_data,
+        output z_fault,
+        output [7:0] profile_gpu_events,
+        output profile_group_launch,
+        output [RASTER_LANES-1:0] profile_coverage,
+        output [2:0] profile_mem_events
+    );</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="03" id="mod-GPU_Command_Controller"><div class="mod-heading"><span>Controle do núcleo</span><span>×1</span></div><h3><code>GPU_Command_Controller</code></h3><small class="mod-path">rtl/graphics/core/GPU_Command_Controller.v</small><p class="mod-purpose">Coordena os estágios elásticos e o fluxo de triângulos.</p><dl><dt>Entradas principais</dt><dd>Start/clear, prontidão e conclusão de VS, TS, atributos, raster, pixel e memórias.</dd><dt>Funcionamento</dt><dd>FSMs independentes controlam os estados de Vertex, Setup, Attribute e Raster. Transferem pacotes somente quando o estágio seguinte está livre. Permite sobrepor limpeza com os estágios iniciais; raster aguarda Z pronto e o fim do triângulo aguarda o escoamento dos pixels.</dd><dt>Saídas principais</dt><dd>Enables de captura, comandos de estágios, ready/busy/done, draw_valid e eventos de profiling.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">GPU (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module GPU_Command_Controller #(parameter integer EARLY_ATTR=0, parameter integer OVERLAP_CLEAR=0)
+    (
+        input clk,
+        input rst,
+        input clear_frame,
+        input start,
+        input z_ready,
+        input fb_ready,
+        input z_clear_busy,
+        input fb_clear_busy,
+        input vertex_done,
+        input vertex_valid,
+        input vertex_invalid_z,
+        input vertex_overflow,
+        input vertex_div_zero,
+        input setup_done,
+        input setup_valid,
+        input raster_done,
+        input pixel_stage_valid,
+        input pixel_busy,
+        input pixel_stage_ready,
+        output ready,
+        output busy,
+        output reg done,
+        output reg draw_valid,
+        output vertex_start,
+        output setup_start,
+        output raster_start,
+        output z_clear_start,
+        output fb_clear_start,
+        output rs_group_ready,
+        output capture_input,
+        output capture_vertex,
+        output capture_packet,
+        output packet_setup_valid,
+        output profile_drain,
+        output profile_overlap,
+        input attr_done, input attr_error,
+        output attr_start, output capture_raster, output attr_packet_valid,
+        output profile_attr_active
+    );</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="03" id="mod-GPU_Stage_Registers"><div class="mod-heading"><span>Controle do núcleo</span><span>×1</span></div><h3><code>GPU_Stage_Registers</code></h3><small class="mod-path">rtl/graphics/core/GPU_Stage_Registers.v</small><p class="mod-purpose">Armazena dados entre estágios do pipeline.</p><dl><dt>Entradas principais</dt><dd>Dados de entrada, saídas do Vertex Shader e Triangle Setup, enables de captura.</dd><dt>Funcionamento</dt><dd>Mantém bancos de entrada, saída de vértices e pacote de setup com enables de captura independentes. O banco adicional de transferência para raster está no próprio GPU.v; os registradores não contêm FSM.</dd><dt>Saídas principais</dt><dd>Pacotes registrados de vértices, normais, luz, UV e parâmetros de rasterização.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">GPU (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module GPU_Stage_Registers
+    (
+        input clk,
+        input rst,
+        input capture_input,
+        input capture_vertex,
+        input capture_packet,
+        input setup_valid,
+        input [9:0] theta,
+        input signed [31:0] v1x,
+        input signed [31:0] v1y,
+        input signed [31:0] v1z,
+        input signed [31:0] v2x,
+        input signed [31:0] v2y,
+        input signed [31:0] v2z,
+        input signed [31:0] v3x,
+        input signed [31:0] v3y,
+        input signed [31:0] v3z,
+        input signed [31:0] normal_x,
+        input signed [31:0] normal_y,
+        input signed [31:0] normal_z,
+        input signed [31:0] light_x,
+        input signed [31:0] light_y,
+        input signed [31:0] light_z,
+        input signed [31:0] u0,
+        input signed [31:0] v0,
+        input signed [31:0] u1,
+        input signed [31:0] v1,
+        input signed [31:0] u2,
+        input signed [31:0] v2,
+        output reg [9:0] input_theta,
+        output reg signed [31:0] input_v1x,
+        output reg signed [31:0] input_v1y,
+        output reg signed [31:0] input_v1z,
+        output reg signed [31:0] input_v2x,
+        output reg signed [31:0] input_v2y,
+        output reg signed [31:0] input_v2z,
+        output reg signed [31:0] input_v3x,
+        output reg signed [31:0] input_v3y,
+        output reg signed [31:0] input_v3z,
+        output reg signed [31:0] input_nx,
+        output reg signed [31:0] input_ny,
+        output reg signed [31:0] input_nz,
+        output reg signed [31:0] input_lx,
+        output reg signed [31:0] input_ly,
+        output reg signed [31:0] input_lz,
+        output reg signed [31:0] input_u0,
+        output reg signed [31:0] input_v0,
+        output reg signed [31:0] input_u1,
+        output reg signed [31:0] input_v1,
+        output reg signed [31:0] input_u2,
+        output reg signed [31:0] input_v2,
+        output reg signed [31:0] r_v1x,
+        output reg signed [31:0] r_v1y,
+        output reg signed [31:0] r_v1z,
+        output reg signed [31:0] r_v2x,
+        output reg signed [31:0] r_v2y,
+        output reg signed [31:0] r_v2z,
+        output reg signed [31:0] r_v3x,
+        output reg signed [31:0] r_v3y,
+        output reg signed [31:0] r_v3z,
+        output reg signed [31:0] r_nx,
+        output reg signed [31:0] r_ny,
+        output reg signed [31:0] r_nz,
+        output reg signed [31:0] r_lx,
+        output reg signed [31:0] r_ly,
+        output reg signed [31:0] r_lz,
+        output reg signed [31:0] r_u0,
+        output reg signed [31:0] r_v0,
+        output reg signed [31:0] r_u1,
+        output reg signed [31:0] r_v1,
+        output reg signed [31:0] r_u2,
+        output reg signed [31:0] r_v2,
+        output reg packet_valid,
+        output reg signed [66:0] packet_F_AB,
+        output reg signed [66:0] packet_dx_AB,
+        output reg signed [66:0] packet_dy_AB,
+        output reg signed [66:0] packet_F_BC,
+        output reg signed [66:0] packet_dx_BC,
+        output reg signed [66:0] packet_dy_BC,
+        output reg signed [66:0] packet_F_CA,
+        output reg signed [66:0] packet_dx_CA,
+        output reg signed [66:0] packet_dy_CA,
+        output reg signed [66:0] packet_area,
+        output reg signed [31:0] packet_bbox_min_x,
+        output reg signed [31:0] packet_bbox_max_x,
+        output reg signed [31:0] packet_bbox_min_y,
+        output reg signed [31:0] packet_bbox_max_y,
+        output reg signed [31:0] packet_start_x,
+        output reg signed [31:0] packet_start_y,
+        output reg packet_tl_ab,
+        output reg packet_tl_bc,
+        output reg packet_tl_ca,
+        output reg [15:0] packet_z0,
+        output reg [15:0] packet_z1,
+        output reg [15:0] packet_z2,
+        output reg signed [31:0] packet_u0,
+        output reg signed [31:0] packet_v0,
+        output reg signed [31:0] packet_u1,
+        output reg signed [31:0] packet_v1,
+        output reg signed [31:0] packet_u2,
+        output reg signed [31:0] packet_v2,
+        output reg [16:0] packet_light,
+        input signed [31:0] vs_v1x,
+        input signed [31:0] vs_v1y,
+        input signed [31:0] vs_v1z,
+        input signed [31:0] vs_v2x,
+        input signed [31:0] vs_v2y,
+        input signed [31:0] vs_v2z,
+        input signed [31:0] vs_v3x,
+        input signed [31:0] vs_v3y,
+        input signed [31:0] vs_v3z,
+        input signed [31:0] vs_nx,
+        input signed [31:0] vs_ny,
+        input signed [31:0] vs_nz,
+        input signed [66:0] ts_F_AB,
+        input signed [66:0] ts_dx_AB,
+        input signed [66:0] ts_dy_AB,
+        input signed [66:0] ts_F_BC,
+        input signed [66:0] ts_dx_BC,
+        input signed [66:0] ts_dy_BC,
+        input signed [66:0] ts_F_CA,
+        input signed [66:0] ts_dx_CA,
+        input signed [66:0] ts_dy_CA,
+        input signed [66:0] ts_area,
+        input signed [31:0] ts_bbox_min_x,
+        input signed [31:0] ts_bbox_max_x,
+        input signed [31:0] ts_bbox_min_y,
+        input signed [31:0] ts_bbox_max_y,
+        input signed [31:0] ts_start_x,
+        input signed [31:0] ts_start_y,
+        input ts_tl_ab,
+        input ts_tl_bc,
+        input ts_tl_ca,
+        input [16:0] ts_light_intensity
+    );</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="03" id="mod-GPU_Triangle_Area"><div class="mod-heading"><span>Controle do núcleo</span><span>×1</span></div><h3><code>GPU_Triangle_Area</code></h3><small class="mod-path">rtl/graphics/core/GPU_Triangle_Area.v</small><p class="mod-purpose">Calcula a área orientada usada pelo rasterizador.</p><dl><dt>Entradas principais</dt><dd>Constantes C_AB, C_BC e C_CA das três arestas.</dd><dt>Funcionamento</dt><dd>Estende o sinal de cada termo e soma as três constantes; o resultado corresponde ao dobro da área orientada em escala Q32.32.</dd><dt>Saídas principais</dt><dd>Área signed de 67 bits.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">GPU (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module GPU_Triangle_Area
+    (
+        input signed [64:0] C_AB,
+        input signed [64:0] C_BC,
+        input signed [64:0] C_CA,
+        output signed [66:0] area
+    );</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="03" id="mod-Vertex_Shader"><div class="mod-heading"><span>Vertex Shader</span><span>×1</span></div><h3><code>Vertex_Shader</code></h3><small class="mod-path">rtl/graphics/vertex/Vertex_Shader.v</small><p class="mod-purpose">Transforma e projeta os vértices da face.</p><dl><dt>Entradas principais</dt><dd>Três vértices, normal, theta, eixo e posição Z da câmera.</dd><dt>Funcionamento</dt><dd>Rotaciona vértices e normal, translada os vértices no eixo Z e projeta os três pontos em perspectiva. A normal não é transladada nem projetada.</dd><dt>Saídas principais</dt><dd>Vértices projetados, profundidades, normal rotacionada e flags de validade.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">GPU (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Vertex_Shader
+    #(
+        parameter signed [31:0] NEAR_Z = 32'sh0000_1000,
+        parameter signed [31:0] CAMERA_Z_Q16 = 32'sd0,
+        parameter integer ROUND_NEAREST_EVEN = 1,
+        parameter integer ROTATE_Y = 0,
+        parameter integer LIVE_TRANSFORM = 0
+    )
+    (
+        input clk,
+        input rst,
+        input start,
+        input [9:0] theta,
+        input signed [31:0] camera_z_live,
+        input rotate_y_live,
+        input signed [31:0] v1x, v1y, v1z,
+        input signed [31:0] v2x, v2y, v2z,
+        input signed [31:0] v3x, v3y, v3z,
+        input signed [31:0] normal_x, normal_y, normal_z,
+        output reg signed [31:0] v1x_Out, v1y_Out, v1z_Out,
+        output reg signed [31:0] v2x_Out, v2y_Out, v2z_Out,
+        output reg signed [31:0] v3x_Out, v3y_Out, v3z_Out,
+        output busy,
+        output reg done,
+        output reg valid,
+        output reg invalid_z,
+        output reg div_by_zero,
+        output reg overflow,
+        output reg inexact,
+        output reg signed [31:0] normal_x_Out,
+        output reg signed [31:0] normal_y_Out,
+        output reg signed [31:0] normal_z_Out
+    );</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="03" id="mod-Rotation_Axis"><div class="mod-heading"><span>Vertex Shader</span><span>×1</span></div><h3><code>Rotation_Axis</code></h3><small class="mod-path">rtl/graphics/vertex/Rotation_Axis.v</small><p class="mod-purpose">Seleciona rotação global em X ou Y.</p><dl><dt>Entradas principais</dt><dd>Vértices, normal, theta e seleção do eixo.</dd><dt>Funcionamento</dt><dd>Permuta coordenadas antes/depois de Rotation_X para reutilizar o mesmo núcleo de rotação em ambos os eixos.</dd><dt>Saídas principais</dt><dd>Três vértices e normal rotacionados, flags e done.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">Vertex_Shader (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Rotation_Axis
+    #(
+        parameter integer ROTATE_Y = 0,
+        parameter integer RUNTIME_AXIS = 0,
+        parameter integer ROUND_NEAREST_EVEN = 1
+    )
+    (
+        input clk,
+        input rst,
+        input start,
+        input [9:0] theta,
+        input rotate_y_live,
+        input signed [31:0] v1x, v1y, v1z,
+        input signed [31:0] v2x, v2y, v2z,
+        input signed [31:0] v3x, v3y, v3z,
+        input signed [31:0] normal_x, normal_y, normal_z,
+        output signed [31:0] v1x_Rot, v1y_Rot, v1z_Rot,
+        output signed [31:0] v2x_Rot, v2y_Rot, v2z_Rot,
+        output signed [31:0] v3x_Rot, v3y_Rot, v3z_Rot,
+        output signed [31:0] normal_x_Rot, normal_y_Rot, normal_z_Rot,
+        output busy,
+        output done,
+        output overflow,
+        output inexact,
+        output zero_angle
+    );</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="03" id="mod-Rotation_X"><div class="mod-heading"><span>Vertex Shader</span><span>×1</span></div><h3><code>Rotation_X</code></h3><small class="mod-path">rtl/graphics/vertex/Rotation_X.v</small><p class="mod-purpose">Executa a rotação em torno de X.</p><dl><dt>Entradas principais</dt><dd>Três vértices, normal e theta de 10 bits.</dd><dt>Funcionamento</dt><dd>Obtém seno/cosseno da LUT e usa 16 multiplicadores em ponto fixo para calcular y'=y cos−z sin e z'=y sin+z cos em quatro vetores. Ângulo zero preserva os dados originais.</dd><dt>Saídas principais</dt><dd>Vértices e normal em Q16.16, flags e done.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">Rotation_Axis (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Rotation_X #(
+    parameter integer ROUND_NEAREST_EVEN = 1
+)(
+    input clk,
+    input rst,
+    input start,
+    input [9:0] theta,
+
+    input signed [31:0] v1x, v1y, v1z,
+    input signed [31:0] v2x, v2y, v2z,
+    input signed [31:0] v3x, v3y, v3z,
+    input signed [31:0] normal_x, normal_y, normal_z,
+
+    output reg signed [31:0] v1x_Rot, v1y_Rot, v1z_Rot,
+    output reg signed [31:0] v2x_Rot, v2y_Rot, v2z_Rot,
+    output reg signed [31:0] v3x_Rot, v3y_Rot, v3z_Rot,
+    output reg signed [31:0] normal_x_Rot, normal_y_Rot, normal_z_Rot,
+    output busy,
+    output reg done,
+    output reg overflow,
+    output reg inexact,
+    output reg zero_angle
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="03" id="mod-SinCos_LUT"><div class="mod-heading"><span>Vertex Shader</span><span>×1</span></div><h3><code>SinCos_LUT</code></h3><small class="mod-path">rtl/graphics/vertex/SinCos_LUT.v</small><p class="mod-purpose">Fornece seno e cosseno quantizados.</p><dl><dt>Entradas principais</dt><dd>Fase theta de 10 bits e enable.</dd><dt>Funcionamento</dt><dd>Consulta ROM de 257 amplitudes de um quadrante e usa simetria e sinal para reconstruir os 1024 passos da volta.</dd><dt>Saídas principais</dt><dd>Seno e cosseno Q16.16 registrados e valid.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">Rotation_X (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module SinCos_LUT (
+    input clk,
+    input rst,
+    input enable,
+    input [9:0] theta,
+    output reg signed [31:0] sin_q,
+    output reg signed [31:0] cos_q,
+    output reg valid
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="03" id="mod-Vertex_Projector"><div class="mod-heading"><span>Vertex Shader</span><span>×1</span></div><h3><code>Vertex_Projector</code></h3><small class="mod-path">rtl/graphics/vertex/Vertex_Projector.v</small><p class="mod-purpose">Converte coordenadas 3D em coordenadas de tela.</p><dl><dt>Entradas principais</dt><dd>Três vértices Q16.16 e start.</dd><dt>Funcionamento</dt><dd>Verifica near plane e calcula 400/z com três divisores dedicados. Na configuração FAST_PROJECTION, elimina 19 bits superiores comprovadamente nulos e usa dois bits por estágio. Multiplica X/Y pela escala, registra a formatação dos produtos e aplica o centro da tela e inversão de Y. Não realiza clipping geométrico de faces que atravessam o near plane.</dd><dt>Saídas principais</dt><dd>Vértices projetados, profundidade e flags de validade/erros.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">Vertex_Shader (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Vertex_Projector #(
+
+
+    parameter signed [31:0] NEAR_Z = 32'sh0000_1000,
+    parameter integer ROUND_NEAREST_EVEN = 1,
+    parameter integer FAST_PROJECTION = 1
+)(
+    input clk,
+    input rst,
+    input start,
+
+    input signed [31:0] v1x,
+    input signed [31:0] v1y,
+    input signed [31:0] v1z,
+
+    input signed [31:0] v2x,
+    input signed [31:0] v2y,
+    input signed [31:0] v2z,
+
+    input signed [31:0] v3x,
+    input signed [31:0] v3y,
+    input signed [31:0] v3z,
+
+    output reg signed [31:0] v1x_Out,
+    output reg signed [31:0] v1y_Out,
+    output reg signed [31:0] v1z_Out,
+
+    output reg signed [31:0] v2x_Out,
+    output reg signed [31:0] v2y_Out,
+    output reg signed [31:0] v2z_Out,
+
+    output reg signed [31:0] v3x_Out,
+    output reg signed [31:0] v3y_Out,
+    output reg signed [31:0] v3z_Out,
+
+    output busy,
+    output reg done,
+    output reg valid,
+    output reg invalid_z,
+    output reg div_by_zero,
+    output reg overflow,
+    output reg inexact
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="03" id="mod-Triangle_Setup"><div class="mod-heading"><span>Triangle Setup e iluminação</span><span>×1</span></div><h3><code>Triangle_Setup</code></h3><small class="mod-path">rtl/graphics/triangle/Triangle_Setup.v</small><p class="mod-purpose">Prepara a geometria do triângulo para a rasterização.</p><dl><dt>Entradas principais</dt><dd>Vértices projetados, normal, luz e eventual intensidade de override.</dd><dt>Funcionamento</dt><dd>Calcula funções de aresta, bounding box limitada à tela, valores iniciais, passos X/Y, orientação e regra top-left; calcula iluminação por face. Os produtos signed de 34×34 bits são segmentados em quatro produtos parciais de 18 bits, com registros intermediários.</dd><dt>Saídas principais</dt><dd>Parâmetros geométricos, intensidade, valid e done.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">GPU (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Triangle_Setup
+    #(
+        parameter integer SCREEN_WIDTH = 800,
+        parameter integer SCREEN_HEIGHT = 600
+    )(
+        input clk,
+        input rst,
+        input start,
+        input light_override_valid,
+        input [16:0] light_override_intensity,
+
+        input signed [31:0] v1x,
+        input signed [31:0] v1y,
+        input signed [31:0] v2x,
+        input signed [31:0] v2y,
+        input signed [31:0] v3x,
+        input signed [31:0] v3y,
+
+
+        input signed [31:0] normal_x,
+        input signed [31:0] normal_y,
+        input signed [31:0] normal_z,
+
+
+        input signed [31:0] light_x,
+        input signed [31:0] light_y,
+        input signed [31:0] light_z,
+
+        output reg signed [32:0] A_AB,
+        output reg signed [32:0] B_AB,
+        output reg signed [64:0] C_AB,
+        output reg signed [32:0] A_BC,
+        output reg signed [32:0] B_BC,
+        output reg signed [64:0] C_BC,
+        output reg signed [32:0] A_CA,
+        output reg signed [32:0] B_CA,
+        output reg signed [64:0] C_CA,
+
+
+        output reg signed [66:0] F_start_AB,
+        output reg signed [66:0] F_start_BC,
+        output reg signed [66:0] F_start_CA,
+
+
+        output reg signed [66:0] step_x_AB,
+        output reg signed [66:0] step_y_AB,
+        output reg signed [66:0] step_x_BC,
+        output reg signed [66:0] step_y_BC,
+        output reg signed [66:0] step_x_CA,
+        output reg signed [66:0] step_y_CA,
+
+        output reg signed [31:0] bbox_min_x,
+        output reg signed [31:0] bbox_max_x,
+        output reg signed [31:0] bbox_min_y,
+        output reg signed [31:0] bbox_max_y,
+        output reg signed [31:0] start_corner_x,
+        output reg signed [31:0] start_corner_y,
+
+        output reg is_top_left_AB,
+        output reg is_top_left_BC,
+        output reg is_top_left_CA,
+
+
+        output reg [16:0] light_intensity,
+
+        output busy,
+        output reg done,
+        output reg valid
+    );</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="03" id="mod-Face_Lighting"><div class="mod-heading"><span>Triangle Setup e iluminação</span><span>×1</span></div><h3><code>Face_Lighting</code></h3><small class="mod-path">rtl/graphics/triangle/Face_Lighting.v</small><p class="mod-purpose">Calcula iluminação direcional por face.</p><dl><dt>Entradas principais</dt><dd>Normal rotacionada, direção da luz e start.</dd><dt>Funcionamento</dt><dd>Faz produto escalar N·L usando três multiplicadores e limita o resultado ao intervalo configurado (piso padrão de 15% e máximo 1).</dd><dt>Saídas principais</dt><dd>Intensidade Q0.16 de 17 bits e flags.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">Triangle_Setup (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Face_Lighting
+#(
+    parameter [16:0] MIN_INTENSITY_Q016 = 17'd9830
+)
+(
+    input clk,
+    input rst,
+    input start,
+
+    input signed [31:0] normal_x,
+    input signed [31:0] normal_y,
+    input signed [31:0] normal_z,
+    input signed [31:0] light_x,
+    input signed [31:0] light_y,
+    input signed [31:0] light_z,
+
+    output reg [16:0] intensity,
+    output busy,
+    output reg done,
+    output reg valid
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="03" id="mod-Model_Light_Fill"><div class="mod-heading"><span>Triangle Setup e iluminação</span><span>×1</span></div><h3><code>Model_Light_Fill</code></h3><small class="mod-path">rtl/graphics/triangle/Model_Light_Fill.v</small><p class="mod-purpose">Aplica luz de preenchimento a modelos específicos.</p><dl><dt>Entradas principais</dt><dd>ID e intensidade Q0.16.</dd><dt>Funcionamento</dt><dd>Seleciona os modelos que recebem a correção 0,625 + 0,375·I por somas e deslocamentos, limitando a 1; demais mantêm a intensidade.</dd><dt>Saídas principais</dt><dd>Intensidade corrigida.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">GPU (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Model_Light_Fill
+(
+    input [4:0] model_id,
+    input [16:0] intensity_in,
+    output reg [16:0] intensity_out
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="03" id="mod-mul_full_parallel"><div class="mod-heading"><span>Biblioteca aritmética compartilhada</span><span>×37</span></div><h3><code>mul_full_parallel</code></h3><small class="mod-path">rtl/common/arithmetic/mul_full_parallel.v</small><p class="mod-purpose">Produz o produto completo de dois operandos signed.</p><dl><dt>Entradas principais</dt><dd>a, b, start, clock e reset.</dd><dt>Funcionamento</dt><dd>Modo normal: produto signed completo registrado. Modo PIPE_SPLIT: para os produtos largos do Triangle Setup, registra produtos parciais e soma em etapas, reduzindo o caminho crítico.</dd><dt>Saídas principais</dt><dd>full_product e done/busy.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">Face_Lighting (3), Triangle_Setup (12), mul_q_fixed_parallel (22)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module mul_full_parallel #(
+    parameter integer WIDTH = 32,
+    parameter integer PIPE_SPLIT = 0
+)(
+    input clk,
+    input rst,
+    input start,
+    input signed [WIDTH-1:0] a,
+    input signed [WIDTH-1:0] b,
+    output reg signed [2*WIDTH-1:0] full_product,
+    output reg done,
+    output busy
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="03" id="mod-mul_q_fixed_parallel"><div class="mod-heading"><span>Biblioteca aritmética compartilhada</span><span>×22</span></div><h3><code>mul_q_fixed_parallel</code></h3><small class="mod-path">rtl/common/arithmetic/mul_q_fixed_parallel.v</small><p class="mod-purpose">Multiplica dois números em ponto fixo.</p><dl><dt>Entradas principais</dt><dd>Operandos signed e start.</dd><dt>Funcionamento</dt><dd>Usa mul_full_parallel e fixed_point_product para calcular o produto completo e reconvertê-lo ao formato Q configurado.</dd><dt>Saídas principais</dt><dd>Resultado em ponto fixo, produto completo e flags.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">Rotation_X (16), Vertex_Projector (6)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module mul_q_fixed_parallel #(
+    parameter integer WIDTH = 32,
+    parameter integer FRAC_BITS = 16,
+    parameter integer ROUND_NEAREST_EVEN = 0,
+    parameter integer SATURATE = 0
+)(
+    input clk,
+    input rst,
+    input start,
+    input signed [WIDTH-1:0] a,
+    input signed [WIDTH-1:0] b,
+    output busy,
+    output done,
+    output signed [WIDTH-1:0] result,
+    output signed [2*WIDTH-1:0] full_product,
+    output overflow,
+    output inexact
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="03" id="mod-fixed_point_product"><div class="mod-heading"><span>Biblioteca aritmética compartilhada</span><span>×22</span></div><h3><code>fixed_point_product</code></h3><small class="mod-path">rtl/common/arithmetic/fixed_point_product.v</small><p class="mod-purpose">Formata o resultado de uma multiplicação em ponto fixo.</p><dl><dt>Entradas principais</dt><dd>Produto signed de largura dupla.</dd><dt>Funcionamento</dt><dd>Remove a escala fracionária excedente, com opções de arredondamento e saturação; identifica overflow e perda de precisão.</dd><dt>Saídas principais</dt><dd>Resultado de largura WIDTH, overflow e inexact.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">mul_q_fixed_parallel (22)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module fixed_point_product
+    #(
+        parameter integer WIDTH = 32,
+        parameter integer FRAC_BITS = 16,
+        parameter integer ROUND_NEAREST_EVEN = 0,
+        parameter integer SATURATE = 0
+    )(
+        input  wire signed [2*WIDTH-1:0] full_product,
+
+        output wire signed [WIDTH-1:0] result,
+        output wire overflow,
+        output wire inexact
+    );</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="03" id="mod-div_q_fixed_parallel"><div class="mod-heading"><span>Biblioteca aritmética compartilhada</span><span>×3</span></div><h3><code>div_q_fixed_parallel</code></h3><small class="mod-path">rtl/common/arithmetic/div_q_fixed_parallel.v</small><p class="mod-purpose">Divide operandos em ponto fixo com pipeline independente.</p><dl><dt>Entradas principais</dt><dd>Dividendo, divisor signed e start.</dd><dt>Funcionamento</dt><dd>Divisão restoring desenrolada e segmentada, com BITS_PER_STAGE e SKIP_MSB_BITS parametrizáveis. No modo genérico Q16.16 padrão são 12 estágios de quatro bits; na projeção especializada são omitidos 19 bits superiores e usados dois bits por estágio. Formata sinal e precisão na saída.</dd><dt>Saídas principais</dt><dd>Resultado Q, quociente/resto em magnitude, done e flags.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">Vertex_Projector (3)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module div_q_fixed_parallel #(
+    parameter integer WIDTH = 32,
+    parameter integer FRAC_BITS = 16,
+    parameter integer ROUND_NEAREST_EVEN = 0,
+    parameter integer SATURATE = 0,
+    parameter integer BITS_PER_STAGE = 4,
+
+
+
+    parameter integer SKIP_MSB_BITS = 0
+)(
+    input clk,
+    input rst,
+    input start,
+    input signed [WIDTH-1:0] a,
+    input signed [WIDTH-1:0] b,
+    output busy,
+    output done,
+    output signed [WIDTH-1:0] result,
+    output div_by_zero,
+    output overflow,
+    output inexact,
+    output [WIDTH+FRAC_BITS-1:0] quotient_mag,
+    output [WIDTH-1:0] remainder_mag
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="03" id="mod-fixed_point_division"><div class="mod-heading"><span>Biblioteca aritmética compartilhada</span><span>×3</span></div><h3><code>fixed_point_division</code></h3><small class="mod-path">rtl/common/arithmetic/fixed_point_division.v</small><p class="mod-purpose">Formata o quociente obtido pelo divisor.</p><dl><dt>Entradas principais</dt><dd>Magnitude do quociente, resto, magnitude do divisor, sinal e flag de divisão por zero.</dd><dt>Funcionamento</dt><dd>Aplica sinal, arredondamento opcional e saturação configurável; identifica overflow e resultado inexato.</dd><dt>Saídas principais</dt><dd>Resultado signed de largura WIDTH e flags.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">div_q_fixed_parallel (3)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module fixed_point_division
+    #(
+        parameter integer WIDTH = 32,
+        parameter integer FRAC_BITS = 16,
+        parameter integer ROUND_NEAREST_EVEN = 0,
+        parameter integer SATURATE = 0
+    )(
+        input  wire [WIDTH+FRAC_BITS-1:0] quotient_mag,
+        input  wire [WIDTH-1:0]           remainder_mag,
+        input  wire [WIDTH-1:0]           divisor_mag,
+        input  wire                       quotient_negative,
+        input  wire                       div_by_zero,
+
+        output wire signed [WIDTH-1:0]    result,
+        output wire                       overflow,
+        output wire                       inexact
+    );</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="04" id="mod-Raster_Pipeline"><div class="mod-heading"><span>Rasterização e atributos</span><span>×1</span></div><h3><code>Raster_Pipeline</code></h3><small class="mod-path">rtl/graphics/raster/Raster_Pipeline.v</small><p class="mod-purpose">Rasteriza triângulos em grupos de 16 posições candidatas.</p><dl><dt>Entradas principais</dt><dd>Parâmetros de arestas, bounding box, área, Z/UV, preparação antecipada dos atributos, respostas do Z-buffer e ready do pixel shader.</dd><dt>Funcionamento</dt><dd>Percorre grupos alinhados, calcula cobertura top-left com comparação modular de 67 bits e executa saltos adaptativos de 64 pixels (quatro grupos) em regiões descartáveis. Antecipa estados de aresta, registra alinhamento inicial e desacopla a decisão de fim de linha. Interpola atributos, usa interface Z com estágio registrado e propaga backpressure.</dd><dt>Saídas principais</dt><dd>Coordenadas, máscara de cobertura/profundidade, UV, pedidos Z, status e eventos de profiling.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">GPU (1)</dd></dl><p class="note">A interface mostra os parâmetros padrão declarados no módulo; a configuração de topo V5.16 utiliza 16 lanes e sobrescreve os parâmetros necessários.</p><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Raster_Pipeline #(
+    parameter integer LANES=8,
+    parameter integer ALIGN_BITS=$clog2(LANES),
+    parameter integer GROUPS_PER_ROW=800/LANES,
+    parameter integer EARLY_ATTR=0,
+    parameter integer OPT_TRAVERSAL=0,
+    parameter integer PIPE_Z_READ=0
+)(
+    input clk, input rst, input start, input tri_valid,
+    input signed [66:0] area_q32,
+    input [15:0] z0,z1,z2,
+    input signed [31:0] u0,u1,u2,v0,v1,v2,
+    input signed [66:0] F_start_AB,F_start_BC,F_start_CA,
+    input signed [66:0] step_x_AB,step_y_AB,step_x_BC,step_y_BC,step_x_CA,step_y_CA,
+    input signed [31:0] bbox_min_x,bbox_max_x,bbox_min_y,bbox_max_y,start_corner_x,start_corner_y,
+    input is_top_left_AB,is_top_left_BC,is_top_left_CA,
+    output reg [9:0] pixel_x,pixel_y,
+    output reg [LANES-1:0] pixel_mask,
+    output reg [32*LANES-1:0] pixel_u,pixel_v,
+    output group_valid,input group_ready,
+    output reg busy,output reg done,
+    output profile_attr_wait,output profile_group_launch,output [LANES-1:0] profile_coverage,
+    input z_ready,output z_rd_en,input z_rd_ready,output [16:0] z_rd_addr,
+    input z_rd_rsp_valid,input [16*LANES-1:0] z_rd_data,input z_rd_error,
+    output z_wr_en,input z_wr_ready,output reg [16:0] z_wr_addr,
+    output reg [16*LANES-1:0] z_wr_data,output [LANES-1:0] z_wr_mask,
+    input z_wr_rsp_valid,input z_wr_error,output reg z_fault,
+    input prep_start,input prep_valid,
+    input signed [66:0] prep_area,prep_f_bc,prep_f_ca,prep_dx_bc,prep_dx_ca,prep_dy_bc,prep_dy_ca,
+    input [ALIGN_BITS-1:0] prep_align,
+    output prep_done,output prep_error
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="04" id="mod-Incremental_Interpolator_Pipeline"><div class="mod-heading"><span>Rasterização e atributos</span><span>×1</span></div><h3><code>Incremental_Interpolator_Pipeline</code></h3><small class="mod-path">rtl/graphics/raster/Incremental_Interpolator_Pipeline.v</small><p class="mod-purpose">Interpola os atributos dos pixels cobertos.</p><dl><dt>Entradas principais</dt><dd>Área, valores e passos das arestas, Z/UV nos vértices e controle de avanço de grupos/linhas.</dd><dt>Funcionamento</dt><dd>Usa seis quocientes/restos preparados antecipadamente no Triangle_Attribute_Setup. Constrói estados DDA, atualiza alfa/beta e Z/UV incrementalmente com soma carry-save de três operandos e seleção especulativa dos avanços de 16 ou 64 pixels. Avança apenas junto à geometria; não divide ou multiplica no caminho repetitivo de pixels.</dd><dt>Saídas principais</dt><dd>Z, U, V, pesos alfa/beta/gama e validade por lane.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">Raster_Pipeline (1)</dd></dl><p class="note">A interface mostra os parâmetros padrão declarados no módulo; a configuração de topo V5.16 utiliza 16 lanes e sobrescreve os parâmetros necessários.</p><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Incremental_Interpolator_Pipeline #(parameter integer LANES=8, parameter integer ALIGN_BITS=$clog2(LANES), parameter integer EARLY_ATTR=0, parameter integer OPT_TRAVERSAL=0, parameter integer PARALLEL_INIT=1, parameter integer VARIABLE_LATENCY=1)
+    (
+        input clk,
+        input rst,
+        input init_start,
+        input init_valid,
+        input signed [66:0] area_q32,
+        input signed [66:0] f_start_bc,f_start_ca,
+        input signed [66:0] step_x_bc,step_x_ca,
+        input signed [66:0] step_y_bc,step_y_ca,
+        input [ALIGN_BITS-1:0] align_pixels,
+        input [15:0] z0,z1,z2,
+        input signed [31:0] u0,u1,u2,v0,v1,v2,
+        input interp_start,
+        input [LANES-1:0] lane_enable,
+        input group_accepted,
+        input next_row,
+        input jump_four, input init_wide,
+        input last_row,
+        output reg ready,
+        output [16*LANES-1:0] pixel_z_lanes,
+        output [32*LANES-1:0] pixel_u_lanes,
+        output [32*LANES-1:0] pixel_v_lanes,
+        output [17*LANES-1:0] alpha_lanes,
+        output [17*LANES-1:0] beta_lanes,
+        output [17*LANES-1:0] gamma_lanes,
+        output reg [LANES-1:0] interp_valid,
+        output reg done,
+        input prep_start, input prep_valid,
+        input signed [66:0] prep_area,prep_f_bc,prep_f_ca,prep_dx_bc,prep_dx_ca,prep_dy_bc,prep_dy_ca,
+        input [ALIGN_BITS-1:0] prep_align,
+        output prep_done,output prep_error
+    );</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="04" id="mod-Triangle_Attribute_Setup"><div class="mod-heading"><span>Rasterização e atributos</span><span>×1</span></div><h3><code>Triangle_Attribute_Setup</code></h3><small class="mod-path">rtl/graphics/raster/Triangle_Attribute_Setup.v</small><p class="mod-purpose">Prepara antecipadamente os coeficientes baricêntricos por triângulo.</p><dl><dt>Entradas principais</dt><dd>Área, valores iniciais das duas arestas, passos X/Y e alinhamento do grupo.</dd><dt>Funcionamento</dt><dd>Registra alinhamento e operandos, depois os valores iniciais F0; seis divisores independentes produzem quocientes/restos iniciais e passos X/Y de alfa/beta. O controle EARLY_ATTR permite executar essa preparação antes da entrada do triângulo no raster. É estágio lógico independente, mas fisicamente instanciado dentro do interpolador.</dd><dt>Saídas principais</dt><dd>Denominador, seis quocientes, seis restos, ready e error.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">Incremental_Interpolator_Pipeline (1)</dd></dl><p class="note">A interface mostra os parâmetros padrão declarados no módulo; a configuração de topo V5.16 utiliza 16 lanes e sobrescreve os parâmetros necessários.</p><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Triangle_Attribute_Setup #(parameter integer ALIGN_BITS=2, parameter integer VARIABLE_LATENCY=1)
+    (
+        input clk,
+        input rst,
+        input start,
+        input valid_triangle,
+        input signed [66:0] area_q32,
+        input signed [66:0] f_start_bc,
+        input signed [66:0] f_start_ca,
+        input signed [66:0] step_x_bc,
+        input signed [66:0] step_x_ca,
+        input signed [66:0] step_y_bc,
+        input signed [66:0] step_y_ca,
+        input [ALIGN_BITS-1:0] align_pixels,
+        output reg ready,
+        output reg error,
+        output reg [66:0] den,
+        output reg signed [83:0] q0a,q0b,qxa,qxb,qya,qyb,
+        output reg [66:0] r0a,r0b,rxa,rxb,rya,ryb
+    );</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="04" id="mod-Attribute_Step_Divider"><div class="mod-heading"><span>Rasterização e atributos</span><span>×6</span></div><h3><code>Attribute_Step_Divider</code></h3><small class="mod-path">rtl/graphics/raster/Attribute_Step_Divider.v</small><p class="mod-purpose">Calcula quociente e resto exatos para os passos baricêntricos.</p><dl><dt>Entradas principais</dt><dd>Numerador signed de 84 bits, denominador de 67 bits e start.</dd><dt>Funcionamento</dt><dd>Divisão radix-4 de latência variável (dois bits por iteração). Normaliza a magnitude omitindo blocos de oito zeros superiores, testa em paralelo subtrações de D, 2D e 3D e ajusta o resultado para quociente floor e resto euclidiano não negativo. NEGATE_INPUT permite inverter o sinal do numerador no divisor.</dd><dt>Saídas principais</dt><dd>Quociente de 84 bits, resto de 67 bits, done e div_by_zero.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">Triangle_Attribute_Setup (6)</dd></dl><p class="note">A interface mostra os parâmetros padrão declarados no módulo; a configuração de topo V5.16 utiliza 16 lanes e sobrescreve os parâmetros necessários.</p><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Attribute_Step_Divider #(parameter integer VARIABLE_LATENCY=1, parameter integer NEGATE_INPUT=0)
+    (
+        input clk,
+        input rst,
+        input start,
+        input signed [83:0] numerator,
+        input [66:0] denominator,
+        output reg signed [83:0] quotient,
+        output reg [66:0] remainder,
+        output busy,
+        output reg done,
+        output reg div_by_zero
+    );</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="04" id="mod-Pixel_Shader_Pipeline"><div class="mod-heading"><span>Textura e pixel shader</span><span>×1</span></div><h3><code>Pixel_Shader_Pipeline</code></h3><small class="mod-path">rtl/graphics/pixel/Pixel_Shader_Pipeline.v</small><p class="mod-purpose">Atribui cor final aos pixels aprovados pelo raster.</p><dl><dt>Entradas principais</dt><dd>Coordenadas, máscara, UV por lane, intensidade e texels retornados.</dd><dt>Funcionamento</dt><dd>Limita UV, gera endereços de texels 128×128, amostra sem filtragem e modula os canais RGB332 pela luz. Processa até 16 lanes por grupo e preserva valid/ready sob backpressure.</dd><dt>Saídas principais</dt><dd>Endereço de escrita, até 16 cores RGB332, máscara e handshake.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">GPU (1)</dd></dl><p class="note">A interface mostra os parâmetros padrão declarados no módulo; a configuração de topo V5.16 utiliza 16 lanes e sobrescreve os parâmetros necessários.</p><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Pixel_Shader_Pipeline #(parameter integer LANES=8)(
+    input clk,input rst,input group_valid,output group_ready,
+    input [9:0] pixel_x,pixel_y,input [LANES-1:0] pixel_mask,
+    input [32*LANES-1:0] pixel_u,pixel_v,input [16:0] light_intensity,
+    output [LANES-1:0] tex_rd_en,output [14*LANES-1:0] tex_rd_addr,input [8*LANES-1:0] tex_rd_data,
+    output fb_wr_en,input fb_wr_ready,output reg [16:0] fb_wr_addr,
+    output reg [8*LANES-1:0] fb_wr_data,output reg [LANES-1:0] fb_wr_mask,output busy
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="04" id="mod-Texture_Cache"><div class="mod-heading"><span>Textura e pixel shader</span><span>×1</span></div><h3><code>Texture_Cache</code></h3><small class="mod-path">rtl/graphics/pixel/Texture_Cache.v</small><p class="mod-purpose">Armazena a textura ativa e atende até 16 leituras paralelas.</p><dl><dt>Entradas principais</dt><dd>Escritas de 32 bits do DMA e endereços/enables de texels.</dd><dt>Funcionamento</dt><dd>Oito réplicas lógicas de 4096 palavras ×32, cada uma com duas portas de leitura independentes. No hardware, cada réplica é dividida em duas metades de 16 bits para M9K true dual port. Durante carga, a escrita atualiza todas as cópias; carga e desenho são mutuamente exclusivos.</dd><dt>Saídas principais</dt><dd>Até 16 texels RGB332 por acesso.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">GPU (1)</dd></dl><p class="note">A interface mostra os parâmetros padrão declarados no módulo; a configuração de topo V5.16 utiliza 16 lanes e sobrescreve os parâmetros necessários.</p><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Texture_Cache #(parameter integer LANES=4)
+(
+    input clk,
+    input [LANES-1:0] rd_en,
+    input [14*LANES-1:0] rd_addr,
+    output [8*LANES-1:0] rd_data,
+    input wr_en,
+    input [11:0] wr_addr,
+    input [31:0] wr_data
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="04" id="mod-Z_Buffer_Banked"><div class="mod-heading"><span>Memória de profundidade</span><span>×1</span></div><h3><code>Z_Buffer_Banked</code></h3><small class="mod-path">rtl/graphics/depth/Z_Buffer_Banked.v</small><p class="mod-purpose">Distribui o armazenamento de profundidade para 16 lanes.</p><dl><dt>Entradas principais</dt><dd>Pedidos de leitura/escrita/limpeza, endereço de grupo, profundidades e máscara.</dd><dt>Funcionamento</dt><dd>Divide cada grupo em quatro bancos de quatro lanes; instancia quatro Z_Buffer_BRAM com endereçamento de grupos e reúne as respostas.</dd><dt>Saídas principais</dt><dd>Até 16 profundidades lógicas, confirmações e flags de erro/prontidão.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">GPU (1)</dd></dl><p class="note">A interface mostra os parâmetros padrão declarados no módulo; a configuração de topo V5.16 utiliza 16 lanes e sobrescreve os parâmetros necessários.</p><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Z_Buffer_Banked #(parameter integer LANES=8, parameter integer WORDS=480000/LANES)(
+    input clk,input rst,input clear_start,output clear_busy,output clear_done,output ready,
+    input rd_req,output rd_ready,input [16:0] rd_addr,output rd_rsp_valid,output [16*LANES-1:0] rd_data,output rd_error,
+    input wr_req,output wr_ready,input [16:0] wr_addr,input [16*LANES-1:0] wr_data,input [LANES-1:0] wr_mask,
+    output wr_rsp_valid,output wr_error
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="04" id="mod-Z_Buffer_BRAM"><div class="mod-heading"><span>Memória de profundidade</span><span>×4</span></div><h3><code>Z_Buffer_BRAM</code></h3><small class="mod-path">rtl/graphics/depth/Z_Buffer_BRAM.v</small><p class="mod-purpose">Armazena quatro valores de profundidade por palavra de BRAM.</p><dl><dt>Entradas principais</dt><dd>Comandos de leitura, escrita mascarada e limpeza; profundidades lógicas Z16.</dd><dt>Funcionamento</dt><dd>Compacta Z16 em Z9 (z16 &gt;&gt; 4, saturado em 510), armazena quatro profundidades de nove bits por palavra e inicializa o valor 511 (máximo representável) para indicar ausência de fragmento. Expande a representação nas leituras.</dd><dt>Saídas principais</dt><dd>Quatro profundidades no formato lógico de interface, status de leitura/escrita e limpeza.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">Z_Buffer_Banked (4)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Z_Buffer_BRAM
+#(
+    parameter integer WORDS = 120000,
+    parameter integer PARALLEL_RW = 0,
+    parameter integer ADDR_BITS = (WORDS &gt; 1 ? $clog2(WORDS) : 1)
+)(
+    input clk, input rst,
+    input clear_start, output reg clear_busy, output reg clear_done, output ready,
+    input rd_req, output rd_ready, input [16:0] rd_addr,
+    output reg rd_rsp_valid, output [63:0] rd_data, output reg rd_error,
+    input wr_req, output wr_ready, input [16:0] wr_addr,
+    input [63:0] wr_data, input [3:0] wr_mask,
+    output reg wr_rsp_valid, output reg wr_error
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="05" id="mod-SSRAM_Framebuffer_System"><div class="mod-heading"><span>Integração e escrita</span><span>×1</span></div><h3><code>SSRAM_Framebuffer_System</code></h3><small class="mod-path">rtl/memory/framebuffer/SSRAM_Framebuffer_System.v</small><p class="mod-purpose">Integra armazenamento de cor e saída de vídeo.</p><dl><dt>Entradas principais</dt><dd>Pixels, máscaras, comandos de limpeza/quadro, pedidos de assets e clocks/reset.</dd><dt>Funcionamento</dt><dd>Integra porta de escrita, FIFO de comandos de 164 bits, serializador, engine, árbitro e controlador SSRAM; habilita native burst no caminho físico de 16 lanes. Alimenta FIFO de vídeo e VGA_FIFO_Controller, cruzando os domínios de GPU, memória e VGA.</dd><dt>Saídas principais</dt><dd>Vídeo RGB332, status/swap e sinais para o PHY de memória.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">GPU (1)</dd></dl><p class="note">A interface mostra os parâmetros padrão declarados no módulo; a configuração de topo V5.16 utiliza 16 lanes e sobrescreve os parâmetros necessários.</p><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module SSRAM_Framebuffer_System
+#(parameter integer USE_BOOT_SYSTEM=0, parameter integer EXTERNAL_PHY=0, parameter integer COMMON_FIFO_RESET=0, parameter integer ENABLE_BURST=EXTERNAL_PHY, parameter integer PIXEL_LANES=4, parameter integer NATIVE_BURST=(ENABLE_BURST &amp;&amp; EXTERNAL_PHY &amp;&amp; PIXEL_LANES==16), parameter integer CMD_WIDTH=(PIXEL_LANES==16?164:(PIXEL_LANES==8?93:56)))
+(
+    input clk_gpu, input clk_mem, input clk_vga,
+    input [1:0] diag_mode,
+    input diag_boot_done_mem,
+    input [19:0] diag_boot_words_copied,
+    output [31:0] diag_engine_counts,
+    output [31:0] diag_arbit_counts,
+    output [2:0] profile_mem_events,
+    input rst_gpu, input rst_mem, input rst_vga, input fifo_reset_n,
+    input fb_clear_start, output fb_clear_busy, output fb_clear_done,
+    output fb_ready,
+    input fb_wr_en, input [16:0] fb_wr_addr,
+    input [8*PIXEL_LANES-1:0] fb_wr_data,input [PIXEL_LANES-1:0] fb_wr_mask,
+    input frame_complete,output frame_swapped,
+    output vga_hsync,output vga_vsync,output [7:0] vga_rgb332,
+    output [10:0] vga_pixel_x, output [9:0] vga_pixel_y,
+    output vga_pixel_active,
+    output video_underflow,output mem_fault,
+    output ssram_clk,output [18:0] ssram_addr,inout [31:0] ssram_dq,
+    input [31:0] phy_rdata, output [31:0] phy_wdata, output phy_drive,
+    output [1:0] ssram_ce_n,output ssram_oe_n,output ssram_we_n,
+    output ssram_adsc_n,output ssram_adsp_n,output ssram_adv_n,
+    output ssram_gw_n,output [3:0] ssram_be_n,
+    output flash_ce_n,output flash_oe_n,output flash_we_n,
+    output flash_rst_n,output flash_wp_n,
+    input asset_b_req_valid,output asset_b_req_ready,input asset_b_req_write,
+    input [19:0] asset_b_req_addr,input [31:0] asset_b_req_wdata,
+    output asset_b_rsp_valid,output [31:0] asset_b_rsp_rdata,
+    input asset_d_req_valid,output asset_d_req_ready,
+    input [19:0] asset_d_req_addr,output asset_d_rsp_valid,
+    output [31:0] asset_d_rsp_rdata
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="05" id="mod-Framebuffer_Write_Port"><div class="mod-heading"><span>Integração e escrita</span><span>×1</span></div><h3><code>Framebuffer_Write_Port</code></h3><small class="mod-path">rtl/memory/framebuffer/Framebuffer_Write_Port.v</small><p class="mod-purpose">Converte operações gráficas em comandos de framebuffer.</p><dl><dt>Entradas principais</dt><dd>Pixels e máscara, endereço, clear_start, frame_complete, ACK e ready da FIFO.</dd><dt>Funcionamento</dt><dd>Gera comandos de limpeza, escrita e fence; empacota até quatro palavras RGB332 de 32 bits com máscaras de bytes para 16 lanes. Só altera o banco traseiro após confirmação de swap.</dd><dt>Saídas principais</dt><dd>Comandos de 164 bits na configuração final, back_bank, ready e status.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">SSRAM_Framebuffer_System (1)</dd></dl><p class="note">A interface mostra os parâmetros padrão declarados no módulo; a configuração de topo V5.16 utiliza 16 lanes e sobrescreve os parâmetros necessários.</p><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Framebuffer_Write_Port
+#(parameter integer WORDS=120000, parameter integer BURST_CLEAR=0, parameter integer PIXEL_LANES=4, parameter integer CMD_WIDTH=(PIXEL_LANES==16?164:(PIXEL_LANES==8?93:56)))
+(
+    input clk, input rst,
+    input clear_start, output reg clear_busy, output reg clear_done,
+    output ready,
+    input wr_en, input [16:0] wr_addr, input [8*PIXEL_LANES-1:0] wr_data,
+    input [PIXEL_LANES-1:0] wr_mask,
+    input frame_complete,
+    input swap_ack_toggle_async, output reg swap_ack_pulse,
+    output fifo_wr_valid, input fifo_wr_ready, output [CMD_WIDTH-1:0] fifo_wr_data,
+    output reg back_bank
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="05" id="mod-Framebuffer_Command_Serializer"><div class="mod-heading"><span>Integração e escrita</span><span>×1</span></div><h3><code>Framebuffer_Command_Serializer</code></h3><small class="mod-path">rtl/memory/framebuffer/Framebuffer_Command_Serializer.v</small><p class="mod-purpose">Adapta os comandos de 16 lanes à interface da SSRAM.</p><dl><dt>Entradas principais</dt><dd>Comando de 164 bits e valid/ready.</dd><dt>Funcionamento</dt><dd>Buffer de entrada de duas posições com crédito registrado. Emite burst nativo de quatro palavras alinhadas quando há pelo menos duas máscaras não vazias; caso contrário emite escritas isoladas. Conserva comandos especiais de limpeza e fence.</dd><dt>Saídas principais</dt><dd>Comando base de 56 bits, sideband de 109 bits do burst nativo e handshake.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">SSRAM_Framebuffer_System (1)</dd></dl><p class="note">A interface mostra os parâmetros padrão declarados no módulo; a configuração de topo V5.16 utiliza 16 lanes e sobrescreve os parâmetros necessários.</p><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Framebuffer_Command_Serializer #(
+    parameter integer PIXEL_LANES=4,
+    parameter integer CMD_WIDTH=(PIXEL_LANES==16?164:(PIXEL_LANES==8?93:56)),
+    parameter integer BUFFER_INPUT=(PIXEL_LANES==16),
+    parameter integer NATIVE_BURST=0, parameter integer WORDS=120000
+)(
+    input clk,input rst,input in_valid,output in_ready,input [CMD_WIDTH-1:0] in_data,
+    output out_valid,input out_ready,output [55:0] out_data,
+    output out_native, output [107:0] out_extra
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="05" id="mod-Async_FIFO"><div class="mod-heading"><span>Integração e escrita</span><span>×10</span></div><h3><code>Async_FIFO</code></h3><small class="mod-path">rtl/common/cdc/Async_FIFO.v</small><p class="mod-purpose">Transfere dados entre dois domínios de clock.</p><dl><dt>Entradas principais</dt><dd>Clocks de escrita/leitura, reset, dados e sinais valid/ready.</dd><dt>Funcionamento</dt><dd>FIFO dual-clock show-ahead com ponteiros sincronizados; usa dcfifo Intel no hardware e modelo funcional em simulação. Profundidade e largura são parametrizáveis.</dd><dt>Saídas principais</dt><dd>Dados no domínio de leitura e sinais de controle de fluxo.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">DE2i150_GPU_Top (1), GPU_Performance_Counter (1), Memory_Request_CDC (4), Model_Read_Bridge (2), SSRAM_Framebuffer_System (2)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Async_FIFO
+#(
+    parameter integer WIDTH = 32,
+    parameter integer AW = 10
+)(
+    input wr_clk, input rd_clk, input rst_n,
+    input wr_valid, output wr_ready, input [WIDTH-1:0] wr_data,
+    output rd_valid, input rd_ready, output [WIDTH-1:0] rd_data
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="05" id="mod-Boot_Engine_Gate"><div class="mod-heading"><span>Arbitragem e execução</span><span>×1</span></div><h3><code>Boot_Engine_Gate</code></h3><small class="mod-path">rtl/memory/arbiter/Boot_Engine_Gate.v</small><p class="mod-purpose">Bloqueia pedidos do engine durante a inicialização da memória.</p><dl><dt>Entradas principais</dt><dd>Modo diagnóstico, boot_done, palavras copiadas e valid do engine.</dd><dt>Funcionamento</dt><dd>Seleciona a condição de liberação conforme o modo e impede a apresentação de novos pedidos ao árbitro enquanto bloqueado.</dd><dt>Saídas principais</dt><dd>Valid permitido e indicador engine_blocked.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">SSRAM_Framebuffer_System (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Boot_Engine_Gate
+(
+    input [1:0] mode,
+    input boot_done_mem,
+    input [19:0] words_copied,
+    input engine_valid,
+    output engine_valid_to_arb,
+    output engine_blocked
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="05" id="mod-SSRAM_Access_Arbiter"><div class="mod-heading"><span>Arbitragem e execução</span><span>×1</span></div><h3><code>SSRAM_Access_Arbiter</code></h3><small class="mod-path">rtl/memory/arbiter/SSRAM_Access_Arbiter.v</small><p class="mod-purpose">Arbitra o acesso compartilhado à SSRAM.</p><dl><dt>Entradas principais</dt><dd>Pedidos do boot (B), engine (E), leitura de assets (D) e resposta do controlador.</dd><dt>Funcionamento</dt><dd>Seleciona pedidos com prioridade boot, engine e assets; registra o proprietário para devolver cada resposta ao cliente correspondente.</dd><dt>Saídas principais</dt><dd>Pedido físico ao controlador, ready e respostas por cliente.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">SSRAM_Framebuffer_System (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module SSRAM_Access_Arbiter
+(
+    input clk, input rst_n,
+    input e_req_native, input [107:0] e_req_extra,
+    input e_req_valid, output e_req_ready, input e_req_write, input e_req_burst,
+    input [19:0] e_req_addr, input [31:0] e_req_wdata,
+    input [3:0] e_req_byte_en, output e_rsp_valid, output [31:0] e_rsp_rdata,
+    input b_req_valid, output b_req_ready,input b_req_write,
+    input [19:0] b_req_addr,
+    input [31:0] b_req_wdata,output b_rsp_valid,
+    output [31:0] b_rsp_rdata,
+    input d_req_valid, output d_req_ready, input [19:0] d_req_addr,
+    output d_rsp_valid, output [31:0] d_rsp_rdata,
+    output mem_req_native, output [107:0] mem_req_extra,
+    output mem_req_valid, input mem_req_ready, output mem_req_write, output mem_req_burst,
+    output [19:0] mem_req_addr,output [31:0] mem_req_wdata,
+    output [3:0] mem_req_byte_en,
+    input mem_rsp_valid, input [31:0] mem_rsp_rdata
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="05" id="mod-SSRAM_Fence_Ready_Gate"><div class="mod-heading"><span>Arbitragem e execução</span><span>×1</span></div><h3><code>SSRAM_Fence_Ready_Gate</code></h3><small class="mod-path">rtl/memory/arbiter/SSRAM_Fence_Ready_Gate.v</small><p class="mod-purpose">Permite finalizar a fence sem exigir transação física fictícia.</p><dl><dt>Entradas principais</dt><dd>Boot concluído, valid dos clientes, ready do controlador e do árbitro.</dd><dt>Funcionamento</dt><dd>Libera crédito de ociosidade para a fence local somente quando não há outros pedidos e o controlador físico está pronto.</dd><dt>Saídas principais</dt><dd>engine_req_ready ajustado.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">SSRAM_Framebuffer_System (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module SSRAM_Fence_Ready_Gate
+(
+    input boot_done_mem,
+    input engine_req_valid_raw,
+    input boot_req_valid,
+    input dma_req_valid,
+    input physical_req_ready,
+    input arbiter_engine_ready,
+    output engine_req_ready
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="05" id="mod-SSRAM_Framebuffer_Engine"><div class="mod-heading"><span>Arbitragem e execução</span><span>×1</span></div><h3><code>SSRAM_Framebuffer_Engine</code></h3><small class="mod-path">rtl/memory/framebuffer/SSRAM_Framebuffer_Engine.v</small><p class="mod-purpose">Executa comandos de escrita e coordena o framebuffer duplo.</p><dl><dt>Entradas principais</dt><dd>Comandos base de 56 bits, sideband de burst nativo, pedidos de flush de vídeo e respostas SSRAM.</dd><dt>Funcionamento</dt><dd>Executa escritas convencionais ou burst nativo, aguarda conclusão física antes da fence, troca front/back no VBlank e faz prefetch sequencial do framebuffer dianteiro.</dd><dt>Saídas principais</dt><dd>Pedidos de memória, palavras de pixels, ACK de swap, front_valid e falhas.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">SSRAM_Framebuffer_System (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module SSRAM_Framebuffer_Engine
+#(parameter integer WORDS=120000, parameter integer NATIVE_BURST=0)
+(
+    input clk, input rst,
+    input cmd_native, input [107:0] cmd_extra,
+    input [55:0] cmd_data, input cmd_valid, output cmd_ready,
+    output [31:0] pixel_data, output pixel_valid, input pixel_ready,
+    input video_flush_async,
+    output video_flush_ack,
+    (* preserve, dont_merge, dont_retime, dont_replicate *) output reg swap_ack_toggle,
+    output reg front_valid,
+    output mem_req_valid, input mem_req_ready, output mem_req_write, output mem_req_burst,
+    output [19:0] mem_req_addr,
+    output mem_req_native, output [107:0] mem_req_extra,
+    output [31:0] mem_req_wdata, output [3:0] mem_req_byte_en,
+    input mem_rsp_valid,input [31:0] mem_rsp_rdata,
+    output reg protocol_fault
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="05" id="mod-VGA_FIFO_Controller"><div class="mod-heading"><span>Leitura VGA e interface física</span><span>×1</span></div><h3><code>VGA_FIFO_Controller</code></h3><small class="mod-path">rtl/memory/video/VGA_FIFO_Controller.v</small><p class="mod-purpose">Consome os pixels da FIFO e gera timing VGA.</p><dl><dt>Entradas principais</dt><dd>Palavras RGB332 x32, marcadores de quadro, front_valid e clock VGA.</dd><dt>Funcionamento</dt><dd>Gera raster de vídeo 800×600 a 40 MHz, extrai quatro pixels por palavra, sinaliza underflow e solicita renovação do fluxo no VBlank.</dd><dt>Saídas principais</dt><dd>RGB332, coordenadas, HS/VS, active e controle da FIFO.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">SSRAM_Framebuffer_System (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module VGA_FIFO_Controller
+(
+    input clk, input rst,
+    input [31:0] fifo_data, input fifo_valid, output fifo_ready,
+    input front_valid_async,
+    output vblank_start,
+    output reg flush_request,
+    input fifo_marker,
+    output reg underflow,
+    output hsync, output vsync, output [7:0] rgb332,
+    output reg [10:0] pixel_x, output reg [9:0] pixel_y,
+    output pixel_active
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="05" id="mod-SSRAM_Controller"><div class="mod-heading"><span>Leitura VGA e interface física</span><span>×1</span></div><h3><code>SSRAM_Controller</code></h3><small class="mod-path">rtl/memory/interface/SSRAM_Controller.v</small><p class="mod-purpose">Transforma pedidos lógicos em transações SSRAM.</p><dl><dt>Entradas principais</dt><dd>Endereço, operação, dados, byte enables, burst e dados retornados pelo PHY.</dd><dt>Funcionamento</dt><dd>Sequencia acessos de leitura/escrita e bursts de quatro palavras; mantém dados de leitura para atender acessos subsequentes e aceita burst nativo com máscaras de bytes distintas. Controla chip, endereço, strobes e respostas físicas.</dd><dt>Saídas principais</dt><dd>Resposta x32, ready e sinais lógicos de interface física.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">SSRAM_Framebuffer_System (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module SSRAM_Controller
+#(parameter integer EXTERNAL_PHY=0, parameter integer ENABLE_BURST=0, parameter integer NATIVE_BURST=0)
+(
+    input clk, input rst,
+    input req_native, input [107:0] req_extra,
+    input req_valid, output req_ready,
+    input req_write, input req_burst, input [19:0] req_addr,
+    input [31:0] req_wdata, input [3:0] req_byte_en,
+    output reg rsp_valid, output reg [31:0] rsp_rdata,
+    output ssram_clk, output [18:0] ssram_addr,
+    inout [31:0] ssram_dq,
+    output [1:0] ssram_ce_n,
+    output ssram_oe_n, ssram_we_n, ssram_adsc_n, ssram_adsp_n,
+    output ssram_adv_n, ssram_gw_n,
+    output [3:0] ssram_be_n,
+    output flash_ce_n, flash_oe_n, flash_we_n, flash_rst_n, flash_wp_n,
+    input [31:0] phy_rdata,
+    output [31:0] phy_wdata,
+    output phy_drive
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article><article class="mod-card" data-system="05" id="mod-Shared_Memory_PHY"><div class="mod-heading"><span>Leitura VGA e interface física</span><span>×1</span></div><h3><code>Shared_Memory_PHY</code></h3><small class="mod-path">rtl/memory/interface/Shared_Memory_PHY.v</small><p class="mod-purpose">Conecta de forma registrada os controladores aos pinos compartilhados da placa.</p><dl><dt>Entradas principais</dt><dd>Sinais lógicos da SSRAM/Flash, dados de escrita, clocks TX/RX e reset.</dd><dt>Funcionamento</dt><dd>Seleciona a interface ativa, registra sinais de saída, controla a direção de FS_DQ e captura dados com clock RX e retiming. Indica sobreposição indevida de seleção.</dd><dt>Saídas principais</dt><dd>Pinos FS/SSRAM/Flash, dados de leitura registrados e overlap.</dd><dt>Instanciado em (hierarquia V5.16)</dt><dd class="mod-parents">DE2i150_GPU_Top (1)</dd></dl><details class="mod-interface"><summary>Interface Verilog declarada</summary><pre>module Shared_Memory_PHY
+#(parameter integer INDEPENDENT_RX=0)
+(
+    input clk, input rst_n, input rx_clk,
+    input [18:0] s_addr,
+    input [1:0] s_ce_n,
+    input [3:0] s_be_n,
+    input s_oe_n, s_we_n, s_adsc_n, s_adsp_n, s_adv_n, s_gw_n,
+    input [31:0] s_wdata,
+    input s_drive,
+    output reg [31:0] rdata,
+    input [21:0] f_addr,
+    input f_ce_n, f_oe_n, f_rst_n,
+    output overlap,
+    output reg [26:1] FS_ADDR,
+    inout [31:0] FS_DQ,
+    output reg [3:0] SSRAM_BE,
+    output reg SSRAM0_CE_N, SSRAM1_CE_N,
+    output reg SSRAM_OE_N, SSRAM_WE_N,
+    output reg SSRAM_ADSC_N, SSRAM_ADSP_N, SSRAM_ADV_N, SSRAM_GW_N,
+    output reg FL_CE_N, FL_OE_N, FL_RST_N,
+    output FL_WE_N, FL_WP_N
+);</pre></details><a class="mod-top" href="#catalogo">Voltar ao catálogo ↑</a></article></div><p hidden="" id="mod-empty">Nenhum módulo corresponde à busca. Tente outro termo.</p></section><section id="hierarquia"><h2>Hierarquia RTL — compilação V5.16.0</h2><p>Expanda os subsistemas para consultar as instâncias reportadas. Os identificadores preservam os escopos generate do Quartus. As contagens do mapa são globais, não locais.</p><div class="topbar"><button onclick="document.querySelectorAll('#tree details').forEach(d=&gt;d.open=true)">Expandir tudo</button><button onclick="document.querySelectorAll('#tree details').forEach(d=&gt;d.open=false);document.querySelector('#tree details').open=true">Recolher tudo</button></div><div id="tree"><details open=""><summary><a class="module-link" href="#mod-DE2i150_GPU_Top" title="Consultar função e funcionamento"><code>DE2i150_GPU_Top</code></a> <span class="sub"></span></summary><div class="branch"><small>rtl/platform/DE2i150_GPU_Top.v</small><div class="leaf"><a class="module-link" href="#mod-Async_FIFO" title="Consultar função e funcionamento"><code>Async_FIFO</code></a> <span class="sub">u_performance_fifo</span><small>rtl/common/cdc/Async_FIFO.v</small></div><div class="leaf"><a class="module-link" href="#mod-Button_Pulse" title="Consultar função e funcionamento"><code>Button_Pulse</code></a> <span class="sub">u_key0</span><small>rtl/platform/input/Button_Pulse.v</small></div><div class="leaf"><a class="module-link" href="#mod-Button_Pulse" title="Consultar função e funcionamento"><code>Button_Pulse</code></a> <span class="sub">u_key1</span><small>rtl/platform/input/Button_Pulse.v</small></div><div class="leaf"><a class="module-link" href="#mod-Button_Pulse" title="Consultar função e funcionamento"><code>Button_Pulse</code></a> <span class="sub">u_key2</span><small>rtl/platform/input/Button_Pulse.v</small></div><div class="leaf"><a class="module-link" href="#mod-Button_ShortLong" title="Consultar função e funcionamento"><code>Button_ShortLong</code></a> <span class="sub">u_key3_control</span><small>rtl/platform/input/Button_ShortLong.v</small></div><div class="leaf"><a class="module-link" href="#mod-Control_Switch_Sync" title="Consultar função e funcionamento"><code>Control_Switch_Sync</code></a> <span class="sub">u_control_switches</span><small>rtl/platform/input/Control_Switch_Sync.v</small></div><div class="leaf"><a class="module-link" href="#mod-GPU_Clock_Generator" title="Consultar função e funcionamento"><code>GPU_Clock_Generator</code></a> <span class="sub">u_pll</span><small>rtl/platform/clock_reset/GPU_Clock_Generator.v</small></div><details><summary><a class="module-link" href="#mod-GPU_Performance_Counter" title="Consultar função e funcionamento"><code>GPU_Performance_Counter</code></a> <span class="sub">u_performance_counter</span></summary><div class="branch"><small>rtl/platform/display/GPU_Performance_Counter.v</small><div class="leaf"><a class="module-link" href="#mod-Async_FIFO" title="Consultar função e funcionamento"><code>Async_FIFO</code></a> <span class="sub">u_profile_mem_fifo</span><small>rtl/common/cdc/Async_FIFO.v</small></div></div></details><div class="leaf"><a class="module-link" href="#mod-Hex7Seg" title="Consultar função e funcionamento"><code>Hex7Seg</code></a> <span class="sub">h0</span><small>rtl/platform/display/Hex7Seg.v</small></div><div class="leaf"><a class="module-link" href="#mod-Hex7Seg" title="Consultar função e funcionamento"><code>Hex7Seg</code></a> <span class="sub">h1</span><small>rtl/platform/display/Hex7Seg.v</small></div><div class="leaf"><a class="module-link" href="#mod-Hex7Seg" title="Consultar função e funcionamento"><code>Hex7Seg</code></a> <span class="sub">h2</span><small>rtl/platform/display/Hex7Seg.v</small></div><div class="leaf"><a class="module-link" href="#mod-Hex7Seg" title="Consultar função e funcionamento"><code>Hex7Seg</code></a> <span class="sub">h3</span><small>rtl/platform/display/Hex7Seg.v</small></div><div class="leaf"><a class="module-link" href="#mod-Hex7Seg" title="Consultar função e funcionamento"><code>Hex7Seg</code></a> <span class="sub">h4</span><small>rtl/platform/display/Hex7Seg.v</small></div><div class="leaf"><a class="module-link" href="#mod-Hex7Seg" title="Consultar função e funcionamento"><code>Hex7Seg</code></a> <span class="sub">h5</span><small>rtl/platform/display/Hex7Seg.v</small></div><div class="leaf"><a class="module-link" href="#mod-Hex7Seg" title="Consultar função e funcionamento"><code>Hex7Seg</code></a> <span class="sub">h6</span><small>rtl/platform/display/Hex7Seg.v</small></div><div class="leaf"><a class="module-link" href="#mod-Hex7Seg" title="Consultar função e funcionamento"><code>Hex7Seg</code></a> <span class="sub">h7</span><small>rtl/platform/display/Hex7Seg.v</small></div><div class="leaf"><a class="module-link" href="#mod-Reset_Synchronizer" title="Consultar função e funcionamento"><code>Reset_Synchronizer</code></a> <span class="sub">u_reset</span><small>rtl/platform/clock_reset/Reset_Synchronizer.v</small></div><div class="leaf"><a class="module-link" href="#mod-Reset_Synchronizer" title="Consultar função e funcionamento"><code>Reset_Synchronizer</code></a> <span class="sub">u_reset_mem</span><small>rtl/platform/clock_reset/Reset_Synchronizer.v</small></div><div class="leaf"><a class="module-link" href="#mod-Reset_Synchronizer" title="Consultar função e funcionamento"><code>Reset_Synchronizer</code></a> <span class="sub">u_reset_vga</span><small>rtl/platform/clock_reset/Reset_Synchronizer.v</small></div><details><summary><a class="module-link" href="#mod-Scene_Render_System" title="Consultar função e funcionamento"><code>Scene_Render_System</code></a> <span class="sub">u_demo</span></summary><div class="branch"><small>rtl/scene/Scene_Render_System.v</small><div class="leaf"><a class="module-link" href="#mod-Animation_Face_Adapter" title="Consultar função e funcionamento"><code>Animation_Face_Adapter</code></a> <span class="sub">Gen_Streaming_Geometry.u_anim_adapter</span><small>rtl/assets/animation/Animation_Face_Adapter.v</small></div><div class="leaf"><a class="module-link" href="#mod-Animation_Timer" title="Consultar função e funcionamento"><code>Animation_Timer</code></a> <span class="sub">Gen_Streaming_Geometry.u_anim_timer</span><small>rtl/assets/animation/Animation_Timer.v</small></div><details><summary><a class="module-link" href="#mod-Asset_System" title="Consultar função e funcionamento"><code>Asset_System</code></a> <span class="sub">Gen_BootSystem.u_boot_system</span></summary><div class="branch"><small>rtl/assets/boot/Asset_System.v</small><details><summary><a class="module-link" href="#mod-Asset_Bootloader" title="Consultar função e funcionamento"><code>Asset_Bootloader</code></a> <span class="sub">u_boot</span></summary><div class="branch"><small>rtl/assets/boot/Asset_Bootloader.v</small><div class="leaf"><a class="module-link" href="#mod-Asset_Address_Map" title="Consultar função e funcionamento"><code>Asset_Address_Map</code></a> <span class="sub">u_asset_map</span><small>rtl/assets/boot/Asset_Address_Map.v</small></div></div></details><div class="leaf"><a class="module-link" href="#mod-Flash_Controller" title="Consultar função e funcionamento"><code>Flash_Controller</code></a> <span class="sub">u_flash</span><small>rtl/assets/boot/Flash_Controller.v</small></div><details><summary><a class="module-link" href="#mod-Geometry_SSRAM_Stream" title="Consultar função e funcionamento"><code>Geometry_SSRAM_Stream</code></a> <span class="sub">u_geometry_stream</span></summary><div class="branch"><small>rtl/assets/stream/Geometry_SSRAM_Stream.v</small><div class="leaf"><a class="module-link" href="#mod-Animation_Track_Address" title="Consultar função e funcionamento"><code>Animation_Track_Address</code></a> <span class="sub">g_track.u_track</span><small>rtl/assets/animation/Animation_Track_Address.v</small></div><div class="leaf"><a class="module-link" href="#mod-Asset_Address_Map" title="Consultar função e funcionamento"><code>Asset_Address_Map</code></a> <span class="sub">u_geometry_map</span><small>rtl/assets/boot/Asset_Address_Map.v</small></div></div></details><details><summary><a class="module-link" href="#mod-Memory_Request_CDC" title="Consultar função e funcionamento"><code>Memory_Request_CDC</code></a> <span class="sub">g_boot_cdc.u_boot_bridge</span></summary><div class="branch"><small>rtl/assets/stream/Memory_Request_CDC.v</small><div class="leaf"><a class="module-link" href="#mod-Async_FIFO" title="Consultar função e funcionamento"><code>Async_FIFO</code></a> <span class="sub">u_request</span><small>rtl/common/cdc/Async_FIFO.v</small></div><div class="leaf"><a class="module-link" href="#mod-Async_FIFO" title="Consultar função e funcionamento"><code>Async_FIFO</code></a> <span class="sub">u_response</span><small>rtl/common/cdc/Async_FIFO.v</small></div></div></details><details><summary><a class="module-link" href="#mod-Memory_Request_CDC" title="Consultar função e funcionamento"><code>Memory_Request_CDC</code></a> <span class="sub">g_boot_cdc.u_flash_bridge</span></summary><div class="branch"><small>rtl/assets/stream/Memory_Request_CDC.v</small><div class="leaf"><a class="module-link" href="#mod-Async_FIFO" title="Consultar função e funcionamento"><code>Async_FIFO</code></a> <span class="sub">u_request</span><small>rtl/common/cdc/Async_FIFO.v</small></div><div class="leaf"><a class="module-link" href="#mod-Async_FIFO" title="Consultar função e funcionamento"><code>Async_FIFO</code></a> <span class="sub">u_response</span><small>rtl/common/cdc/Async_FIFO.v</small></div></div></details><details><summary><a class="module-link" href="#mod-Model_DMA" title="Consultar função e funcionamento"><code>Model_DMA</code></a> <span class="sub">u_dma</span></summary><div class="branch"><small>rtl/assets/boot/Model_DMA.v</small><div class="leaf"><a class="module-link" href="#mod-Model_Catalog" title="Consultar função e funcionamento"><code>Model_Catalog</code></a> <span class="sub">u_catalog</span><small>rtl/assets/boot/Model_Catalog.v</small></div></div></details><div class="leaf"><a class="module-link" href="#mod-Model_Manager" title="Consultar função e funcionamento"><code>Model_Manager</code></a> <span class="sub">u_manager</span><small>rtl/assets/boot/Model_Manager.v</small></div><div class="leaf"><a class="module-link" href="#mod-Model_Read_Arbiter_GPU" title="Consultar função e funcionamento"><code>Model_Read_Arbiter_GPU</code></a> <span class="sub">u_read_arbiter</span><small>rtl/assets/stream/Model_Read_Arbiter_GPU.v</small></div><details><summary><a class="module-link" href="#mod-Model_Read_Bridge" title="Consultar função e funcionamento"><code>Model_Read_Bridge</code></a> <span class="sub">u_cdc</span></summary><div class="branch"><small>rtl/assets/stream/Model_Read_Bridge.v</small><div class="leaf"><a class="module-link" href="#mod-Async_FIFO" title="Consultar função e funcionamento"><code>Async_FIFO</code></a> <span class="sub">u_requests</span><small>rtl/common/cdc/Async_FIFO.v</small></div><div class="leaf"><a class="module-link" href="#mod-Async_FIFO" title="Consultar função e funcionamento"><code>Async_FIFO</code></a> <span class="sub">u_responses</span><small>rtl/common/cdc/Async_FIFO.v</small></div></div></details></div></details><details><summary><a class="module-link" href="#mod-GPU" title="Consultar função e funcionamento"><code>GPU</code></a> <span class="sub">u_gpu</span></summary><div class="branch"><small>rtl/graphics/core/GPU.v</small><div class="leaf"><a class="module-link" href="#mod-GPU_Command_Controller" title="Consultar função e funcionamento"><code>GPU_Command_Controller</code></a> <span class="sub">u_pipeline_ctrl</span><small>rtl/graphics/core/GPU_Command_Controller.v</small></div><div class="leaf"><a class="module-link" href="#mod-GPU_Stage_Registers" title="Consultar função e funcionamento"><code>GPU_Stage_Registers</code></a> <span class="sub">u_stage_regs</span><small>rtl/graphics/core/GPU_Stage_Registers.v</small></div><div class="leaf"><a class="module-link" href="#mod-GPU_Triangle_Area" title="Consultar função e funcionamento"><code>GPU_Triangle_Area</code></a> <span class="sub">u_triangle_area</span><small>rtl/graphics/core/GPU_Triangle_Area.v</small></div><div class="leaf"><a class="module-link" href="#mod-Model_Light_Fill" title="Consultar função e funcionamento"><code>Model_Light_Fill</code></a> <span class="sub">u_model_light_fill</span><small>rtl/graphics/triangle/Model_Light_Fill.v</small></div><div class="leaf"><a class="module-link" href="#mod-Pixel_Shader_Pipeline" title="Consultar função e funcionamento"><code>Pixel_Shader_Pipeline</code></a> <span class="sub">Gen_Pipelined_Raster.u_shader</span><small>rtl/graphics/pixel/Pixel_Shader_Pipeline.v</small></div><details><summary><a class="module-link" href="#mod-Raster_Pipeline" title="Consultar função e funcionamento"><code>Raster_Pipeline</code></a> <span class="sub">Gen_Pipelined_Raster.u_raster_pipeline</span></summary><div class="branch"><small>rtl/graphics/raster/Raster_Pipeline.v</small><details><summary><a class="module-link" href="#mod-Incremental_Interpolator_Pipeline" title="Consultar função e funcionamento"><code>Incremental_Interpolator_Pipeline</code></a> <span class="sub">u_dda</span></summary><div class="branch"><small>rtl/graphics/raster/Incremental_Interpolator_Pipeline.v</small><details><summary><a class="module-link" href="#mod-Triangle_Attribute_Setup" title="Consultar função e funcionamento"><code>Triangle_Attribute_Setup</code></a> <span class="sub">u_setup</span></summary><div class="branch"><small>rtl/graphics/raster/Triangle_Attribute_Setup.v</small><div class="leaf"><a class="module-link" href="#mod-Attribute_Step_Divider" title="Consultar função e funcionamento"><code>Attribute_Step_Divider</code></a> <span class="sub">Gen_Divide[0].u_divider</span><small>rtl/graphics/raster/Attribute_Step_Divider.v</small></div><div class="leaf"><a class="module-link" href="#mod-Attribute_Step_Divider" title="Consultar função e funcionamento"><code>Attribute_Step_Divider</code></a> <span class="sub">Gen_Divide[1].u_divider</span><small>rtl/graphics/raster/Attribute_Step_Divider.v</small></div><div class="leaf"><a class="module-link" href="#mod-Attribute_Step_Divider" title="Consultar função e funcionamento"><code>Attribute_Step_Divider</code></a> <span class="sub">Gen_Divide[2].u_divider</span><small>rtl/graphics/raster/Attribute_Step_Divider.v</small></div><div class="leaf"><a class="module-link" href="#mod-Attribute_Step_Divider" title="Consultar função e funcionamento"><code>Attribute_Step_Divider</code></a> <span class="sub">Gen_Divide[3].u_divider</span><small>rtl/graphics/raster/Attribute_Step_Divider.v</small></div><div class="leaf"><a class="module-link" href="#mod-Attribute_Step_Divider" title="Consultar função e funcionamento"><code>Attribute_Step_Divider</code></a> <span class="sub">Gen_Divide[4].u_divider</span><small>rtl/graphics/raster/Attribute_Step_Divider.v</small></div><div class="leaf"><a class="module-link" href="#mod-Attribute_Step_Divider" title="Consultar função e funcionamento"><code>Attribute_Step_Divider</code></a> <span class="sub">Gen_Divide[5].u_divider</span><small>rtl/graphics/raster/Attribute_Step_Divider.v</small></div></div></details></div></details></div></details><details><summary><a class="module-link" href="#mod-SSRAM_Framebuffer_System" title="Consultar função e funcionamento"><code>SSRAM_Framebuffer_System</code></a> <span class="sub">u_external_video</span></summary><div class="branch"><small>rtl/memory/framebuffer/SSRAM_Framebuffer_System.v</small><div class="leaf"><a class="module-link" href="#mod-Async_FIFO" title="Consultar função e funcionamento"><code>Async_FIFO</code></a> <span class="sub">u_gpu_cmd_fifo</span><small>rtl/common/cdc/Async_FIFO.v</small></div><div class="leaf"><a class="module-link" href="#mod-Async_FIFO" title="Consultar função e funcionamento"><code>Async_FIFO</code></a> <span class="sub">u_video_fifo</span><small>rtl/common/cdc/Async_FIFO.v</small></div><div class="leaf"><a class="module-link" href="#mod-Boot_Engine_Gate" title="Consultar função e funcionamento"><code>Boot_Engine_Gate</code></a> <span class="sub">u_diag_engine_gate</span><small>rtl/memory/arbiter/Boot_Engine_Gate.v</small></div><div class="leaf"><a class="module-link" href="#mod-Framebuffer_Command_Serializer" title="Consultar função e funcionamento"><code>Framebuffer_Command_Serializer</code></a> <span class="sub">u_serializer</span><small>rtl/memory/framebuffer/Framebuffer_Command_Serializer.v</small></div><div class="leaf"><a class="module-link" href="#mod-Framebuffer_Write_Port" title="Consultar função e funcionamento"><code>Framebuffer_Write_Port</code></a> <span class="sub">u_gpu_fb_port</span><small>rtl/memory/framebuffer/Framebuffer_Write_Port.v</small></div><div class="leaf"><a class="module-link" href="#mod-SSRAM_Access_Arbiter" title="Consultar função e funcionamento"><code>SSRAM_Access_Arbiter</code></a> <span class="sub">Gen_Asset_Arbiter.u_asset_arbiter</span><small>rtl/memory/arbiter/SSRAM_Access_Arbiter.v</small></div><div class="leaf"><a class="module-link" href="#mod-SSRAM_Controller" title="Consultar função e funcionamento"><code>SSRAM_Controller</code></a> <span class="sub">u_ssram_controller</span><small>rtl/memory/interface/SSRAM_Controller.v</small></div><div class="leaf"><a class="module-link" href="#mod-SSRAM_Fence_Ready_Gate" title="Consultar função e funcionamento"><code>SSRAM_Fence_Ready_Gate</code></a> <span class="sub">Gen_Asset_Arbiter.u_fence_ready</span><small>rtl/memory/arbiter/SSRAM_Fence_Ready_Gate.v</small></div><div class="leaf"><a class="module-link" href="#mod-SSRAM_Framebuffer_Engine" title="Consultar função e funcionamento"><code>SSRAM_Framebuffer_Engine</code></a> <span class="sub">u_engine</span><small>rtl/memory/framebuffer/SSRAM_Framebuffer_Engine.v</small></div><div class="leaf"><a class="module-link" href="#mod-VGA_FIFO_Controller" title="Consultar função e funcionamento"><code>VGA_FIFO_Controller</code></a> <span class="sub">u_vga</span><small>rtl/memory/video/VGA_FIFO_Controller.v</small></div></div></details><div class="leaf"><a class="module-link" href="#mod-Texture_Cache" title="Consultar função e funcionamento"><code>Texture_Cache</code></a> <span class="sub">Gen_Pipelined_Raster.u_active_texture</span><small>rtl/graphics/pixel/Texture_Cache.v</small></div><details><summary><a class="module-link" href="#mod-Triangle_Setup" title="Consultar função e funcionamento"><code>Triangle_Setup</code></a> <span class="sub">u_triangle_setup</span></summary><div class="branch"><small>rtl/graphics/triangle/Triangle_Setup.v</small><details><summary><a class="module-link" href="#mod-Face_Lighting" title="Consultar função e funcionamento"><code>Face_Lighting</code></a> <span class="sub">u_face_lighting</span></summary><div class="branch"><small>rtl/graphics/triangle/Face_Lighting.v</small><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">Gen_Lighting_Mul[0].u_mul</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">Gen_Lighting_Mul[1].u_mul</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">Gen_Lighting_Mul[2].u_mul</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div></div></details><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">Gen_Edge_Mul[0].u_c_xy</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">Gen_Edge_Mul[0].u_c_yx</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">Gen_Edge_Mul[0].u_f_ax</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">Gen_Edge_Mul[0].u_f_by</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">Gen_Edge_Mul[1].u_c_xy</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">Gen_Edge_Mul[1].u_c_yx</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">Gen_Edge_Mul[1].u_f_ax</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">Gen_Edge_Mul[1].u_f_by</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">Gen_Edge_Mul[2].u_c_xy</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">Gen_Edge_Mul[2].u_c_yx</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">Gen_Edge_Mul[2].u_f_ax</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">Gen_Edge_Mul[2].u_f_by</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div></div></details><details><summary><a class="module-link" href="#mod-Vertex_Shader" title="Consultar função e funcionamento"><code>Vertex_Shader</code></a> <span class="sub">u_vertex_shader</span></summary><div class="branch"><small>rtl/graphics/vertex/Vertex_Shader.v</small><details><summary><a class="module-link" href="#mod-Rotation_Axis" title="Consultar função e funcionamento"><code>Rotation_Axis</code></a> <span class="sub">u_rotation</span></summary><div class="branch"><small>rtl/graphics/vertex/Rotation_Axis.v</small><details><summary><a class="module-link" href="#mod-Rotation_X" title="Consultar função e funcionamento"><code>Rotation_X</code></a> <span class="sub">u_rotation_core</span></summary><div class="branch"><small>rtl/graphics/vertex/Rotation_X.v</small><div class="leaf"><a class="module-link" href="#mod-SinCos_LUT" title="Consultar função e funcionamento"><code>SinCos_LUT</code></a> <span class="sub">u_sincos</span><small>rtl/graphics/vertex/SinCos_LUT.v</small></div><details><summary><a class="module-link" href="#mod-mul_q_fixed_parallel" title="Consultar função e funcionamento"><code>mul_q_fixed_parallel</code></a> <span class="sub">Gen_Vector[0].Gen_Mul[0].u_mul</span></summary><div class="branch"><small>rtl/common/arithmetic/mul_q_fixed_parallel.v</small><div class="leaf"><a class="module-link" href="#mod-fixed_point_product" title="Consultar função e funcionamento"><code>fixed_point_product</code></a> <span class="sub">u_format</span><small>rtl/common/arithmetic/fixed_point_product.v</small></div><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">u_product</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div></div></details><details><summary><a class="module-link" href="#mod-mul_q_fixed_parallel" title="Consultar função e funcionamento"><code>mul_q_fixed_parallel</code></a> <span class="sub">Gen_Vector[0].Gen_Mul[1].u_mul</span></summary><div class="branch"><small>rtl/common/arithmetic/mul_q_fixed_parallel.v</small><div class="leaf"><a class="module-link" href="#mod-fixed_point_product" title="Consultar função e funcionamento"><code>fixed_point_product</code></a> <span class="sub">u_format</span><small>rtl/common/arithmetic/fixed_point_product.v</small></div><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">u_product</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div></div></details><details><summary><a class="module-link" href="#mod-mul_q_fixed_parallel" title="Consultar função e funcionamento"><code>mul_q_fixed_parallel</code></a> <span class="sub">Gen_Vector[0].Gen_Mul[2].u_mul</span></summary><div class="branch"><small>rtl/common/arithmetic/mul_q_fixed_parallel.v</small><div class="leaf"><a class="module-link" href="#mod-fixed_point_product" title="Consultar função e funcionamento"><code>fixed_point_product</code></a> <span class="sub">u_format</span><small>rtl/common/arithmetic/fixed_point_product.v</small></div><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">u_product</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div></div></details><details><summary><a class="module-link" href="#mod-mul_q_fixed_parallel" title="Consultar função e funcionamento"><code>mul_q_fixed_parallel</code></a> <span class="sub">Gen_Vector[0].Gen_Mul[3].u_mul</span></summary><div class="branch"><small>rtl/common/arithmetic/mul_q_fixed_parallel.v</small><div class="leaf"><a class="module-link" href="#mod-fixed_point_product" title="Consultar função e funcionamento"><code>fixed_point_product</code></a> <span class="sub">u_format</span><small>rtl/common/arithmetic/fixed_point_product.v</small></div><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">u_product</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div></div></details><details><summary><a class="module-link" href="#mod-mul_q_fixed_parallel" title="Consultar função e funcionamento"><code>mul_q_fixed_parallel</code></a> <span class="sub">Gen_Vector[1].Gen_Mul[0].u_mul</span></summary><div class="branch"><small>rtl/common/arithmetic/mul_q_fixed_parallel.v</small><div class="leaf"><a class="module-link" href="#mod-fixed_point_product" title="Consultar função e funcionamento"><code>fixed_point_product</code></a> <span class="sub">u_format</span><small>rtl/common/arithmetic/fixed_point_product.v</small></div><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">u_product</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div></div></details><details><summary><a class="module-link" href="#mod-mul_q_fixed_parallel" title="Consultar função e funcionamento"><code>mul_q_fixed_parallel</code></a> <span class="sub">Gen_Vector[1].Gen_Mul[1].u_mul</span></summary><div class="branch"><small>rtl/common/arithmetic/mul_q_fixed_parallel.v</small><div class="leaf"><a class="module-link" href="#mod-fixed_point_product" title="Consultar função e funcionamento"><code>fixed_point_product</code></a> <span class="sub">u_format</span><small>rtl/common/arithmetic/fixed_point_product.v</small></div><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">u_product</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div></div></details><details><summary><a class="module-link" href="#mod-mul_q_fixed_parallel" title="Consultar função e funcionamento"><code>mul_q_fixed_parallel</code></a> <span class="sub">Gen_Vector[1].Gen_Mul[2].u_mul</span></summary><div class="branch"><small>rtl/common/arithmetic/mul_q_fixed_parallel.v</small><div class="leaf"><a class="module-link" href="#mod-fixed_point_product" title="Consultar função e funcionamento"><code>fixed_point_product</code></a> <span class="sub">u_format</span><small>rtl/common/arithmetic/fixed_point_product.v</small></div><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">u_product</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div></div></details><details><summary><a class="module-link" href="#mod-mul_q_fixed_parallel" title="Consultar função e funcionamento"><code>mul_q_fixed_parallel</code></a> <span class="sub">Gen_Vector[1].Gen_Mul[3].u_mul</span></summary><div class="branch"><small>rtl/common/arithmetic/mul_q_fixed_parallel.v</small><div class="leaf"><a class="module-link" href="#mod-fixed_point_product" title="Consultar função e funcionamento"><code>fixed_point_product</code></a> <span class="sub">u_format</span><small>rtl/common/arithmetic/fixed_point_product.v</small></div><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">u_product</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div></div></details><details><summary><a class="module-link" href="#mod-mul_q_fixed_parallel" title="Consultar função e funcionamento"><code>mul_q_fixed_parallel</code></a> <span class="sub">Gen_Vector[2].Gen_Mul[0].u_mul</span></summary><div class="branch"><small>rtl/common/arithmetic/mul_q_fixed_parallel.v</small><div class="leaf"><a class="module-link" href="#mod-fixed_point_product" title="Consultar função e funcionamento"><code>fixed_point_product</code></a> <span class="sub">u_format</span><small>rtl/common/arithmetic/fixed_point_product.v</small></div><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">u_product</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div></div></details><details><summary><a class="module-link" href="#mod-mul_q_fixed_parallel" title="Consultar função e funcionamento"><code>mul_q_fixed_parallel</code></a> <span class="sub">Gen_Vector[2].Gen_Mul[1].u_mul</span></summary><div class="branch"><small>rtl/common/arithmetic/mul_q_fixed_parallel.v</small><div class="leaf"><a class="module-link" href="#mod-fixed_point_product" title="Consultar função e funcionamento"><code>fixed_point_product</code></a> <span class="sub">u_format</span><small>rtl/common/arithmetic/fixed_point_product.v</small></div><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">u_product</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div></div></details><details><summary><a class="module-link" href="#mod-mul_q_fixed_parallel" title="Consultar função e funcionamento"><code>mul_q_fixed_parallel</code></a> <span class="sub">Gen_Vector[2].Gen_Mul[2].u_mul</span></summary><div class="branch"><small>rtl/common/arithmetic/mul_q_fixed_parallel.v</small><div class="leaf"><a class="module-link" href="#mod-fixed_point_product" title="Consultar função e funcionamento"><code>fixed_point_product</code></a> <span class="sub">u_format</span><small>rtl/common/arithmetic/fixed_point_product.v</small></div><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">u_product</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div></div></details><details><summary><a class="module-link" href="#mod-mul_q_fixed_parallel" title="Consultar função e funcionamento"><code>mul_q_fixed_parallel</code></a> <span class="sub">Gen_Vector[2].Gen_Mul[3].u_mul</span></summary><div class="branch"><small>rtl/common/arithmetic/mul_q_fixed_parallel.v</small><div class="leaf"><a class="module-link" href="#mod-fixed_point_product" title="Consultar função e funcionamento"><code>fixed_point_product</code></a> <span class="sub">u_format</span><small>rtl/common/arithmetic/fixed_point_product.v</small></div><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">u_product</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div></div></details><details><summary><a class="module-link" href="#mod-mul_q_fixed_parallel" title="Consultar função e funcionamento"><code>mul_q_fixed_parallel</code></a> <span class="sub">Gen_Vector[3].Gen_Mul[0].u_mul</span></summary><div class="branch"><small>rtl/common/arithmetic/mul_q_fixed_parallel.v</small><div class="leaf"><a class="module-link" href="#mod-fixed_point_product" title="Consultar função e funcionamento"><code>fixed_point_product</code></a> <span class="sub">u_format</span><small>rtl/common/arithmetic/fixed_point_product.v</small></div><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">u_product</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div></div></details><details><summary><a class="module-link" href="#mod-mul_q_fixed_parallel" title="Consultar função e funcionamento"><code>mul_q_fixed_parallel</code></a> <span class="sub">Gen_Vector[3].Gen_Mul[1].u_mul</span></summary><div class="branch"><small>rtl/common/arithmetic/mul_q_fixed_parallel.v</small><div class="leaf"><a class="module-link" href="#mod-fixed_point_product" title="Consultar função e funcionamento"><code>fixed_point_product</code></a> <span class="sub">u_format</span><small>rtl/common/arithmetic/fixed_point_product.v</small></div><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">u_product</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div></div></details><details><summary><a class="module-link" href="#mod-mul_q_fixed_parallel" title="Consultar função e funcionamento"><code>mul_q_fixed_parallel</code></a> <span class="sub">Gen_Vector[3].Gen_Mul[2].u_mul</span></summary><div class="branch"><small>rtl/common/arithmetic/mul_q_fixed_parallel.v</small><div class="leaf"><a class="module-link" href="#mod-fixed_point_product" title="Consultar função e funcionamento"><code>fixed_point_product</code></a> <span class="sub">u_format</span><small>rtl/common/arithmetic/fixed_point_product.v</small></div><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">u_product</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div></div></details><details><summary><a class="module-link" href="#mod-mul_q_fixed_parallel" title="Consultar função e funcionamento"><code>mul_q_fixed_parallel</code></a> <span class="sub">Gen_Vector[3].Gen_Mul[3].u_mul</span></summary><div class="branch"><small>rtl/common/arithmetic/mul_q_fixed_parallel.v</small><div class="leaf"><a class="module-link" href="#mod-fixed_point_product" title="Consultar função e funcionamento"><code>fixed_point_product</code></a> <span class="sub">u_format</span><small>rtl/common/arithmetic/fixed_point_product.v</small></div><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">u_product</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div></div></details></div></details></div></details><details><summary><a class="module-link" href="#mod-Vertex_Projector" title="Consultar função e funcionamento"><code>Vertex_Projector</code></a> <span class="sub">u_projector</span></summary><div class="branch"><small>rtl/graphics/vertex/Vertex_Projector.v</small><details><summary><a class="module-link" href="#mod-div_q_fixed_parallel" title="Consultar função e funcionamento"><code>div_q_fixed_parallel</code></a> <span class="sub">Gen_Divisor[0].divisor</span></summary><div class="branch"><small>rtl/common/arithmetic/div_q_fixed_parallel.v</small><div class="leaf"><a class="module-link" href="#mod-fixed_point_division" title="Consultar função e funcionamento"><code>fixed_point_division</code></a> <span class="sub">u_format</span><small>rtl/common/arithmetic/fixed_point_division.v</small></div></div></details><details><summary><a class="module-link" href="#mod-div_q_fixed_parallel" title="Consultar função e funcionamento"><code>div_q_fixed_parallel</code></a> <span class="sub">Gen_Divisor[1].divisor</span></summary><div class="branch"><small>rtl/common/arithmetic/div_q_fixed_parallel.v</small><div class="leaf"><a class="module-link" href="#mod-fixed_point_division" title="Consultar função e funcionamento"><code>fixed_point_division</code></a> <span class="sub">u_format</span><small>rtl/common/arithmetic/fixed_point_division.v</small></div></div></details><details><summary><a class="module-link" href="#mod-div_q_fixed_parallel" title="Consultar função e funcionamento"><code>div_q_fixed_parallel</code></a> <span class="sub">Gen_Divisor[2].divisor</span></summary><div class="branch"><small>rtl/common/arithmetic/div_q_fixed_parallel.v</small><div class="leaf"><a class="module-link" href="#mod-fixed_point_division" title="Consultar função e funcionamento"><code>fixed_point_division</code></a> <span class="sub">u_format</span><small>rtl/common/arithmetic/fixed_point_division.v</small></div></div></details><details><summary><a class="module-link" href="#mod-mul_q_fixed_parallel" title="Consultar função e funcionamento"><code>mul_q_fixed_parallel</code></a> <span class="sub">Gen_Multiplicador[0].multiplicador</span></summary><div class="branch"><small>rtl/common/arithmetic/mul_q_fixed_parallel.v</small><div class="leaf"><a class="module-link" href="#mod-fixed_point_product" title="Consultar função e funcionamento"><code>fixed_point_product</code></a> <span class="sub">u_format</span><small>rtl/common/arithmetic/fixed_point_product.v</small></div><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">u_product</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div></div></details><details><summary><a class="module-link" href="#mod-mul_q_fixed_parallel" title="Consultar função e funcionamento"><code>mul_q_fixed_parallel</code></a> <span class="sub">Gen_Multiplicador[1].multiplicador</span></summary><div class="branch"><small>rtl/common/arithmetic/mul_q_fixed_parallel.v</small><div class="leaf"><a class="module-link" href="#mod-fixed_point_product" title="Consultar função e funcionamento"><code>fixed_point_product</code></a> <span class="sub">u_format</span><small>rtl/common/arithmetic/fixed_point_product.v</small></div><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">u_product</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div></div></details><details><summary><a class="module-link" href="#mod-mul_q_fixed_parallel" title="Consultar função e funcionamento"><code>mul_q_fixed_parallel</code></a> <span class="sub">Gen_Multiplicador[2].multiplicador</span></summary><div class="branch"><small>rtl/common/arithmetic/mul_q_fixed_parallel.v</small><div class="leaf"><a class="module-link" href="#mod-fixed_point_product" title="Consultar função e funcionamento"><code>fixed_point_product</code></a> <span class="sub">u_format</span><small>rtl/common/arithmetic/fixed_point_product.v</small></div><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">u_product</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div></div></details><details><summary><a class="module-link" href="#mod-mul_q_fixed_parallel" title="Consultar função e funcionamento"><code>mul_q_fixed_parallel</code></a> <span class="sub">Gen_Multiplicador[3].multiplicador</span></summary><div class="branch"><small>rtl/common/arithmetic/mul_q_fixed_parallel.v</small><div class="leaf"><a class="module-link" href="#mod-fixed_point_product" title="Consultar função e funcionamento"><code>fixed_point_product</code></a> <span class="sub">u_format</span><small>rtl/common/arithmetic/fixed_point_product.v</small></div><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">u_product</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div></div></details><details><summary><a class="module-link" href="#mod-mul_q_fixed_parallel" title="Consultar função e funcionamento"><code>mul_q_fixed_parallel</code></a> <span class="sub">Gen_Multiplicador[4].multiplicador</span></summary><div class="branch"><small>rtl/common/arithmetic/mul_q_fixed_parallel.v</small><div class="leaf"><a class="module-link" href="#mod-fixed_point_product" title="Consultar função e funcionamento"><code>fixed_point_product</code></a> <span class="sub">u_format</span><small>rtl/common/arithmetic/fixed_point_product.v</small></div><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">u_product</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div></div></details><details><summary><a class="module-link" href="#mod-mul_q_fixed_parallel" title="Consultar função e funcionamento"><code>mul_q_fixed_parallel</code></a> <span class="sub">Gen_Multiplicador[5].multiplicador</span></summary><div class="branch"><small>rtl/common/arithmetic/mul_q_fixed_parallel.v</small><div class="leaf"><a class="module-link" href="#mod-fixed_point_product" title="Consultar função e funcionamento"><code>fixed_point_product</code></a> <span class="sub">u_format</span><small>rtl/common/arithmetic/fixed_point_product.v</small></div><div class="leaf"><a class="module-link" href="#mod-mul_full_parallel" title="Consultar função e funcionamento"><code>mul_full_parallel</code></a> <span class="sub">u_product</span><small>rtl/common/arithmetic/mul_full_parallel.v</small></div></div></details></div></details></div></details><details><summary><a class="module-link" href="#mod-Z_Buffer_Banked" title="Consultar função e funcionamento"><code>Z_Buffer_Banked</code></a> <span class="sub">Gen_Pipelined_Raster.u_zbuffer</span></summary><div class="branch"><small>rtl/graphics/depth/Z_Buffer_Banked.v</small><div class="leaf"><a class="module-link" href="#mod-Z_Buffer_BRAM" title="Consultar função e funcionamento"><code>Z_Buffer_BRAM</code></a> <span class="sub">Gen_Bank[0].u_bank</span><small>rtl/graphics/depth/Z_Buffer_BRAM.v</small></div><div class="leaf"><a class="module-link" href="#mod-Z_Buffer_BRAM" title="Consultar função e funcionamento"><code>Z_Buffer_BRAM</code></a> <span class="sub">Gen_Bank[1].u_bank</span><small>rtl/graphics/depth/Z_Buffer_BRAM.v</small></div><div class="leaf"><a class="module-link" href="#mod-Z_Buffer_BRAM" title="Consultar função e funcionamento"><code>Z_Buffer_BRAM</code></a> <span class="sub">Gen_Bank[2].u_bank</span><small>rtl/graphics/depth/Z_Buffer_BRAM.v</small></div><div class="leaf"><a class="module-link" href="#mod-Z_Buffer_BRAM" title="Consultar função e funcionamento"><code>Z_Buffer_BRAM</code></a> <span class="sub">Gen_Bank[3].u_bank</span><small>rtl/graphics/depth/Z_Buffer_BRAM.v</small></div></div></details></div></details><div class="leaf"><a class="module-link" href="#mod-Geometry_Word_Decoder" title="Consultar função e funcionamento"><code>Geometry_Word_Decoder</code></a> <span class="sub">Gen_Streaming_Geometry.u_geometry_decoder</span><small>rtl/assets/stream/Geometry_Word_Decoder.v</small></div><div class="leaf"><a class="module-link" href="#mod-Model_Light_Direction" title="Consultar função e funcionamento"><code>Model_Light_Direction</code></a> <span class="sub">u_model_light_direction</span><small>rtl/scene/Model_Light_Direction.v</small></div><div class="leaf"><a class="module-link" href="#mod-Scene_Controller" title="Consultar função e funcionamento"><code>Scene_Controller</code></a> <span class="sub">u_scene_controller</span><small>rtl/scene/Scene_Controller.v</small></div></div></details><div class="leaf"><a class="module-link" href="#mod-Scene_Start_Stretch" title="Consultar função e funcionamento"><code>Scene_Start_Stretch</code></a> <span class="sub">u_start_stretch</span><small>rtl/platform/clock_reset/Scene_Start_Stretch.v</small></div><div class="leaf"><a class="module-link" href="#mod-Shared_Memory_PHY" title="Consultar função e funcionamento"><code>Shared_Memory_PHY</code></a> <span class="sub">u_memory_phy</span><small>rtl/memory/interface/Shared_Memory_PHY.v</small></div><div class="leaf"><a class="module-link" href="#mod-VGA_HUD" title="Consultar função e funcionamento"><code>VGA_HUD</code></a> <span class="sub">u_vga_hud</span><small>rtl/platform/display/VGA_HUD.v</small></div><div class="leaf"><a class="module-link" href="#mod-VGA_RGB332_Adapter" title="Consultar função e funcionamento"><code>VGA_RGB332_Adapter</code></a> <span class="sub">u_vga_adapter</span><small>rtl/platform/display/VGA_RGB332_Adapter.v</small></div></div></details></div></section><section><h2>Critério e fontes</h2><p>O QSF e o manifesto da V5.16.0 listam 65 arquivos RTL e 65 módulos alcançáveis. A tabela <em>Analysis &amp; Synthesis Resource Utilization by Entity</em> de <code>_GPU.map.rpt</code> contém 175 caminhos de entidades RTL próprias, incluindo o top-level. O log de elaboração confirma outras duas instâncias: <code>Boot_Engine_Gate:u_diag_engine_gate</code> e <code>VGA_RGB332_Adapter:u_vga_adapter</code>, ausentes da tabela de recursos. Assim, o inventário documenta 177 instâncias incluindo a raiz (176 abaixo do top-level). Primitivas Intel e módulos internos gerados pelo Quartus não são contados.</p><p>As descrições funcionais foram atualizadas a partir do RTL, <code>ALTERACOES_V516.txt</code>, <code>architecture_manifest.json</code> e do histórico de versões. Os campos históricos de validação pendente e contagem V581 do manifesto não substituem os relatórios finais de compilação. Não foi executada uma nova síntese ou regressão RTL para esta documentação. Os 39 testbenches existentes ficam fora da hierarquia de hardware; sua existência não comprova aprovação de todos os testes.</p><p>Fontes: pacote congelado GPU(4).rar, relatórios Map/Fit/STA de 30/11/2026 e HTML V581 original. A classificação funcional é documental, não um esquema físico de conexões.</p></section></main></body></html><script>(()=>{const q=document.getElementById('mod-search'),sys=document.getElementById('mod-system'),cards=[...document.querySelectorAll('.mod-card')],count=document.getElementById('mod-count'),empty=document.getElementById('mod-empty');const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[_-]/g,' ');const hay=cards.map(c=>norm(c.textContent));function filter(){let n=0;const terms=norm(q.value).trim().split(/\s+/).filter(Boolean);cards.forEach((c,i)=>{const ok=(!sys.value||c.dataset.system===sys.value)&&terms.every(t=>hay[i].includes(t));c.hidden=!ok;if(ok)n++});count.textContent=`${n} de ${cards.length} módulos`;empty.hidden=n!==0}function clear(){q.value='';sys.value='';filter()}q.addEventListener('input',filter);sys.addEventListener('change',filter);document.getElementById('mod-reset').addEventListener('click',clear);function reveal(){if(location.hash.startsWith('#mod-')){const c=document.getElementById(location.hash.slice(1));if(c&&c.hidden){clear();c.scrollIntoView()}}}window.addEventListener('hashchange',reveal);document.querySelectorAll('.module-link').forEach(a=>a.addEventListener('click',()=>{const c=document.getElementById(a.hash.slice(1));if(c&&c.hidden)clear()}));filter();reveal()})();</script>

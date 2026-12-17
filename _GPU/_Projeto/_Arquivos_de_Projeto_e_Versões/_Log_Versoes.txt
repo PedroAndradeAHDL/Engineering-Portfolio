@@ -1,0 +1,216 @@
+Fase 01:
+
+V01:
+Implementação base funcional com raster core ja implementando paralelização. O gerenciador de operações aritmeticas dos estagios que a contem reutilizam alguns multiplicadores e divisores, coordenando o uso atraves de uma FSM. No teste o primeiro triangulo foi desenhado na tela com sucesso.
+
+____________________________________________________________________________________
+
+
+Fase 02:
+
+V01:
+Implementado Zbuffer, interpolador e texturas. No final o triangulo com textura é exibido com sucesso e o teste do zbuffer tambem passa.
+
+
+____________________________________________________________________________________
+
+
+Fase 03:
+
+V01:
+Implmenetando os modulos de rotação no vertex shader
+
+V02: 
+Implementação de produto escalar no triangle setup
+
+V03:
+implementação do calculo do flat shading
+
+V04:
+Primeiro teste de integração
+
+V05: 
+Primeiro teste de simulação no phyton
+
+V06:
+Teste com rotação em Y
+
+V07:
+Implementação do controlador SSRAM
+
+V08:
+Implementação e teste do Zbuffer na SSRAM
+
+V09:
+Integração e teste com SSRAM
+
+V10:
+Teste com comparação de framebuffer pra verificar se nenhum bit sofria de corrupção durante o caminho e sob efeito do controlador SSRAM
+
+
+____________________________________________________________________________________
+
+
+Fase 04:
+
+V01:
+Primeira implementação fisica. Problemas detectados: tearing absurdo e rotação nao reiniciava
+
+V02:
+Correção da rotação 
+
+V03:
+Problema de textura residual. Correção veio ao diminuir o clock da SSRAM de 80mhz para 60mhz
+
+V04:
+Correção do tearing e textura residual e implementaçãso de luz ambiente. o tearing foi resolvido ao adicionar mais uma instancia do framebuffer, implementando assim o double buffering. alem disso, a memoria foi reorganziada:
+ - zbuffer passa para a bram com profundidade de z16 para z9, devido a conveniencia de largura de palavras da memoria e economia de espaço
+ - 4 lanes de textura continuam na bram
+ - os modelos da ssram, quando selecionados pelo controlador de cena, eram carregados na bram para maior desempenho. Issso justifica a necessidade de dimuir z16 paar z9, pois o modleo com mais triangulos nao cabia na bram que sobrava
+ - ambos os framebuffers agora ficam na ssram, juntamente com todos os modelos 3d
+
+V05:
+Implementação de controles de cena: Zoom out e in
+
+V06:
+A velocidade de rotação estava proporcional ao numero de frames (que era estimado visualmente). Correção aplicada ao deixar om incremento do copntrolador de cena independente do ready frame da gpu
+
+V07:
+Implementação de contador de fps e latencia usando adaptador entre a leitura do framebuffer pelo vga e captuda do handshake da gpu
+
+V08:
+Remoção completa da reutilização de recursos aritmeticos e implementação de paralelismo massimo atraves da instanciação de quantos moduloa aritmeticos fossem necessarios para cada um dos modulos do proejto todo
+
+V09:
+Alteração no interpolador para usar o ajuste matematico de calculo in cremental, removendo todas as 16 divisoes e 8 multiplicações para cada conjunto de 4 pixels. uma das atualizações mais importantes do projeto
+
+V10:
+Adicionado novo modelo 3d da fogueira
+
+V11:
+Adicionado novo modelo 3d da fogueira com particulas simuladas pelo controlador de cena 
+
+V12:
+Adicionado modelo 3d da tifa
+
+V13:
+Adicionado modeo 3d da terra com 524 triangulos
+
+V14:
+Migração dos modelos 3d para a memoria flash e implementação do sistema de boot que copia todos os modelos da flash para a ssram antes da execução. 
+
+V15:
+implementação do controle fisico para trocar o eixo da rotação e reset do sisetma ao pressionar key4 durante um segundo
+
+V16:
+Adicionado o modelo 3d das 5 versoes do modelo da terra:
+ - 524 triangulos
+ - 960 triangulos
+ - 2208 triangulos
+ - 3968 triangulos
+ - 9024 triangulos
+
+V17: implementação e validações de novos modelos 3d
+V18: implementação e validações de novos modelos 3d
+V19: implementação e validações de novos modelos 3d
+
+____________________________________________________________________________________
+
+
+_Final_Versions:
+
+Base: versao base preservada 
+
+V01, V02 e V03:
+Essas versoes visaram aumentar o clock da SSRAM de 60Mhz para os atuais 110Mhz ao fazer analises de caminhos criticos limitante no timer analyser do quartus. Seguindo essa linhas, as seguintes otimizações foram realizadas ao longo das tres revisoes:
+ - pinos de endereço, dados e controle da ssram estava com atrasos. o quartus nao estava usando IOEs para esses pinos, entao isso foi alterado nas configurações de projeto
+ - pipeline dentro do controlador da SSRAM, umas vez que o caminho critico geral estava nele, como reportando pelo quartus
+ - migração do dominio de clock do sistema de boot, amarrado ao clock da memoria, para o dominio de 30mhz da gpu. como so é executado no boot, nao importa ser lento
+ - tx e rx no gerenciamento das memorias eram amarrados pelo mesmo clock, ativos apenas em bordas diferentes, logo defasagens diferentes foram implementadas, especificamente em 270 graus
+ - existia um sistema de diagnostico e verificação da transferencia dos dados do sistema de boot. este foi removido completamente foi se tornou apenas limitante e inutil para o estagio atual
+
+temos 3 dominios de clock: gpu, ssram e vga
+
+ - o vga usa 40mhz com a variante de 0 graus e 180 graus de defasagem devido a necessidade da estabilização dos dados na DAC
+ - o clock de 110 da ssram possui variações com defasagens de 0 para o tx, 297 para rx e 333 para a ssram efetiva.
+ -  o clock da gpu, antes 30, na versao definitiva 50mhz, é unico apenas para a gpu
+
+
+
+V04:
+Foi descoberto a capacidade da ssram em trabalhar com burst na escita e leitura, lendo ou gravando palavras de 128 bits sem reenvio de endereço e sinais de controle. Logo ess sistema foi usado para as seguintes interfaces:
+ - Burst de escrita para limpeza do framebuffer, indo de 120000 ciclos de clock para apenas 30000
+ - Burst de leitura para VGA.
+ - Burst de leitura para geometria e DMA.
+
+alem disso essa versao ajustou os resets de flush das fifos assincronas pois eles nao eram sincronizados, chegavam nas fifos diretamente de:
+assign fifo_reset_n = rst_gpu_n && rst_mem_n;
+
+agora, eles passam pelo modulo reset sincronizer, um para cada dominio de clock. e cadas fifo recebe o reset sincronizado para o seu dominio de clock especifico.
+
+o Reset_Synchronizer é composto por três flip-flops em cascata, responsável por garantir que o acionamento do reset seja assíncrono, mas sua liberação seja sincronizada com o clock do domínio correspondente
+
+porm ultimo, ainda nessa versao, o divisor de astributor do raster core foi alterado para ter um registro de saida no resultado, pois foi relatado com um dos caminhos criticos do dominio de clock da gpu. como era uma modificação simples, apesar de nada relacionado com oq estava sendo tratado, ja foi implementado. a justificativa disso, alem desta, é o tempo de demora da compilação e testes.
+
+Resumo do clock da ssram: o clock da ssram deve ser suficente para acomodar as requisições de leitura e escrita da vga, gpu e sistema de carregamento de modelos e texturas, stream. cada um operando em um dominio diferente. a leituras do vga é,continua e exige 7,24m palavras por segundo para funcionar corretamente a 60hz, 30,76mhz
+
+na limpeza sao 120mil palavras por quadro, 5,4mhz considerando limpeza a 30fps
+
+a escrita dos pixels rasterizados exige mais 14,4mhz
+
+geometria, 8,05mhz
+
+logo, a demanda estimada, como o barramento é compartilhado, é, na soma bruta, 65,9mhz. colocando 80mhz como margem de segurança, temos o clock minimo de 80mhz para a ssram conseguir entregar toda a demanda, tudo isso sem considerando as fifos de elasticidade. refzendo os calculos para 60fps, chegamos na estimativa bruta de 93,7mhz, logo, introduzir 110mhz como margem de seguraça e objetivo funcional tornou 110mhz como objetivo absoluto
+
+
+
+
+
+V05 e V06:
+Estas versoes buscaram otimizar o clock da gpu, de 30 para os atuais 50, uma vez que o clock de 110mhz da memoria ja chegou no valor requerido. as seguintes otimizações d gpu foram realizadas:
+ - Pipeline efetivo no rastercore + 8 lanes com bram dual port e seccionamento da zbuffer em dois,´para possibilitar as 8 lanes e garantindo throughput real, uma vez que o raster operava com comando de ready e wait
+ - pipeline simples no triangle setup, garantindo throughput real
+ - aumento dos estagios nos divisores de projeção no vertex shader
+ - ajuste do interpolador incremental: Pré-cálculo das correções dos atributos, Antecipação do cálculo de carry e Paralelização do cálculo dos restos
+
+
+essasa alterações possibilitaram auemntar o clock de 30mhz para 50mhz. nos modelos 3d com mais de 5 mil triangulos o fps era cerca de 5-6, agora eles sao no minimo 30. mais uma vez, uma das atualizações mais importantes da arquitetura, otimização real de desempenho
+
+
+
+V7:
+versao final definitiva, implementa apenas ajustes de comando e adição de novos modelos 3d com animações:
+ - controles novos pra avançar modelos quando sw0 estiveer em 0 e voltar modelos quando sw0 estiver em 1
+ - quando sw1 estiver em 0 as keys 0 e 1 controlam z, quando estiver em 1 elas controlam a velocidade de rotação, considerando limite inferior, apenas, de 0
+ - implementar função que detecta quando vc segura o botao e faz incrementos continuos em qualquer configuração
+ - permitir que os tres modelos q contem animações possam dar zoom in e out tbm. eles começam com rotação zero, mas permitemrotacionar caso o inmcremento seja acionado. tambem permitem alterar o eioxo de rotação, e quando acionado preserva o angulo corrente
+ - mecanismo de animação baseado em matrizes de transformação. a fpga carrega o modelo 3d e um tensor com matrizes para cvada elemento independente do modelo (ou: tabela multidimensional de transformações afins dependentes do tempo) contendo os coeficientes d etransformação para cada quandro
+
+
+
+versão final real oficial:
+
+modificações:
+ - 16 lanes
+ - implementação efetiva do pipeline grafico
+ - novo estagio pra calculo de atributos
+ - rasterizadro adaptativo
+ - Execução especulativa da aritmética dos interpoladores, Cálculo paralelo dos avanços de 16 e 64 pixels
+ - ajuste no divisor de atributos: Identificação de blocos de zeros à esquerda, Eliminação de iterações aritméticas desnecessárias
+ - Transferência de quatro palavras de 32 bits em uma única transação
+ - mais um estagio registrado na interface do zbuffer
+ - divisor de projeção especializado para as operações correntes 
+ - pipeline na preparação dos dividendos
+ - Divisão radix-4 com subtrações paralelas
+ - Simplificação da avaliação de cobertura
+ - Desacoplamento da decisão de próxima linha
+ - Execução especulativa das funções de aresta
+ - Registro do alinhamento inicial
+ - Aritmética Carry-Save nos interpoladores
+ - Pipeline da aritmética de saída no vertex projector
+ - Multiplicadores com produtos parciais registrados no triangle setup
+
+
+
+
+versao extra com modo benchmark cientifico

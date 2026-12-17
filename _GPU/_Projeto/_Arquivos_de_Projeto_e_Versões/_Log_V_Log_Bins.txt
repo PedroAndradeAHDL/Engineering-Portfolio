@@ -1,0 +1,216 @@
+
+
+===========================================================================
+CATÁLOGOS — LISTA ORDENADA (ID | MODELO | TRIÂNGULOS)
+===========================================================================
+
+CATÁLOGO A — 5 modelos | SHA-256 prefixo: 413f271bdbf5
+  00 | Pirâmide                                        |     6
+  01 | Fogueira                                        |    56
+  02 | Fogueira com partículas                         |    92
+  03 | Tifa (versão antiga)                            |   260
+  04 | Terra LOD 2 (textura antiga)                    |   960
+  Total de triângulos no catálogo: 1374
+
+CATÁLOGO B — 5 modelos | SHA-256 prefixo: e0da2086d6f5
+  00 | Pirâmide                                        |     6
+  01 | Fogueira                                        |    56
+  02 | Fogueira com partículas                         |    92
+  03 | Tifa (versão antiga)                            |   260
+  04 | Terra LOD 3                                     |  2208
+  Total de triângulos no catálogo: 2622
+
+CATÁLOGO C — 9 modelos | SHA-256 prefixo: 014b8aa80bd6
+  00 | Pirâmide                                        |     6
+  01 | Fogueira                                        |    56
+  02 | Fogueira com partículas                         |    92
+  03 | Tifa (versão antiga)                            |   260
+  04 | Terra LOD 1                                     |   528
+  05 | Terra LOD 2                                     |   960
+  06 | Terra LOD 3                                     |  2208
+  07 | Terra LOD 4                                     |  3968
+  08 | Terra LOD 5                                     |  9024
+  Total de triângulos no catálogo: 17102
+
+CATÁLOGO D — 19 modelos | SHA-256 prefixo: 6e2cc5e6ad9d
+  00 | Pirâmide                                        |     6
+  01 | Fogueira                                        |    56
+  02 | Fogueira com partículas                         |    92
+  03 | Tifa (versão antiga)                            |   260
+  04 | Terra LOD 1                                     |   528
+  05 | Terra LOD 2                                     |   960
+  06 | Terra LOD 3                                     |  2208
+  07 | Terra LOD 4                                     |  3968
+  08 | Terra LOD 5                                     |  9024
+  09 | Abóbora Halloween                               |  3346
+  10 | Brumavela vila                                  |  7464
+  11 | Brumavela panorama                              |  7464
+  12 | Hello Kitty *                                   |  4478
+  13 | Lanstar 6U *                                    |  2240
+  14 | Pato Pé de Pato V3 *                            |  6552
+  15 | Pior Que É V7 *                                 |  5138
+  16 | UNIFEI prédio L *                               |  4076
+  17 | WhatsApp logo V2 *                              |  1172
+  18 | Xadrez completo                                 |  7684
+  Total de triângulos no catálogo: 66716
+
+CATÁLOGO E — 21 modelos | SHA-256 prefixo: 4978ff92e91e
+  00 | Pirâmide                                        |     6
+  01 | Fogueira                                        |    56
+  02 | Fogueira com partículas                         |    92
+  03 | Tifa (versão antiga)                            |   260
+  04 | Terra LOD 1                                     |   528
+  05 | Terra LOD 2                                     |   960
+  06 | Terra LOD 3                                     |  2208
+  07 | Terra LOD 4                                     |  3968
+  08 | Terra LOD 5                                     |  9024
+  09 | Lanstar 6U *                                    |  2240
+  10 | UNIFEI prédio L *                               |  4076
+  11 | Pior Que É V7 *                                 |  5138
+  12 | Xadrez completo                                 |  7684
+  13 | Hello Kitty *                                   |  4478
+  14 | Pato Pé de Pato V3 *                            |  6552
+  15 | Jensen Huang PS1 *                              |  5170
+  16 | Dark Side of the Moon                           |   296
+  17 | Abóbora Halloween                               |  3346
+  18 | WhatsApp logo V2                                |  1172
+  19 | Brumavela vila *                                |  7600
+  20 | Brumavela panorama *                            |  7600
+  Total de triângulos no catálogo: 72454
+
+CATÁLOGO F — 21 modelos | SHA-256 prefixo: 35ad7891a594
+  00 | Pirâmide                                        |     6
+  01 | Fogueira                                        |    56
+  02 | Fogueira com partículas                         |    92
+  03 | Tifa (versão antiga)                            |   260
+  04 | Terra LOD 1                                     |   528
+  05 | Terra LOD 2                                     |   960
+  06 | Terra LOD 3                                     |  2208
+  07 | Terra LOD 4                                     |  3968
+  08 | Terra LOD 5                                     |  9024
+  09 | Lanstar 6U *                                    |  2240
+  10 | UNIFEI prédio L *                               |  4086
+  11 | Pior Que É V7 *                                 |  5138
+  12 | Xadrez completo                                 |  7684
+  13 | Hello Kitty *                                   |  4478
+  14 | Pato Pé de Pato V3 *                            |  6552
+  15 | Jensen Huang PS1 *                              |  5538
+  16 | Dark Side of the Moon                           |   296
+  17 | Abóbora Halloween                               |  3346
+  18 | WhatsApp logo V2                                |  1172
+  19 | Brumavela vila                                  |  7464
+  20 | Brumavela panorama *                            |  7600
+  Total de triângulos no catálogo: 72696
+
+CATÁLOGO G — 21 modelos | SHA-256 prefixo: 9b26b5bcfa44
+  00 | Pirâmide                                        |     6
+  01 | Fogueira                                        |    56
+  02 | Fogueira com partículas                         |    92
+  03 | Tifa V4.2 arredondada revisada                  |  2980
+  04 | Terra LOD 1                                     |   528
+  05 | Terra LOD 2                                     |   960
+  06 | Terra LOD 3                                     |  2208
+  07 | Terra LOD 4                                     |  3968
+  08 | Terra LOD 5                                     |  9024
+  09 | Lanstar 6U                                      |  2240
+  10 | UNIFEI prédio L                                 |  5438
+  11 | Pior Que É V7                                   |  5138
+  12 | Xadrez completo                                 |  7684
+  13 | Hello Kitty                                     |  4478
+  14 | Pato Pé de Pato V3                              |  6552
+  15 | Jensen Huang PS1                                |  5242
+  16 | Dark Side of the Moon                           |   296
+  17 | Abóbora Halloween                               |  3346
+  18 | WhatsApp logo V2                                |  1172
+  19 | Brumavela vila                                  |  7464
+  20 | Brumavela panorama                              |  7464
+  Total de triângulos no catálogo: 76336
+
+CATÁLOGO H — 25 modelos | SHA-256 prefixo: 5a17aa242fac
+  00 | Pirâmide                                        |     6
+  01 | Fogueira                                        |    56
+  02 | Fogueira com partículas                         |    92
+  03 | Tifa V4.2 arredondada revisada                  |  2980
+  04 | Terra LOD 1                                     |   528
+  05 | Terra LOD 2                                     |   960
+  06 | Terra LOD 3                                     |  2208
+  07 | Terra LOD 4                                     |  3968
+  08 | Terra LOD 5                                     |  9024
+  09 | Lanstar 6U                                      |  2240
+  10 | UNIFEI prédio L                                 |  5438
+  11 | Pior Que É V7                                   |  5138
+  12 | Xadrez completo                                 |  7684
+  13 | Hello Kitty                                     |  4478
+  14 | Pato Pé de Pato V3                              |  6552
+  15 | Jensen Huang PS1                                |  5242
+  16 | Dark Side of the Moon                           |   296
+  17 | Abóbora Halloween                               |  3346
+  18 | WhatsApp logo V2                                |  1172
+  19 | Brumavela vila                                  |  7464
+  20 | Brumavela panorama                              |  7464
+  21 | Relógio mecânico esqueletizado                  |  3668
+  22 | Motor quatro cilindros - corte didatico         |  4916
+  23 | Bruno da retroescavadeira - ciclo de escavação  |  3514
+  24 | Muito obrigado :)                               |  2156
+  Total de triângulos no catálogo: 90590
+
+
+
+
+============================================================
+GPU V5.17.0 - BENCHMARK MODE (SW16 = 1)
+============================================================
+
+ID 00 - GEOMETRY_01K_1X
+        1.000 triangulos | 480.006 fragmentos | Overdraw 1x
+
+ID 01 - GEOMETRY_05K_1X
+        5.000 triangulos | 479.766 fragmentos | Overdraw 1x
+
+ID 02 - GEOMETRY_10K_1X
+       10.000 triangulos | 479.959 fragmentos | Overdraw 1x
+
+ID 03 - GEOMETRY_15K_1X
+       15.000 triangulos | 479.598 fragmentos | Overdraw 1x
+
+ID 04 - RASTER_10K_2X
+       10.000 triangulos | 960.116 fragmentos | Overdraw 2x
+
+ID 05 - RASTER_15K_2X
+       15.000 triangulos | 960.403 fragmentos | Overdraw 2x
+
+ID 06 - RASTER_10K_4X
+       10.000 triangulos | 1.919.599 fragmentos | Overdraw 4x
+
+ID 07 - RASTER_15K_4X
+       15.000 triangulos | 1.919.627 fragmentos | Overdraw 4x
+
+ID 08 - RASTER_10K_8X
+       10.000 triangulos | 3.839.833 fragmentos | Overdraw 8x
+
+ID 09 - RASTER_15K_8X
+       15.000 triangulos | 3.840.249 fragmentos | Overdraw 8x
+
+------------------------------------------------------------
+CARACTERISTICAS DO CATALOGO
+------------------------------------------------------------
+
+Total de modelos...........: 10
+Total de triangulos........: 106.000
+Texturas distintas.........: 1
+Animacoes articuladas......: 0
+Clock GPU..................: 60 MHz
+Clock SSRAM................: 110 MHz
+Lanes......................: 16
+Resolucao..................: 800 x 600
+Formato de cor.............: RGB332
+Z-buffer...................: 9 bits
+Endereco inicial na Flash..: 0x400000
+
+------------------------------------------------------------
+SELECAO DO CATALOGO DURANTE O BOOT
+------------------------------------------------------------
+
+SW16 = 0 : Catalogo original (25 modelos)
+SW16 = 1 : Catalogo benchmark (10 modelos)
+

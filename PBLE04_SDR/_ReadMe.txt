@@ -1,0 +1,1 @@
+Resumo: Projeto e implementação de um sistema completo de geração, transmissão, recepção, modulação e decodificação de sinais utilizando um SDR verilog e circutios analógicos especializados

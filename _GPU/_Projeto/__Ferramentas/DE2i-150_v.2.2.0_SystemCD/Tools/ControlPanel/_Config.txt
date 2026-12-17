@@ -1,0 +1,10 @@
+Pra gravar:
+Address: 00080000
+Length: File length
+
+Pra descobrir o length:
+python -c "import os; n=os.path.getsize('GPU_ASSETS_FLASH_0x100000.bin'); print('Length:', format(n//2, 'X'))"
+
+
+Pra verificar:
+fc /b "GPU_ASSETS_FLASH_0x100000.bin" "readback.bin"

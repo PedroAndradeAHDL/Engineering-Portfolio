@@ -1,0 +1,19 @@
+test_persistent_tail (test_browser_v101.Compatibility.test_persistent_tail) ... ok
+test_mixed_layout (test_browser_v101.Compatibility.test_mixed_layout) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 26.449s
+
+OK
+test_offscreen_bridge (test_browser_v062.Structural.test_offscreen_bridge) ... ok
+test_document_unfocused_crop (test_browser_v062.Structural.test_document_unfocused_crop) ... ok
+test_experimental (test_browser_v07.BatchCapture.test_experimental) ... ok
+test_supervised (test_browser_v07.BatchCapture.test_supervised) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 55.194s
+
+OK
+Additional compatibility cases (previous intermediate build): missing role, mixed layout, native ID under mutation, persistent tail cannot mask gap: PASS.
+The initial persistent-tail test asserted raw discovery order rather than reconstructed order; corrected the assertion to use processar.order and reran successfully (see above).
+The final build additionally limits repeated gap recovery without new messages and uses DOM order for geometric ties; these Chromium logs cover the preceding revisions. Full browser regression on final bytes is not certified. Python and Node logs are from final bytes.

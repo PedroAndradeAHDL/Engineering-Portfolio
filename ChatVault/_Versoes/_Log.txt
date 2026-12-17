@@ -1,0 +1,192 @@
+V0.1:
+
+versao de diagnostico
+
+
+
+
+v0.2: 
+
+troca a autenticação manual por uso do perfil ativo do chrome via extensao de suporte propria
+
+
+
+V0.2.2:
+
+detecção de mensagens assistida pra verificar a estrutura da iterface do chat
+
+
+
+
+V0.3:
+
+implementar o motor de geração de PDF paralelamente às correções do extrator.
+
+
+V0.4:
+
+melhorias:
+
+ - Correção de contraste dos diagramas SVG
+ - Preservação dos componentes gráficos
+ - Paginação inteligente
+ - Repetição dos cabeçalhos das tabelas
+ - Preservação dos links
+ - Renderização de códigos extensos
+ - Sumário navegável e marcadores
+ - Exportação complementar em Markdown
+ - Auditoria de elementos efetivamente renderizados
+ - Redução de espaços em branco
+
+
+
+
+V0.4.1:
+
+ajustes na formatação de texto pra compatibilidade de windows e linux
+
+
+
+
+
+V0.5:
+
+melhorias:
+ - Isolamento absoluto entre conversas
+ - Correção de sobreposição dos gráficos
+ - Auditoria de completude
+ - Captura incremental em disco
+ - Suporte a milhares de mensagens
+ - Recuperação após interrupção
+ - Redução do consumo de RAM
+ - BAT único para exportação completa
+ - Recuperação alternativa de imagens
+ - Monitoramento de desempenho
+
+
+
+
+V0.6:
+
+melhorias:
+
+ - Diagramas de arquiteturas digitais
+ - Diagramas de pipeline
+ - Gráficos de barras e linhas
+ - Equações matemáticas
+ - Capturas de tela
+ - Logs extensos
+ - Tabelas
+ - Paginação
+ - Imagens externas
+
+
+
+
+
+V0.6.1:
+
+ - Busca persistente pelo início real
+ - Botão para continuar procurando o início
+ - Recuperação automática de lacunas
+ - Passo de rolagem adaptativo
+ - Tempo de estabilização adaptativo
+ - Diagnóstico detalhado dos recortes
+ - Recuperação da captura após falhas temporárias
+
+
+
+
+V0.6.2:
+
+ - Desacoplamento da captura estrutural e visual
+ - Revisão do filtro geométrico
+ - Correção da verificação de foco
+ - Diagnóstico das mensagens excluídas
+ - Preservação da busca pelo início da V0.6.1
+ - Preservação da recuperação adaptativa
+
+
+
+
+V0.6.3:
+
+ - Reposicionamento de imagens
+ - Recuperação de imagens parcialmente visíveis
+ - Diagnóstico de recuperação visual ampliado
+
+
+
+
+V0.6.4:
+
+ - Bancada de renderização isolada
+ - Recuperação direta de imagens externas
+ - Localização por ID da mensagem
+ - Recuperação visual durante a primeira varredura
+
+
+
+
+V0.7:
+
+ - Identificação das conversas disponíveis
+ - Seleção múltipla de conversas
+ - Exportação sequencial automática
+ - Retomada da fila após interrupção
+ - Organização automática por projeto
+ - Identificação de conversas já exportadas
+ - Atualização de conversas modificadas
+ - Relatório consolidado de integridade
+ - Seleção dos formatos de saída
+ - Monitoramento do progresso global
+ - Pausar e retomar a fila
+
+
+
+V0.7.2:
+
+Anteriormente, o extrator comparava o endereço completo da página. Agora, compara a identidade da conversa e o domínio autorizado.
+
+
+
+
+V0.7.3:
+
+ - Correção da identidade no service worker
+ - Regressão da recuperação de imagens
+ - Diagnóstico de imagens geradas pelo ChatGPT
+ - Organização automática por projeto
+
+
+
+
+v1.0 certificada:
+
+
+Funcionamento:
+
+Objetivo: Exportar em PDF uma conversa do ChatGPT.
+
+Funcionalidades: Exportar em lotes, 100% automático ou supervisionado a cada chat.
+
+Uso: Abrir o chatgpt no chrome com a extensão instalada. Clicar na extensão e ir em "Abrir painel + autorizar imagens.openai.com". Habilitar a opção de recuperação de imagem, manter os 1500 passos por padrão (recomendado). A opção "Detecção manual" é somente utilizada para debug. Ao clicar em iniciar , se der erro, recarregue a página da conversa. O processo de detectar o inicio da conversá começará e um pedido de verirficação sera feito ao final, para o usuário. Ao confirmar o processo de extração começará. Ao final, salve o JSON localmente. No .bat execute a instalação e use a opção 3 para exportar o JSON como PDF. Os resultados ficam na pasta raiz do sistema "C:/users/user/CHATVAULT_LIBRARY". O modo de exportação em lote conta com a opção de automatizar a verificação de inicio de conversa. É uma opção bastante madura, mas ainda requer cuidados de validação final pelo usuário.
+
+
+
+
+
+
+V1.0.1:
+
+
+ - Suporte ao novo identificador nativo
+ - Detecção independente por interlocutor
+ - Deduplicação por identidade nativa
+ - Tratamento de mensagens persistentemente carregadas
+ - Verificação mais rigorosa de continuidade
+ - Recuperação adaptativa de lacunas
+ - Alerta de ausência de um interlocutor
+
+
+

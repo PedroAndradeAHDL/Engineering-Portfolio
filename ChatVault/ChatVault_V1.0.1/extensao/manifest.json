@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "ChatVault - Chrome Native Extraction",
+  "version": "1.0.1",
+  "description": "Captura local de uma conversa autorizada, sem acessar cookies ou realizar login.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "downloads"
+  ],
+  "action": {
+    "default_title": "ChatVault V1.0.1",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "optional_host_permissions": [
+    "https://images.openai.com/*",
+    "https://chatgpt.com/*",
+    "https://chat.openai.com/*"
+  ]
+}

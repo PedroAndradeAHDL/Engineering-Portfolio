@@ -1,0 +1,21 @@
+{
+  "baseline": "1.0-RC1",
+  "release": "1.0.1",
+  "python_tests_passed": 52,
+  "javascript_tests_passed": 26,
+  "unchanged_sha256": {
+    "extensao/background.js": "327e69d0ee37ca53a84d4c96f2c5302b762db7aa1cbdc5d10d93438b6b89fca7",
+    "extensao/batch_worker.js": "5cea5dce78151a90a5929e393907f06a1917745c6a85f36dbddfb06fa0a486e3",
+    "extensao/batch_core.js": "7703861a4448a1c7ccd60df963305945eab3db46d04893328492c104ad06aec0",
+    "extensao/batch.js": "37596cda6d9184934318743de5aea9bfe866a5f901269597f6ed70d0b45e228c",
+    "extensao/popup.js": "7ac9172d1918194316da271c4d0e5b95a6a99d1ece5716353648303d79a6e154",
+    "visual.py": "1c0d53e6be961ee251b9e1e3e69d77689e31f99ddeb1bf0ab9890076010e10a8",
+    "requirements.txt": "ea152c067ff5a77f102686903d0e6ba13aba2ba0e6e6b88ad8a75bc0e2c1d958",
+    "central.py": "8d549e97a8c308587a0f59517b890c196aa86390c5567e9def916aadac851f18",
+    "exportar_lote.py": "8a6cef845f845a8d3237b59472d56f17d67502f8123125e728e5cf234d23df65"
+  },
+  "real_account_recapture": false,
+  "windows_validated_this_release": false,
+  "completeness_proven": false,
+  "notes": "Chromium synthetic results recorded separately; not all historical browser tests rerun on final bytes. No new permissions. No private capture included."
+}
