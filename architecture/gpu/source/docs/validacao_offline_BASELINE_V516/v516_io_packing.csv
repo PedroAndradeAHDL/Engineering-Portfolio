@@ -1,0 +1,128 @@
+pin,property,value
+FS_DQ[0],Input Register,yes
+FS_DQ[0],Output Register,yes
+FS_DQ[0],Output Enable Register,yes
+FS_DQ[1],Input Register,yes
+FS_DQ[1],Output Register,yes
+FS_DQ[1],Output Enable Register,yes
+FS_DQ[2],Input Register,yes
+FS_DQ[2],Output Register,yes
+FS_DQ[2],Output Enable Register,yes
+FS_DQ[3],Input Register,yes
+FS_DQ[3],Output Register,yes
+FS_DQ[3],Output Enable Register,yes
+FS_DQ[4],Input Register,yes
+FS_DQ[4],Output Register,yes
+FS_DQ[4],Output Enable Register,yes
+FS_DQ[5],Input Register,yes
+FS_DQ[5],Output Register,yes
+FS_DQ[5],Output Enable Register,yes
+FS_DQ[6],Input Register,yes
+FS_DQ[6],Output Register,yes
+FS_DQ[6],Output Enable Register,yes
+FS_DQ[7],Input Register,yes
+FS_DQ[7],Output Register,yes
+FS_DQ[7],Output Enable Register,yes
+FS_DQ[8],Input Register,yes
+FS_DQ[8],Output Register,yes
+FS_DQ[8],Output Enable Register,yes
+FS_DQ[9],Input Register,yes
+FS_DQ[9],Output Register,yes
+FS_DQ[9],Output Enable Register,yes
+FS_DQ[10],Input Register,yes
+FS_DQ[10],Output Register,yes
+FS_DQ[10],Output Enable Register,yes
+FS_DQ[11],Input Register,yes
+FS_DQ[11],Output Register,yes
+FS_DQ[11],Output Enable Register,yes
+FS_DQ[12],Input Register,yes
+FS_DQ[12],Output Register,yes
+FS_DQ[12],Output Enable Register,yes
+FS_DQ[13],Input Register,yes
+FS_DQ[13],Output Register,yes
+FS_DQ[13],Output Enable Register,yes
+FS_DQ[14],Input Register,yes
+FS_DQ[14],Output Register,yes
+FS_DQ[14],Output Enable Register,yes
+FS_DQ[15],Input Register,yes
+FS_DQ[15],Output Register,yes
+FS_DQ[15],Output Enable Register,yes
+FS_DQ[16],Input Register,yes
+FS_DQ[16],Output Register,yes
+FS_DQ[16],Output Enable Register,yes
+FS_DQ[17],Input Register,yes
+FS_DQ[17],Output Register,yes
+FS_DQ[17],Output Enable Register,yes
+FS_DQ[18],Input Register,yes
+FS_DQ[18],Output Register,yes
+FS_DQ[18],Output Enable Register,yes
+FS_DQ[19],Input Register,yes
+FS_DQ[19],Output Register,yes
+FS_DQ[19],Output Enable Register,yes
+FS_DQ[20],Input Register,yes
+FS_DQ[20],Output Register,yes
+FS_DQ[20],Output Enable Register,yes
+FS_DQ[21],Input Register,yes
+FS_DQ[21],Output Register,yes
+FS_DQ[21],Output Enable Register,yes
+FS_DQ[22],Input Register,yes
+FS_DQ[22],Output Register,yes
+FS_DQ[22],Output Enable Register,yes
+FS_DQ[23],Input Register,yes
+FS_DQ[23],Output Register,yes
+FS_DQ[23],Output Enable Register,yes
+FS_DQ[24],Input Register,yes
+FS_DQ[24],Output Register,yes
+FS_DQ[24],Output Enable Register,yes
+FS_DQ[25],Input Register,yes
+FS_DQ[25],Output Register,yes
+FS_DQ[25],Output Enable Register,yes
+FS_DQ[26],Input Register,yes
+FS_DQ[26],Output Register,yes
+FS_DQ[26],Output Enable Register,yes
+FS_DQ[27],Input Register,yes
+FS_DQ[27],Output Register,yes
+FS_DQ[27],Output Enable Register,yes
+FS_DQ[28],Input Register,yes
+FS_DQ[28],Output Register,yes
+FS_DQ[28],Output Enable Register,yes
+FS_DQ[29],Input Register,yes
+FS_DQ[29],Output Register,yes
+FS_DQ[29],Output Enable Register,yes
+FS_DQ[30],Input Register,yes
+FS_DQ[30],Output Register,yes
+FS_DQ[30],Output Enable Register,yes
+FS_DQ[31],Input Register,yes
+FS_DQ[31],Output Register,yes
+FS_DQ[31],Output Enable Register,yes
+FS_ADDR[2],Output Register,yes
+FS_ADDR[3],Output Register,yes
+FS_ADDR[4],Output Register,yes
+FS_ADDR[5],Output Register,yes
+FS_ADDR[6],Output Register,yes
+FS_ADDR[7],Output Register,yes
+FS_ADDR[8],Output Register,yes
+FS_ADDR[9],Output Register,yes
+FS_ADDR[10],Output Register,yes
+FS_ADDR[11],Output Register,yes
+FS_ADDR[12],Output Register,yes
+FS_ADDR[13],Output Register,yes
+FS_ADDR[14],Output Register,yes
+FS_ADDR[15],Output Register,yes
+FS_ADDR[16],Output Register,yes
+FS_ADDR[17],Output Register,yes
+FS_ADDR[18],Output Register,yes
+FS_ADDR[19],Output Register,yes
+FS_ADDR[20],Output Register,yes
+SSRAM_BE[0],Output Register,yes
+SSRAM_BE[1],Output Register,yes
+SSRAM_BE[2],Output Register,yes
+SSRAM_BE[3],Output Register,yes
+SSRAM0_CE_N,Output Register,yes
+SSRAM1_CE_N,Output Register,yes
+SSRAM_OE_N,Output Register,yes
+SSRAM_WE_N,Output Register,yes
+SSRAM_ADSC_N,Output Register,yes
+SSRAM_ADV_N,Output Register,yes
+
+FAILURES=0

@@ -1,0 +1,2335 @@
+{
+  "format": "GPUA",
+  "revision": "V581",
+  "status": "BIN_CONGELADA_VALIDADA_EM_HARDWARE_V581",
+  "model_count": 25,
+  "total_geometry_faces": 90590,
+  "flash_base_byte": "0x100000",
+  "flash_address_x16": "00080000",
+  "flash_length_x16": "00177234",
+  "words32": 768282,
+  "bytes": 3073128,
+  "sum32": "FF3CC6AA",
+  "sha256": "5a17aa242facc82357b4594dbe8536d46b0f5d6c445ea568d8a18a73b446386b",
+  "physical_ssram_ranges_x32": [
+    "U35:0x20000..0x7FFFF",
+    "U46:0xA0000..0xFFFFF"
+  ],
+  "logical_boundary_words": 393216,
+  "max_logical_words": 786432,
+  "unique_textures": 17,
+  "models": [
+    {
+      "id": 0,
+      "name": "Piramide",
+      "faces": 6,
+      "flag": 0,
+      "geom_offset": 104,
+      "tex_offset": 634234,
+      "texture_hash": "3eb9525763701e461210c2f254f5c5a7a8ac253d3fd99d2e288b52e8918b86fe"
+    },
+    {
+      "id": 1,
+      "name": "Fogueira",
+      "faces": 56,
+      "flag": 1,
+      "geom_offset": 146,
+      "tex_offset": 638330,
+      "texture_hash": "4e724b191a1670bbfcc5a1888a542b95a8406e9cff0d46b438bc9fcfbb23478c"
+    },
+    {
+      "id": 2,
+      "name": "Fogueira com particulas",
+      "faces": 92,
+      "flag": 1,
+      "geom_offset": 538,
+      "tex_offset": 638330,
+      "texture_hash": "4e724b191a1670bbfcc5a1888a542b95a8406e9cff0d46b438bc9fcfbb23478c"
+    },
+    {
+      "id": 3,
+      "name": "Tifa V4.2 arredondada revisada",
+      "faces": 2980,
+      "flag": 1,
+      "geom_offset": 1182,
+      "tex_offset": 642426,
+      "texture_hash": "8a7dc640e139424778b63bebedbe40a0a98d49eb0151d635955046c2e89e7faf"
+    },
+    {
+      "id": 4,
+      "name": "Terra LOD 1",
+      "faces": 528,
+      "flag": 0,
+      "geom_offset": 22042,
+      "tex_offset": 646522,
+      "texture_hash": "334979222ac097f5294d73cfde5dd25d946734d89ffeaed1a5355d262831605c"
+    },
+    {
+      "id": 5,
+      "name": "Terra LOD 2",
+      "faces": 960,
+      "flag": 0,
+      "geom_offset": 25738,
+      "tex_offset": 646522,
+      "texture_hash": "334979222ac097f5294d73cfde5dd25d946734d89ffeaed1a5355d262831605c"
+    },
+    {
+      "id": 6,
+      "name": "Terra LOD 3",
+      "faces": 2208,
+      "flag": 0,
+      "geom_offset": 32458,
+      "tex_offset": 646522,
+      "texture_hash": "334979222ac097f5294d73cfde5dd25d946734d89ffeaed1a5355d262831605c"
+    },
+    {
+      "id": 7,
+      "name": "Terra LOD 4",
+      "faces": 3968,
+      "flag": 0,
+      "geom_offset": 47914,
+      "tex_offset": 646522,
+      "texture_hash": "334979222ac097f5294d73cfde5dd25d946734d89ffeaed1a5355d262831605c"
+    },
+    {
+      "id": 8,
+      "name": "Terra LOD 5",
+      "faces": 9024,
+      "flag": 0,
+      "geom_offset": 75690,
+      "tex_offset": 646522,
+      "texture_hash": "334979222ac097f5294d73cfde5dd25d946734d89ffeaed1a5355d262831605c"
+    },
+    {
+      "id": 9,
+      "name": "Lanstar 6U",
+      "faces": 2240,
+      "flag": 0,
+      "geom_offset": 138858,
+      "tex_offset": 650618,
+      "texture_hash": "fcaa292820972bd51b7760f516a1e098c91032730ea44c1bf39af0b858de9abe"
+    },
+    {
+      "id": 10,
+      "name": "UNIFEI predio L",
+      "faces": 5438,
+      "flag": 0,
+      "geom_offset": 154538,
+      "tex_offset": 654714,
+      "texture_hash": "e23ea9243c793ddab3d4f2e2e4a28e8e46427e60396d368529cfb898d52bc18b"
+    },
+    {
+      "id": 11,
+      "name": "Pior Que E V7",
+      "faces": 5138,
+      "flag": 0,
+      "geom_offset": 192604,
+      "tex_offset": 658810,
+      "texture_hash": "f5604b2533d2cacbcf884ca23b2a48df424683a323b92dea0d9807e3201208d6"
+    },
+    {
+      "id": 12,
+      "name": "Xadrez completo",
+      "faces": 7684,
+      "flag": 0,
+      "geom_offset": 228570,
+      "tex_offset": 662906,
+      "texture_hash": "d54609aa0a62d0b9871a2e8a70de9b6a636b60ee7009afa76cd1fe0069d4652f"
+    },
+    {
+      "id": 13,
+      "name": "Hello Kitty",
+      "faces": 4478,
+      "flag": 0,
+      "geom_offset": 282358,
+      "tex_offset": 667002,
+      "texture_hash": "4bfafb65bb5d7fedaa09ababad12c4d3f4627d7b5f449af3752f5f0d05d93f02"
+    },
+    {
+      "id": 14,
+      "name": "Pato Pe de Pato V3",
+      "faces": 6552,
+      "flag": 0,
+      "geom_offset": 313704,
+      "tex_offset": 671098,
+      "texture_hash": "385c0f9dd5bccfcaf53fd3eeda6787c9f62c3b7fe7d44bc02caeffc905e562d6"
+    },
+    {
+      "id": 15,
+      "name": "Jensen Huang PS1",
+      "faces": 5242,
+      "flag": 0,
+      "geom_offset": 359568,
+      "tex_offset": 675194,
+      "texture_hash": "5cc30f01819ab495480448673a73d2debc3532bb57ef1667a3b70c11a7004536"
+    },
+    {
+      "id": 16,
+      "name": "Dark Side of the Moon",
+      "faces": 296,
+      "flag": 0,
+      "geom_offset": 396262,
+      "tex_offset": 679290,
+      "texture_hash": "0200641ad4c82c87a22bbcfc2d85483decde34c6ba0d418b8c2eb783a7d3d419"
+    },
+    {
+      "id": 17,
+      "name": "Abobora Halloween",
+      "faces": 3346,
+      "flag": 0,
+      "geom_offset": 398334,
+      "tex_offset": 683386,
+      "texture_hash": "ea69742741b00d99d88d1135df6f65fcc4a0ab2009fe8c5478687c9d6d3361ea"
+    },
+    {
+      "id": 18,
+      "name": "WhatsApp logo V2",
+      "faces": 1172,
+      "flag": 0,
+      "geom_offset": 421756,
+      "tex_offset": 687482,
+      "texture_hash": "36cca38a476cc4e664141cb3a2b2ac4d274cdc497561853c081b0f706c04171c"
+    },
+    {
+      "id": 19,
+      "name": "Brumavela vila",
+      "faces": 7464,
+      "flag": 0,
+      "geom_offset": 429960,
+      "tex_offset": 691578,
+      "texture_hash": "dc1f0f025b151e4564fe2a752bc873204aef6620d618735a85e4890b243b8772"
+    },
+    {
+      "id": 20,
+      "name": "Brumavela panorama",
+      "faces": 7464,
+      "flag": 0,
+      "geom_offset": 482208,
+      "tex_offset": 691578,
+      "texture_hash": "dc1f0f025b151e4564fe2a752bc873204aef6620d618735a85e4890b243b8772"
+    },
+    {
+      "id": 21,
+      "name": "Relogio mecanico esqueletizado",
+      "faces": 3668,
+      "flag": 0,
+      "geom_offset": 534456,
+      "tex_offset": 695674,
+      "texture_hash": "2912d24c87b7e4d53db9d4657c97b4d8b2dfc690455aebe317585f30c8302c13"
+    },
+    {
+      "id": 22,
+      "name": "Motor quatro cilindros - corte didatico",
+      "faces": 4916,
+      "flag": 0,
+      "geom_offset": 560132,
+      "tex_offset": 695674,
+      "texture_hash": "2912d24c87b7e4d53db9d4657c97b4d8b2dfc690455aebe317585f30c8302c13"
+    },
+    {
+      "id": 23,
+      "name": "Bruno da retroescavadeira - ciclo de escavacao",
+      "faces": 3514,
+      "flag": 0,
+      "geom_offset": 594544,
+      "tex_offset": 695674,
+      "texture_hash": "2912d24c87b7e4d53db9d4657c97b4d8b2dfc690455aebe317585f30c8302c13"
+    },
+    {
+      "id": 24,
+      "name": "Muito obrigado :)",
+      "faces": 2156,
+      "flag": 0,
+      "geom_offset": 619142,
+      "tex_offset": 699770,
+      "texture_hash": "089c56bed9295eba1dcfaa0cacd5584d987716af9989a10910a43400fe78a5cb"
+    }
+  ],
+  "frozen_v528_sha256": "014b8aa80bd626af1dbf16a9a17f560305b2e37f88aa9747a923b38c636b3548",
+  "validation": "software encoder + bytewise geometry/texture preservation; requires ModelSim+Quartus+board",
+  "animation_tracks": [
+    {
+      "model": 21,
+      "group": 1,
+      "kind": "normal",
+      "base": 707962,
+      "period": 240,
+      "stride": 4
+    },
+    {
+      "model": 21,
+      "group": 2,
+      "kind": "normal",
+      "base": 708922,
+      "period": 160,
+      "stride": 4
+    },
+    {
+      "model": 21,
+      "group": 3,
+      "kind": "normal",
+      "base": 709562,
+      "period": 200,
+      "stride": 4
+    },
+    {
+      "model": 21,
+      "group": 4,
+      "kind": "normal",
+      "base": 710362,
+      "period": 120,
+      "stride": 4
+    },
+    {
+      "model": 21,
+      "group": 5,
+      "kind": "hand",
+      "base": 703866,
+      "period": 1024,
+      "step": 59652,
+      "initial": 3758096384
+    },
+    {
+      "model": 21,
+      "group": 6,
+      "kind": "hand",
+      "base": 703866,
+      "period": 1024,
+      "step": 715828,
+      "initial": 954437177
+    },
+    {
+      "model": 21,
+      "group": 7,
+      "kind": "hand",
+      "base": 703866,
+      "period": 1024,
+      "step": 42949673,
+      "initial": 0
+    },
+    {
+      "model": 21,
+      "group": 8,
+      "kind": "normal",
+      "base": 710842,
+      "period": 20,
+      "stride": 4
+    },
+    {
+      "model": 21,
+      "group": 9,
+      "kind": "normal",
+      "base": 710922,
+      "period": 20,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 1,
+      "kind": "normal",
+      "base": 711002,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 2,
+      "kind": "normal",
+      "base": 711162,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 3,
+      "kind": "normal",
+      "base": 711322,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 4,
+      "kind": "normal",
+      "base": 711482,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 5,
+      "kind": "normal",
+      "base": 711642,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 6,
+      "kind": "normal",
+      "base": 711802,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 7,
+      "kind": "normal",
+      "base": 711962,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 8,
+      "kind": "normal",
+      "base": 712122,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 9,
+      "kind": "normal",
+      "base": 712282,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 10,
+      "kind": "normal",
+      "base": 712442,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 11,
+      "kind": "normal",
+      "base": 712602,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 12,
+      "kind": "normal",
+      "base": 712762,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 13,
+      "kind": "normal",
+      "base": 712922,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 14,
+      "kind": "normal",
+      "base": 713082,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 15,
+      "kind": "normal",
+      "base": 713242,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 16,
+      "kind": "normal",
+      "base": 713402,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 17,
+      "kind": "normal",
+      "base": 713562,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 18,
+      "kind": "normal",
+      "base": 713722,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 19,
+      "kind": "normal",
+      "base": 713882,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 20,
+      "kind": "normal",
+      "base": 714042,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 21,
+      "kind": "normal",
+      "base": 714202,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 22,
+      "kind": "normal",
+      "base": 714362,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 23,
+      "kind": "normal",
+      "base": 714522,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 24,
+      "kind": "normal",
+      "base": 714682,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 25,
+      "kind": "normal",
+      "base": 714842,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 26,
+      "kind": "normal",
+      "base": 715002,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 27,
+      "kind": "normal",
+      "base": 715162,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 28,
+      "kind": "normal",
+      "base": 715322,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 29,
+      "kind": "normal",
+      "base": 715482,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 30,
+      "kind": "normal",
+      "base": 715642,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 31,
+      "kind": "normal",
+      "base": 715802,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 32,
+      "kind": "normal",
+      "base": 715962,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 33,
+      "kind": "normal",
+      "base": 716122,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 34,
+      "kind": "normal",
+      "base": 716282,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 35,
+      "kind": "normal",
+      "base": 716442,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 22,
+      "group": 36,
+      "kind": "normal",
+      "base": 716602,
+      "period": 40,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 1,
+      "kind": "normal",
+      "base": 716762,
+      "period": 200,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 2,
+      "kind": "normal",
+      "base": 717562,
+      "period": 200,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 3,
+      "kind": "normal",
+      "base": 718362,
+      "period": 200,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 4,
+      "kind": "normal",
+      "base": 719162,
+      "period": 200,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 5,
+      "kind": "normal",
+      "base": 719962,
+      "period": 200,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 6,
+      "kind": "normal",
+      "base": 720762,
+      "period": 200,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 7,
+      "kind": "normal",
+      "base": 721562,
+      "period": 200,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 8,
+      "kind": "normal",
+      "base": 722362,
+      "period": 200,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 9,
+      "kind": "normal",
+      "base": 723162,
+      "period": 200,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 10,
+      "kind": "normal",
+      "base": 723962,
+      "period": 200,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 11,
+      "kind": "normal",
+      "base": 724762,
+      "period": 200,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 12,
+      "kind": "half",
+      "base": 725562,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 13,
+      "kind": "half",
+      "base": 725962,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 14,
+      "kind": "half",
+      "base": 726362,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 15,
+      "kind": "half",
+      "base": 726762,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 16,
+      "kind": "half",
+      "base": 727162,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 17,
+      "kind": "half",
+      "base": 727562,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 18,
+      "kind": "half",
+      "base": 727962,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 19,
+      "kind": "half",
+      "base": 728362,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 20,
+      "kind": "half",
+      "base": 728762,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 21,
+      "kind": "half",
+      "base": 729162,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 22,
+      "kind": "half",
+      "base": 729562,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 23,
+      "kind": "half",
+      "base": 729962,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 24,
+      "kind": "half",
+      "base": 730362,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 25,
+      "kind": "half",
+      "base": 730762,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 26,
+      "kind": "half",
+      "base": 731162,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 27,
+      "kind": "half",
+      "base": 731562,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 28,
+      "kind": "half",
+      "base": 731962,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 29,
+      "kind": "half",
+      "base": 732362,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 30,
+      "kind": "half",
+      "base": 732762,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 31,
+      "kind": "half",
+      "base": 733162,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 32,
+      "kind": "half",
+      "base": 733562,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 33,
+      "kind": "half",
+      "base": 733962,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 34,
+      "kind": "half",
+      "base": 734362,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 35,
+      "kind": "half",
+      "base": 734762,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 36,
+      "kind": "half",
+      "base": 735162,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 37,
+      "kind": "half",
+      "base": 735562,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 38,
+      "kind": "half",
+      "base": 735962,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 39,
+      "kind": "half",
+      "base": 736362,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 40,
+      "kind": "half",
+      "base": 736762,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 41,
+      "kind": "half",
+      "base": 737162,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 42,
+      "kind": "half",
+      "base": 737562,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 43,
+      "kind": "half",
+      "base": 737962,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 44,
+      "kind": "half",
+      "base": 738362,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 45,
+      "kind": "half",
+      "base": 738762,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 46,
+      "kind": "half",
+      "base": 739162,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 47,
+      "kind": "half",
+      "base": 739562,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 48,
+      "kind": "half",
+      "base": 739962,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 49,
+      "kind": "half",
+      "base": 740362,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 50,
+      "kind": "half",
+      "base": 740762,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 51,
+      "kind": "half",
+      "base": 741162,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 52,
+      "kind": "half",
+      "base": 741562,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 23,
+      "group": 53,
+      "kind": "half",
+      "base": 741962,
+      "period": 100,
+      "stride": 4
+    },
+    {
+      "model": 24,
+      "group": 1,
+      "kind": "quad",
+      "base": 742362,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 2,
+      "kind": "quad",
+      "base": 742522,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 3,
+      "kind": "quad",
+      "base": 742682,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 4,
+      "kind": "quad",
+      "base": 742842,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 5,
+      "kind": "quad",
+      "base": 743002,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 6,
+      "kind": "quad",
+      "base": 743162,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 7,
+      "kind": "quad",
+      "base": 743322,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 8,
+      "kind": "quad",
+      "base": 743482,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 9,
+      "kind": "quad",
+      "base": 743642,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 10,
+      "kind": "quad",
+      "base": 743802,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 11,
+      "kind": "quad",
+      "base": 743962,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 12,
+      "kind": "quad",
+      "base": 744122,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 13,
+      "kind": "quad",
+      "base": 744282,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 14,
+      "kind": "quad",
+      "base": 744442,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 15,
+      "kind": "quad",
+      "base": 744602,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 16,
+      "kind": "quad",
+      "base": 744762,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 17,
+      "kind": "quad",
+      "base": 744922,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 18,
+      "kind": "quad",
+      "base": 745082,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 19,
+      "kind": "quad",
+      "base": 745242,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 20,
+      "kind": "quad",
+      "base": 745402,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 21,
+      "kind": "quad",
+      "base": 745562,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 22,
+      "kind": "quad",
+      "base": 745722,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 23,
+      "kind": "quad",
+      "base": 745882,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 24,
+      "kind": "quad",
+      "base": 746042,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 25,
+      "kind": "quad",
+      "base": 746202,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 26,
+      "kind": "quad",
+      "base": 746362,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 27,
+      "kind": "quad",
+      "base": 746522,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 28,
+      "kind": "quad",
+      "base": 746682,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 29,
+      "kind": "quad",
+      "base": 746842,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 30,
+      "kind": "quad",
+      "base": 747002,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 31,
+      "kind": "quad",
+      "base": 747162,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 32,
+      "kind": "quad",
+      "base": 747322,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 33,
+      "kind": "quad",
+      "base": 747482,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 34,
+      "kind": "quad",
+      "base": 747642,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 35,
+      "kind": "quad",
+      "base": 747802,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 36,
+      "kind": "quad",
+      "base": 747962,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 37,
+      "kind": "quad",
+      "base": 748122,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 38,
+      "kind": "quad",
+      "base": 748282,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 39,
+      "kind": "quad",
+      "base": 748442,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 40,
+      "kind": "quad",
+      "base": 748602,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 41,
+      "kind": "quad",
+      "base": 748762,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 42,
+      "kind": "quad",
+      "base": 748922,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 43,
+      "kind": "quad",
+      "base": 749082,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 44,
+      "kind": "quad",
+      "base": 749242,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 45,
+      "kind": "quad",
+      "base": 749402,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 46,
+      "kind": "quad",
+      "base": 749562,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 47,
+      "kind": "quad",
+      "base": 749722,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 48,
+      "kind": "quad",
+      "base": 749882,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 49,
+      "kind": "quad",
+      "base": 750042,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 50,
+      "kind": "quad",
+      "base": 750202,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 51,
+      "kind": "quad",
+      "base": 750362,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 52,
+      "kind": "quad",
+      "base": 750522,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 53,
+      "kind": "quad",
+      "base": 750682,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 54,
+      "kind": "quad",
+      "base": 750842,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 55,
+      "kind": "quad",
+      "base": 751002,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 56,
+      "kind": "quad",
+      "base": 751162,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 57,
+      "kind": "quad",
+      "base": 751322,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 58,
+      "kind": "quad",
+      "base": 751482,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 59,
+      "kind": "quad",
+      "base": 751642,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 60,
+      "kind": "quad",
+      "base": 751802,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 61,
+      "kind": "quad",
+      "base": 751962,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 62,
+      "kind": "quad",
+      "base": 752122,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 63,
+      "kind": "quad",
+      "base": 752282,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 64,
+      "kind": "quad",
+      "base": 752442,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 65,
+      "kind": "quad",
+      "base": 752602,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 66,
+      "kind": "quad",
+      "base": 752762,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 67,
+      "kind": "quad",
+      "base": 752922,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 68,
+      "kind": "quad",
+      "base": 753082,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 69,
+      "kind": "quad",
+      "base": 753242,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 70,
+      "kind": "quad",
+      "base": 753402,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 71,
+      "kind": "quad",
+      "base": 753562,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 72,
+      "kind": "quad",
+      "base": 753722,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 73,
+      "kind": "quad",
+      "base": 753882,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 74,
+      "kind": "quad",
+      "base": 754042,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 75,
+      "kind": "quad",
+      "base": 754202,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 76,
+      "kind": "quad",
+      "base": 754362,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 77,
+      "kind": "quad",
+      "base": 754522,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 78,
+      "kind": "quad",
+      "base": 754682,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 79,
+      "kind": "quad",
+      "base": 754842,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 80,
+      "kind": "quad",
+      "base": 755002,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 81,
+      "kind": "quad",
+      "base": 755162,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 82,
+      "kind": "quad",
+      "base": 755322,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 83,
+      "kind": "quad",
+      "base": 755482,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 84,
+      "kind": "quad",
+      "base": 755642,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 85,
+      "kind": "quad",
+      "base": 755802,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 86,
+      "kind": "quad",
+      "base": 755962,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 87,
+      "kind": "quad",
+      "base": 756122,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 88,
+      "kind": "quad",
+      "base": 756282,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 89,
+      "kind": "quad",
+      "base": 756442,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 90,
+      "kind": "quad",
+      "base": 756602,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 91,
+      "kind": "quad",
+      "base": 756762,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 92,
+      "kind": "quad",
+      "base": 756922,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 93,
+      "kind": "quad",
+      "base": 757082,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 94,
+      "kind": "quad",
+      "base": 757242,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 95,
+      "kind": "quad",
+      "base": 757402,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 96,
+      "kind": "quad",
+      "base": 757562,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 97,
+      "kind": "quad",
+      "base": 757722,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 98,
+      "kind": "quad",
+      "base": 757882,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 99,
+      "kind": "quad",
+      "base": 758042,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 100,
+      "kind": "quad",
+      "base": 758202,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 101,
+      "kind": "quad",
+      "base": 758362,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 102,
+      "kind": "quad",
+      "base": 758522,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 103,
+      "kind": "quad",
+      "base": 758682,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 104,
+      "kind": "quad",
+      "base": 758842,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 105,
+      "kind": "quad",
+      "base": 759002,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 106,
+      "kind": "quad",
+      "base": 759162,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 107,
+      "kind": "quad",
+      "base": 759322,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 108,
+      "kind": "quad",
+      "base": 759482,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 109,
+      "kind": "quad",
+      "base": 759642,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 110,
+      "kind": "quad",
+      "base": 759802,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 111,
+      "kind": "quad",
+      "base": 759962,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 112,
+      "kind": "quad",
+      "base": 760122,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 113,
+      "kind": "quad",
+      "base": 760282,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 114,
+      "kind": "quad",
+      "base": 760442,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 115,
+      "kind": "quad",
+      "base": 760602,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 116,
+      "kind": "quad",
+      "base": 760762,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 117,
+      "kind": "quad",
+      "base": 760922,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 118,
+      "kind": "quad",
+      "base": 761082,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 119,
+      "kind": "quad",
+      "base": 761242,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 120,
+      "kind": "quad",
+      "base": 761402,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 121,
+      "kind": "quad",
+      "base": 761562,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 122,
+      "kind": "quad",
+      "base": 761722,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 123,
+      "kind": "quad",
+      "base": 761882,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 124,
+      "kind": "quad",
+      "base": 762042,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 125,
+      "kind": "quad",
+      "base": 762202,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 126,
+      "kind": "quad",
+      "base": 762362,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 127,
+      "kind": "quad",
+      "base": 762522,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 128,
+      "kind": "quad",
+      "base": 762682,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 129,
+      "kind": "quad",
+      "base": 762842,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 130,
+      "kind": "quad",
+      "base": 763002,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 131,
+      "kind": "quad",
+      "base": 763162,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 132,
+      "kind": "quad",
+      "base": 763322,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 133,
+      "kind": "quad",
+      "base": 763482,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 134,
+      "kind": "quad",
+      "base": 763642,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 135,
+      "kind": "quad",
+      "base": 763802,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 136,
+      "kind": "quad",
+      "base": 763962,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 137,
+      "kind": "quad",
+      "base": 764122,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 138,
+      "kind": "quad",
+      "base": 764282,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 139,
+      "kind": "quad",
+      "base": 764442,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 140,
+      "kind": "quad",
+      "base": 764602,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 141,
+      "kind": "quad",
+      "base": 764762,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 142,
+      "kind": "quad",
+      "base": 764922,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 143,
+      "kind": "quad",
+      "base": 765082,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 144,
+      "kind": "quad",
+      "base": 765242,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 145,
+      "kind": "quad",
+      "base": 765402,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 146,
+      "kind": "quad",
+      "base": 765562,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 147,
+      "kind": "quad",
+      "base": 765722,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 148,
+      "kind": "quad",
+      "base": 765882,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 149,
+      "kind": "quad",
+      "base": 766042,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 150,
+      "kind": "quad",
+      "base": 766202,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 151,
+      "kind": "quad",
+      "base": 766362,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 152,
+      "kind": "quad",
+      "base": 766522,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 153,
+      "kind": "quad",
+      "base": 766682,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 154,
+      "kind": "quad",
+      "base": 766842,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 155,
+      "kind": "quad",
+      "base": 767002,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 156,
+      "kind": "quad",
+      "base": 767162,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 157,
+      "kind": "quad",
+      "base": 767322,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 158,
+      "kind": "quad",
+      "base": 767482,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 159,
+      "kind": "quad",
+      "base": 767642,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 160,
+      "kind": "quad",
+      "base": 767802,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 161,
+      "kind": "quad",
+      "base": 767962,
+      "period": 80,
+      "stride": 2
+    },
+    {
+      "model": 24,
+      "group": 162,
+      "kind": "quad",
+      "base": 768122,
+      "period": 80,
+      "stride": 2
+    }
+  ]
+}

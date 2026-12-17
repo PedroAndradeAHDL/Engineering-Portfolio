@@ -1,0 +1,653 @@
+# DE2i-150 GPU V5.8.1 - projeto final organizado.
+# Gerado a partir do manual Terasic 2016, tabelas 3-2/3-3/3-4/3-6/3-14/3-21/3-23.
+# EP4CGX150DF31C7: conferir codigo da FPGA e revisao da placa antes do JTAG.
+# Atribuicoes nao incluem testbenches, fontes legacy ou modelos SSRAM.
+set_global_assignment -name FAMILY "Cyclone IV GX"
+set_global_assignment -name DEVICE EP4CGX150DF31C7
+set_global_assignment -name TOP_LEVEL_ENTITY DE2i150_GPU_Top
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name OPTIMIZATION_MODE "AGGRESSIVE PERFORMANCE"
+set_global_assignment -name NOMINAL_CORE_SUPPLY_VOLTAGE "1.2V"
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS "AS INPUT TRI-STATED"
+# IMPORTANTISSIMO: sem esta macro o GPU_Clock_Generator usa o MODELO de simulacao.
+set_global_assignment -name VERILOG_MACRO "FPGA_HARDWARE=1"
+set_global_assignment -name SDC_FILE "constraints/GPU.sdc"
+
+# V08.5.8 - Boot System: Flash x16 -> SSRAM -> caches.
+
+# Fontes necessarias ao top 05B:
+
+# V08.4: operadores dedicados, completamente independentes (sem reuso iterativo)
+
+# Pinos: 137 sinais mapeados do User Manual DE2i-150.
+set_location_assignment PIN_AJ16 -to CLOCK_50
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to CLOCK_50
+set_location_assignment PIN_AA26 -to KEY[0]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to KEY[0]
+set_location_assignment PIN_AE25 -to KEY[1]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to KEY[1]
+set_location_assignment PIN_AF30 -to KEY[2]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to KEY[2]
+set_location_assignment PIN_AE26 -to KEY[3]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to KEY[3]
+set_location_assignment PIN_T23 -to LEDR[0]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDR[0]
+set_location_assignment PIN_T24 -to LEDR[1]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDR[1]
+set_location_assignment PIN_V27 -to LEDR[2]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDR[2]
+set_location_assignment PIN_W25 -to LEDR[3]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDR[3]
+set_location_assignment PIN_T21 -to LEDR[4]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDR[4]
+set_location_assignment PIN_T26 -to LEDR[5]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDR[5]
+set_location_assignment PIN_R25 -to LEDR[6]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDR[6]
+set_location_assignment PIN_T27 -to LEDR[7]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDR[7]
+set_location_assignment PIN_P25 -to LEDR[8]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDR[8]
+set_location_assignment PIN_R24 -to LEDR[9]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDR[9]
+set_location_assignment PIN_P21 -to LEDR[10]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDR[10]
+set_location_assignment PIN_N24 -to LEDR[11]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDR[11]
+set_location_assignment PIN_N21 -to LEDR[12]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDR[12]
+set_location_assignment PIN_M25 -to LEDR[13]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDR[13]
+set_location_assignment PIN_K24 -to LEDR[14]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDR[14]
+set_location_assignment PIN_L25 -to LEDR[15]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDR[15]
+set_location_assignment PIN_M21 -to LEDR[16]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDR[16]
+set_location_assignment PIN_M22 -to LEDR[17]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDR[17]
+set_location_assignment PIN_AA25 -to LEDG[0]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDG[0]
+set_location_assignment PIN_AB25 -to LEDG[1]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDG[1]
+set_location_assignment PIN_F27 -to LEDG[2]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDG[2]
+set_location_assignment PIN_F26 -to LEDG[3]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDG[3]
+set_location_assignment PIN_W26 -to LEDG[4]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDG[4]
+set_location_assignment PIN_Y22 -to LEDG[5]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDG[5]
+set_location_assignment PIN_Y25 -to LEDG[6]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDG[6]
+set_location_assignment PIN_AA22 -to LEDG[7]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDG[7]
+set_location_assignment PIN_J25 -to LEDG[8]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDG[8]
+set_location_assignment PIN_AB22 -to FS_ADDR[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_ADDR[1]
+set_location_assignment PIN_AH19 -to FS_ADDR[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_ADDR[2]
+set_location_assignment PIN_AK19 -to FS_ADDR[3]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_ADDR[3]
+set_location_assignment PIN_AJ18 -to FS_ADDR[4]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_ADDR[4]
+set_location_assignment PIN_AA18 -to FS_ADDR[5]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_ADDR[5]
+set_location_assignment PIN_AH18 -to FS_ADDR[6]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_ADDR[6]
+set_location_assignment PIN_AK17 -to FS_ADDR[7]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_ADDR[7]
+set_location_assignment PIN_Y20 -to FS_ADDR[8]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_ADDR[8]
+set_location_assignment PIN_AK21 -to FS_ADDR[9]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_ADDR[9]
+set_location_assignment PIN_AH21 -to FS_ADDR[10]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_ADDR[10]
+set_location_assignment PIN_AG21 -to FS_ADDR[11]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_ADDR[11]
+set_location_assignment PIN_AG22 -to FS_ADDR[12]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_ADDR[12]
+set_location_assignment PIN_AD22 -to FS_ADDR[13]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_ADDR[13]
+set_location_assignment PIN_AE24 -to FS_ADDR[14]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_ADDR[14]
+set_location_assignment PIN_AD23 -to FS_ADDR[15]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_ADDR[15]
+set_location_assignment PIN_AB21 -to FS_ADDR[16]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_ADDR[16]
+set_location_assignment PIN_AH17 -to FS_ADDR[17]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_ADDR[17]
+set_location_assignment PIN_AE17 -to FS_ADDR[18]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_ADDR[18]
+set_location_assignment PIN_AG20 -to FS_ADDR[19]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_ADDR[19]
+set_location_assignment PIN_AK20 -to FS_ADDR[20]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_ADDR[20]
+set_location_assignment PIN_AE19 -to FS_ADDR[21]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_ADDR[21]
+set_location_assignment PIN_AA16 -to FS_ADDR[22]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_ADDR[22]
+set_location_assignment PIN_AF15 -to FS_ADDR[23]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_ADDR[23]
+set_location_assignment PIN_AG15 -to FS_ADDR[24]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_ADDR[24]
+set_location_assignment PIN_Y17 -to FS_ADDR[25]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_ADDR[25]
+set_location_assignment PIN_AB16 -to FS_ADDR[26]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_ADDR[26]
+set_location_assignment PIN_AK29 -to FS_DQ[0]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_DQ[0]
+set_location_assignment PIN_AE23 -to FS_DQ[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_DQ[1]
+set_location_assignment PIN_AH24 -to FS_DQ[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_DQ[2]
+set_location_assignment PIN_AH23 -to FS_DQ[3]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_DQ[3]
+set_location_assignment PIN_AA21 -to FS_DQ[4]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_DQ[4]
+set_location_assignment PIN_AE20 -to FS_DQ[5]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_DQ[5]
+set_location_assignment PIN_Y19 -to FS_DQ[6]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_DQ[6]
+set_location_assignment PIN_AA17 -to FS_DQ[7]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_DQ[7]
+set_location_assignment PIN_AB17 -to FS_DQ[8]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_DQ[8]
+set_location_assignment PIN_Y18 -to FS_DQ[9]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_DQ[9]
+set_location_assignment PIN_AA20 -to FS_DQ[10]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_DQ[10]
+set_location_assignment PIN_AE21 -to FS_DQ[11]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_DQ[11]
+set_location_assignment PIN_AH22 -to FS_DQ[12]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_DQ[12]
+set_location_assignment PIN_AJ24 -to FS_DQ[13]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_DQ[13]
+set_location_assignment PIN_AE22 -to FS_DQ[14]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_DQ[14]
+set_location_assignment PIN_AK28 -to FS_DQ[15]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_DQ[15]
+set_location_assignment PIN_AK9 -to FS_DQ[16]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_DQ[16]
+set_location_assignment PIN_AJ10 -to FS_DQ[17]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_DQ[17]
+set_location_assignment PIN_AK11 -to FS_DQ[18]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_DQ[18]
+set_location_assignment PIN_AK12 -to FS_DQ[19]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_DQ[19]
+set_location_assignment PIN_AJ13 -to FS_DQ[20]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_DQ[20]
+set_location_assignment PIN_AK15 -to FS_DQ[21]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_DQ[21]
+set_location_assignment PIN_AC16 -to FS_DQ[22]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_DQ[22]
+set_location_assignment PIN_AH16 -to FS_DQ[23]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_DQ[23]
+set_location_assignment PIN_AG16 -to FS_DQ[24]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_DQ[24]
+set_location_assignment PIN_AD16 -to FS_DQ[25]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_DQ[25]
+set_location_assignment PIN_AJ15 -to FS_DQ[26]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_DQ[26]
+set_location_assignment PIN_AK14 -to FS_DQ[27]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_DQ[27]
+set_location_assignment PIN_AK13 -to FS_DQ[28]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_DQ[28]
+set_location_assignment PIN_AJ12 -to FS_DQ[29]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_DQ[29]
+set_location_assignment PIN_AK10 -to FS_DQ[30]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_DQ[30]
+set_location_assignment PIN_AJ9 -to FS_DQ[31]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FS_DQ[31]
+set_location_assignment PIN_AF22 -to SSRAM_BE[0]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SSRAM_BE[0]
+set_location_assignment PIN_AK22 -to SSRAM_BE[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SSRAM_BE[1]
+set_location_assignment PIN_AJ22 -to SSRAM_BE[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SSRAM_BE[2]
+set_location_assignment PIN_AF21 -to SSRAM_BE[3]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SSRAM_BE[3]
+set_location_assignment PIN_AJ21 -to SSRAM0_CE_N
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SSRAM0_CE_N
+set_location_assignment PIN_AG23 -to SSRAM1_CE_N
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SSRAM1_CE_N
+set_location_assignment PIN_AG24 -to SSRAM_OE_N
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SSRAM_OE_N
+set_location_assignment PIN_AK24 -to SSRAM_WE_N
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SSRAM_WE_N
+set_location_assignment PIN_AH26 -to SSRAM_ADV_N
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SSRAM_ADV_N
+set_location_assignment PIN_AJ25 -to SSRAM_ADSP_N
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SSRAM_ADSP_N
+set_location_assignment PIN_AK23 -to SSRAM_GW_N
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SSRAM_GW_N
+set_location_assignment PIN_AK25 -to SSRAM_ADSC_N
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SSRAM_ADSC_N
+set_location_assignment PIN_AF24 -to SSRAM_CLK
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SSRAM_CLK
+set_location_assignment PIN_AG19 -to FL_CE_N
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FL_CE_N
+set_location_assignment PIN_AJ19 -to FL_OE_N
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FL_OE_N
+set_location_assignment PIN_AG17 -to FL_WE_N
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FL_WE_N
+set_location_assignment PIN_AG18 -to FL_RST_N
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FL_RST_N
+set_location_assignment PIN_AK18 -to FL_WP_N
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FL_WP_N
+set_location_assignment PIN_A17 -to VGA_R[0]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to VGA_R[0]
+set_location_assignment PIN_C18 -to VGA_R[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to VGA_R[1]
+set_location_assignment PIN_B18 -to VGA_R[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to VGA_R[2]
+set_location_assignment PIN_A18 -to VGA_R[3]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to VGA_R[3]
+set_location_assignment PIN_E18 -to VGA_R[4]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to VGA_R[4]
+set_location_assignment PIN_E19 -to VGA_R[5]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to VGA_R[5]
+set_location_assignment PIN_B19 -to VGA_R[6]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to VGA_R[6]
+set_location_assignment PIN_C19 -to VGA_R[7]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to VGA_R[7]
+set_location_assignment PIN_D20 -to VGA_G[0]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to VGA_G[0]
+set_location_assignment PIN_C20 -to VGA_G[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to VGA_G[1]
+set_location_assignment PIN_A20 -to VGA_G[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to VGA_G[2]
+set_location_assignment PIN_K19 -to VGA_G[3]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to VGA_G[3]
+set_location_assignment PIN_A21 -to VGA_G[4]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to VGA_G[4]
+set_location_assignment PIN_F21 -to VGA_G[5]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to VGA_G[5]
+set_location_assignment PIN_A22 -to VGA_G[6]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to VGA_G[6]
+set_location_assignment PIN_B22 -to VGA_G[7]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to VGA_G[7]
+set_location_assignment PIN_E24 -to VGA_B[0]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to VGA_B[0]
+set_location_assignment PIN_C24 -to VGA_B[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to VGA_B[1]
+set_location_assignment PIN_B25 -to VGA_B[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to VGA_B[2]
+set_location_assignment PIN_C23 -to VGA_B[3]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to VGA_B[3]
+set_location_assignment PIN_F24 -to VGA_B[4]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to VGA_B[4]
+set_location_assignment PIN_A23 -to VGA_B[5]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to VGA_B[5]
+set_location_assignment PIN_G25 -to VGA_B[6]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to VGA_B[6]
+set_location_assignment PIN_C22 -to VGA_B[7]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to VGA_B[7]
+set_location_assignment PIN_D27 -to VGA_CLK
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to VGA_CLK
+set_location_assignment PIN_F25 -to VGA_BLANK_N
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to VGA_BLANK_N
+set_location_assignment PIN_B24 -to VGA_HS
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to VGA_HS
+set_location_assignment PIN_A24 -to VGA_VS
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to VGA_VS
+set_location_assignment PIN_AH20 -to VGA_SYNC_N
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to VGA_SYNC_N
+
+set_global_assignment -name LAST_QUARTUS_VERSION "18.1.0 Lite Edition"
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS_NO_OUTPUT_GND "AS INPUT TRI-STATED"
+set_global_assignment -name PARTITION_NETLIST_TYPE SOURCE -section_id Top
+set_global_assignment -name PARTITION_FITTER_PRESERVATION_LEVEL PLACEMENT_AND_ROUTING -section_id Top
+set_global_assignment -name PARTITION_COLOR 16764057 -section_id Top
+# GPU full diagnostic V5 (video engine gating + HEX)
+set_location_assignment PIN_E15 -to HEX0[0]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX0[0]
+set_location_assignment PIN_E12 -to HEX0[1]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX0[1]
+set_location_assignment PIN_G11 -to HEX0[2]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX0[2]
+set_location_assignment PIN_F11 -to HEX0[3]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX0[3]
+set_location_assignment PIN_F16 -to HEX0[4]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX0[4]
+set_location_assignment PIN_D16 -to HEX0[5]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX0[5]
+set_location_assignment PIN_F14 -to HEX0[6]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX0[6]
+set_location_assignment PIN_G14 -to HEX1[0]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX1[0]
+set_location_assignment PIN_B13 -to HEX1[1]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX1[1]
+set_location_assignment PIN_G13 -to HEX1[2]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX1[2]
+set_location_assignment PIN_F12 -to HEX1[3]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX1[3]
+set_location_assignment PIN_G12 -to HEX1[4]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX1[4]
+set_location_assignment PIN_J9 -to HEX1[5]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX1[5]
+set_location_assignment PIN_G10 -to HEX1[6]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX1[6]
+set_location_assignment PIN_G8 -to HEX2[0]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX2[0]
+set_location_assignment PIN_G7 -to HEX2[1]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX2[1]
+set_location_assignment PIN_F7 -to HEX2[2]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX2[2]
+set_location_assignment PIN_AG30 -to HEX2[3]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX2[3]
+set_location_assignment PIN_F6 -to HEX2[4]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX2[4]
+set_location_assignment PIN_F4 -to HEX2[5]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX2[5]
+set_location_assignment PIN_F10 -to HEX2[6]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX2[6]
+set_location_assignment PIN_D10 -to HEX3[0]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX3[0]
+set_location_assignment PIN_D7 -to HEX3[1]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX3[1]
+set_location_assignment PIN_E6 -to HEX3[2]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX3[2]
+set_location_assignment PIN_E4 -to HEX3[3]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX3[3]
+set_location_assignment PIN_E3 -to HEX3[4]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX3[4]
+set_location_assignment PIN_D5 -to HEX3[5]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX3[5]
+set_location_assignment PIN_D4 -to HEX3[6]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX3[6]
+set_location_assignment PIN_A14 -to HEX4[0]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX4[0]
+set_location_assignment PIN_A13 -to HEX4[1]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX4[1]
+set_location_assignment PIN_C7 -to HEX4[2]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX4[2]
+set_location_assignment PIN_C6 -to HEX4[3]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX4[3]
+set_location_assignment PIN_C5 -to HEX4[4]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX4[4]
+set_location_assignment PIN_C4 -to HEX4[5]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX4[5]
+set_location_assignment PIN_C3 -to HEX4[6]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX4[6]
+set_location_assignment PIN_D3 -to HEX5[0]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX5[0]
+set_location_assignment PIN_A10 -to HEX5[1]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX5[1]
+set_location_assignment PIN_A9 -to HEX5[2]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX5[2]
+set_location_assignment PIN_A7 -to HEX5[3]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX5[3]
+set_location_assignment PIN_A6 -to HEX5[4]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX5[4]
+set_location_assignment PIN_A11 -to HEX5[5]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX5[5]
+set_location_assignment PIN_B6 -to HEX5[6]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX5[6]
+set_location_assignment PIN_B9 -to HEX6[0]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX6[0]
+set_location_assignment PIN_B10 -to HEX6[1]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX6[1]
+set_location_assignment PIN_C8 -to HEX6[2]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX6[2]
+set_location_assignment PIN_C9 -to HEX6[3]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX6[3]
+set_location_assignment PIN_D8 -to HEX6[4]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX6[4]
+set_location_assignment PIN_D9 -to HEX6[5]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX6[5]
+set_location_assignment PIN_E9 -to HEX6[6]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX6[6]
+set_location_assignment PIN_E10 -to HEX7[0]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX7[0]
+set_location_assignment PIN_F8 -to HEX7[1]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX7[1]
+set_location_assignment PIN_F9 -to HEX7[2]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX7[2]
+set_location_assignment PIN_C10 -to HEX7[3]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX7[3]
+set_location_assignment PIN_C11 -to HEX7[4]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX7[4]
+set_location_assignment PIN_C12 -to HEX7[5]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX7[5]
+set_location_assignment PIN_D12 -to HEX7[6]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to HEX7[6]
+set_location_assignment PIN_V28 -to SW[0]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to SW[0]
+set_location_assignment PIN_U30 -to SW[1]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to SW[1]
+set_location_assignment PIN_V21 -to SW[2]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to SW[2]
+set_location_assignment PIN_W15 -to SW[3]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to SW[3]
+set_location_assignment PIN_AB30 -to SW[4]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to SW[4]
+set_location_assignment PIN_U21 -to SW[5]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to SW[5]
+set_location_assignment PIN_T28 -to SW[6]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to SW[6]
+
+
+# V540 physical IO register requests (Fitter must confirm).
+set_instance_assignment -name FAST_INPUT_REGISTER ON -to FS_DQ[0]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_DQ[0]
+set_instance_assignment -name FAST_OUTPUT_ENABLE_REGISTER ON -to FS_DQ[0]
+set_instance_assignment -name FAST_INPUT_REGISTER ON -to FS_DQ[1]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_DQ[1]
+set_instance_assignment -name FAST_OUTPUT_ENABLE_REGISTER ON -to FS_DQ[1]
+set_instance_assignment -name FAST_INPUT_REGISTER ON -to FS_DQ[2]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_DQ[2]
+set_instance_assignment -name FAST_OUTPUT_ENABLE_REGISTER ON -to FS_DQ[2]
+set_instance_assignment -name FAST_INPUT_REGISTER ON -to FS_DQ[3]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_DQ[3]
+set_instance_assignment -name FAST_OUTPUT_ENABLE_REGISTER ON -to FS_DQ[3]
+set_instance_assignment -name FAST_INPUT_REGISTER ON -to FS_DQ[4]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_DQ[4]
+set_instance_assignment -name FAST_OUTPUT_ENABLE_REGISTER ON -to FS_DQ[4]
+set_instance_assignment -name FAST_INPUT_REGISTER ON -to FS_DQ[5]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_DQ[5]
+set_instance_assignment -name FAST_OUTPUT_ENABLE_REGISTER ON -to FS_DQ[5]
+set_instance_assignment -name FAST_INPUT_REGISTER ON -to FS_DQ[6]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_DQ[6]
+set_instance_assignment -name FAST_OUTPUT_ENABLE_REGISTER ON -to FS_DQ[6]
+set_instance_assignment -name FAST_INPUT_REGISTER ON -to FS_DQ[7]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_DQ[7]
+set_instance_assignment -name FAST_OUTPUT_ENABLE_REGISTER ON -to FS_DQ[7]
+set_instance_assignment -name FAST_INPUT_REGISTER ON -to FS_DQ[8]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_DQ[8]
+set_instance_assignment -name FAST_OUTPUT_ENABLE_REGISTER ON -to FS_DQ[8]
+set_instance_assignment -name FAST_INPUT_REGISTER ON -to FS_DQ[9]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_DQ[9]
+set_instance_assignment -name FAST_OUTPUT_ENABLE_REGISTER ON -to FS_DQ[9]
+set_instance_assignment -name FAST_INPUT_REGISTER ON -to FS_DQ[10]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_DQ[10]
+set_instance_assignment -name FAST_OUTPUT_ENABLE_REGISTER ON -to FS_DQ[10]
+set_instance_assignment -name FAST_INPUT_REGISTER ON -to FS_DQ[11]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_DQ[11]
+set_instance_assignment -name FAST_OUTPUT_ENABLE_REGISTER ON -to FS_DQ[11]
+set_instance_assignment -name FAST_INPUT_REGISTER ON -to FS_DQ[12]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_DQ[12]
+set_instance_assignment -name FAST_OUTPUT_ENABLE_REGISTER ON -to FS_DQ[12]
+set_instance_assignment -name FAST_INPUT_REGISTER ON -to FS_DQ[13]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_DQ[13]
+set_instance_assignment -name FAST_OUTPUT_ENABLE_REGISTER ON -to FS_DQ[13]
+set_instance_assignment -name FAST_INPUT_REGISTER ON -to FS_DQ[14]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_DQ[14]
+set_instance_assignment -name FAST_OUTPUT_ENABLE_REGISTER ON -to FS_DQ[14]
+set_instance_assignment -name FAST_INPUT_REGISTER ON -to FS_DQ[15]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_DQ[15]
+set_instance_assignment -name FAST_OUTPUT_ENABLE_REGISTER ON -to FS_DQ[15]
+set_instance_assignment -name FAST_INPUT_REGISTER ON -to FS_DQ[16]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_DQ[16]
+set_instance_assignment -name FAST_OUTPUT_ENABLE_REGISTER ON -to FS_DQ[16]
+set_instance_assignment -name FAST_INPUT_REGISTER ON -to FS_DQ[17]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_DQ[17]
+set_instance_assignment -name FAST_OUTPUT_ENABLE_REGISTER ON -to FS_DQ[17]
+set_instance_assignment -name FAST_INPUT_REGISTER ON -to FS_DQ[18]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_DQ[18]
+set_instance_assignment -name FAST_OUTPUT_ENABLE_REGISTER ON -to FS_DQ[18]
+set_instance_assignment -name FAST_INPUT_REGISTER ON -to FS_DQ[19]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_DQ[19]
+set_instance_assignment -name FAST_OUTPUT_ENABLE_REGISTER ON -to FS_DQ[19]
+set_instance_assignment -name FAST_INPUT_REGISTER ON -to FS_DQ[20]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_DQ[20]
+set_instance_assignment -name FAST_OUTPUT_ENABLE_REGISTER ON -to FS_DQ[20]
+set_instance_assignment -name FAST_INPUT_REGISTER ON -to FS_DQ[21]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_DQ[21]
+set_instance_assignment -name FAST_OUTPUT_ENABLE_REGISTER ON -to FS_DQ[21]
+set_instance_assignment -name FAST_INPUT_REGISTER ON -to FS_DQ[22]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_DQ[22]
+set_instance_assignment -name FAST_OUTPUT_ENABLE_REGISTER ON -to FS_DQ[22]
+set_instance_assignment -name FAST_INPUT_REGISTER ON -to FS_DQ[23]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_DQ[23]
+set_instance_assignment -name FAST_OUTPUT_ENABLE_REGISTER ON -to FS_DQ[23]
+set_instance_assignment -name FAST_INPUT_REGISTER ON -to FS_DQ[24]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_DQ[24]
+set_instance_assignment -name FAST_OUTPUT_ENABLE_REGISTER ON -to FS_DQ[24]
+set_instance_assignment -name FAST_INPUT_REGISTER ON -to FS_DQ[25]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_DQ[25]
+set_instance_assignment -name FAST_OUTPUT_ENABLE_REGISTER ON -to FS_DQ[25]
+set_instance_assignment -name FAST_INPUT_REGISTER ON -to FS_DQ[26]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_DQ[26]
+set_instance_assignment -name FAST_OUTPUT_ENABLE_REGISTER ON -to FS_DQ[26]
+set_instance_assignment -name FAST_INPUT_REGISTER ON -to FS_DQ[27]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_DQ[27]
+set_instance_assignment -name FAST_OUTPUT_ENABLE_REGISTER ON -to FS_DQ[27]
+set_instance_assignment -name FAST_INPUT_REGISTER ON -to FS_DQ[28]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_DQ[28]
+set_instance_assignment -name FAST_OUTPUT_ENABLE_REGISTER ON -to FS_DQ[28]
+set_instance_assignment -name FAST_INPUT_REGISTER ON -to FS_DQ[29]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_DQ[29]
+set_instance_assignment -name FAST_OUTPUT_ENABLE_REGISTER ON -to FS_DQ[29]
+set_instance_assignment -name FAST_INPUT_REGISTER ON -to FS_DQ[30]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_DQ[30]
+set_instance_assignment -name FAST_OUTPUT_ENABLE_REGISTER ON -to FS_DQ[30]
+set_instance_assignment -name FAST_INPUT_REGISTER ON -to FS_DQ[31]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_DQ[31]
+set_instance_assignment -name FAST_OUTPUT_ENABLE_REGISTER ON -to FS_DQ[31]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_ADDR[1]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_ADDR[2]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_ADDR[3]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_ADDR[4]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_ADDR[5]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_ADDR[6]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_ADDR[7]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_ADDR[8]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_ADDR[9]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_ADDR[10]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_ADDR[11]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_ADDR[12]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_ADDR[13]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_ADDR[14]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_ADDR[15]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_ADDR[16]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_ADDR[17]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_ADDR[18]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_ADDR[19]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_ADDR[20]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_ADDR[21]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FS_ADDR[22]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to SSRAM_BE[0]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to SSRAM_BE[1]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to SSRAM_BE[2]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to SSRAM_BE[3]
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to SSRAM0_CE_N
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to SSRAM1_CE_N
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to SSRAM_OE_N
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to SSRAM_WE_N
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to SSRAM_ADSC_N
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to SSRAM_ADV_N
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FL_CE_N
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FL_OE_N
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to FL_RST_N
+
+
+# V541: preservar dois grupos de clocks independentes.
+set_global_assignment -name AUTO_MERGE_PLLS OFF
+
+
+
+
+
+# RTL da arquitetura final (um modulo por arquivo)
+set_global_assignment -name VERILOG_FILE "rtl/assets/boot/Flash_Controller.v"
+set_global_assignment -name VERILOG_FILE "rtl/assets/boot/Asset_Bootloader.v"
+set_global_assignment -name VERILOG_FILE "rtl/assets/boot/Asset_Address_Map.v"
+set_global_assignment -name VERILOG_FILE "rtl/assets/boot/Model_Catalog.v"
+set_global_assignment -name VERILOG_FILE "rtl/assets/boot/Model_Manager.v"
+set_global_assignment -name VERILOG_FILE "rtl/assets/boot/Model_DMA.v"
+set_global_assignment -name VERILOG_FILE "rtl/assets/stream/Model_Read_Bridge.v"
+set_global_assignment -name VERILOG_FILE "rtl/assets/stream/Geometry_SSRAM_Stream.v"
+set_global_assignment -name VERILOG_FILE "rtl/assets/stream/Geometry_Word_Decoder.v"
+set_global_assignment -name VERILOG_FILE "rtl/assets/stream/Model_Read_Arbiter_GPU.v"
+set_global_assignment -name VERILOG_FILE "rtl/graphics/pixel/Texture_Cache.v"
+set_global_assignment -name VERILOG_FILE "rtl/memory/arbiter/SSRAM_Access_Arbiter.v"
+set_global_assignment -name VERILOG_FILE "rtl/assets/boot/Asset_System.v"
+set_global_assignment -name VERILOG_FILE "rtl/platform/clock_reset/GPU_Clock_Generator.v"
+set_global_assignment -name VERILOG_FILE "rtl/platform/clock_reset/Reset_Synchronizer.v"
+set_global_assignment -name VERILOG_FILE "rtl/platform/input/Button_Pulse.v"
+set_global_assignment -name VERILOG_FILE "rtl/platform/input/Control_Switch_Sync.v"
+set_global_assignment -name VERILOG_FILE "rtl/platform/input/Boot_Mode_Select.v"
+set_global_assignment -name VERILOG_FILE "rtl/platform/input/Button_ShortLong.v"
+set_global_assignment -name VERILOG_FILE "rtl/platform/display/VGA_RGB332_Adapter.v"
+set_global_assignment -name VERILOG_FILE "rtl/platform/display/VGA_HUD.v"
+set_global_assignment -name VERILOG_FILE "rtl/platform/display/GPU_Performance_Counter.v"
+set_global_assignment -name VERILOG_FILE "rtl/platform/clock_reset/Scene_Start_Stretch.v"
+set_global_assignment -name VERILOG_FILE "rtl/platform/DE2i150_GPU_Top.v"
+set_global_assignment -name VERILOG_FILE "rtl/graphics/core/GPU.v"
+set_global_assignment -name VERILOG_FILE "rtl/graphics/core/GPU_Command_Controller.v"
+set_global_assignment -name VERILOG_FILE "rtl/graphics/core/GPU_Stage_Registers.v"
+set_global_assignment -name VERILOG_FILE "rtl/graphics/core/GPU_Triangle_Area.v"
+set_global_assignment -name VERILOG_FILE "rtl/scene/Scene_Render_System.v"
+set_global_assignment -name VERILOG_FILE "rtl/scene/Scene_Controller.v"
+set_global_assignment -name VERILOG_FILE "rtl/graphics/depth/Z_Buffer_BRAM.v"
+set_global_assignment -name VERILOG_FILE "rtl/common/cdc/Async_FIFO.v"
+set_global_assignment -name VERILOG_FILE "rtl/memory/framebuffer/Framebuffer_Write_Port.v"
+set_global_assignment -name VERILOG_FILE "rtl/memory/framebuffer/SSRAM_Framebuffer_Engine.v"
+set_global_assignment -name VERILOG_FILE "rtl/memory/framebuffer/SSRAM_Framebuffer_System.v"
+set_global_assignment -name VERILOG_FILE "rtl/memory/arbiter/SSRAM_Fence_Ready_Gate.v"
+set_global_assignment -name VERILOG_FILE "rtl/memory/video/VGA_FIFO_Controller.v"
+set_global_assignment -name VERILOG_FILE "rtl/memory/interface/SSRAM_Controller.v"
+set_global_assignment -name VERILOG_FILE "rtl/graphics/raster/Attribute_Step_Divider.v"
+set_global_assignment -name VERILOG_FILE "rtl/graphics/raster/Triangle_Attribute_Setup.v"
+set_global_assignment -name VERILOG_FILE "rtl/graphics/triangle/Triangle_Setup.v"
+set_global_assignment -name VERILOG_FILE "rtl/graphics/triangle/Face_Lighting.v"
+set_global_assignment -name VERILOG_FILE "rtl/graphics/vertex/Rotation_Axis.v"
+set_global_assignment -name VERILOG_FILE "rtl/graphics/vertex/Rotation_X.v"
+set_global_assignment -name VERILOG_FILE "rtl/graphics/vertex/SinCos_LUT.v"
+set_global_assignment -name VERILOG_FILE "rtl/graphics/vertex/Vertex_Projector.v"
+set_global_assignment -name VERILOG_FILE "rtl/graphics/vertex/Vertex_Shader.v"
+set_global_assignment -name VERILOG_FILE "rtl/common/arithmetic/fixed_point_product.v"
+set_global_assignment -name VERILOG_FILE "rtl/common/arithmetic/fixed_point_division.v"
+set_global_assignment -name VERILOG_FILE "rtl/common/arithmetic/mul_full_parallel.v"
+set_global_assignment -name VERILOG_FILE "rtl/common/arithmetic/mul_q_fixed_parallel.v"
+set_global_assignment -name VERILOG_FILE "rtl/common/arithmetic/div_q_fixed_parallel.v"
+set_global_assignment -name VERILOG_FILE "rtl/memory/arbiter/Boot_Engine_Gate.v"
+set_global_assignment -name VERILOG_FILE "rtl/platform/display/Hex7Seg.v"
+set_global_assignment -name VERILOG_FILE "rtl/scene/Model_Light_Direction.v"
+set_global_assignment -name VERILOG_FILE "rtl/graphics/triangle/Model_Light_Fill.v"
+set_global_assignment -name VERILOG_FILE "rtl/memory/interface/Shared_Memory_PHY.v"
+set_global_assignment -name VERILOG_FILE "rtl/assets/stream/Memory_Request_CDC.v"
+set_global_assignment -name VERILOG_FILE "rtl/graphics/raster/Incremental_Interpolator_Pipeline.v"
+set_global_assignment -name VERILOG_FILE "rtl/graphics/raster/Raster_Pipeline.v"
+set_global_assignment -name VERILOG_FILE "rtl/graphics/depth/Z_Buffer_Banked.v"
+set_global_assignment -name VERILOG_FILE "rtl/graphics/pixel/Pixel_Shader_Pipeline.v"
+set_global_assignment -name VERILOG_FILE "rtl/memory/framebuffer/Framebuffer_Command_Serializer.v"
+set_global_assignment -name VERILOG_FILE "rtl/assets/animation/Animation_Timer.v"
+set_global_assignment -name VERILOG_FILE "rtl/assets/animation/Animation_Track_Address.v"
+set_global_assignment -name VERILOG_FILE "rtl/assets/animation/Animation_Face_Adapter.v"
+set_location_assignment PIN_H25 -to SW17
+set_instance_assignment -name IO_STANDARD "2.5 V" -to SW17
+
+set_instance_assignment -name PARTITION_HIERARCHY root_partition -to | -section_id Top
+# V517: SW16 (Terasic manual table 3-4).
+set_location_assignment PIN_C30 -to SW16
+set_instance_assignment -name IO_STANDARD "2.5 V" -to SW16
+
+# V517 timing closure: explicit physical optimization profile; seed unchanged.
+set_global_assignment -name PHYSICAL_SYNTHESIS_EFFORT EXTRA
+set_global_assignment -name PHYSICAL_SYNTHESIS_REGISTER_DUPLICATION ON
+set_global_assignment -name ROUTER_EFFORT_MULTIPLIER 2.0
+set_global_assignment -name FINAL_PLACEMENT_OPTIMIZATION ALWAYS
+set_global_assignment -name SEED 2

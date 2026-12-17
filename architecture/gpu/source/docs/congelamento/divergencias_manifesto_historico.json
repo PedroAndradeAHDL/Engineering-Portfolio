@@ -1,0 +1,247 @@
+[
+  {
+    "path": "RESULTADOS/AUDITORIA_STATUS.txt",
+    "old": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431",
+    "current": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c"
+  },
+  {
+    "path": "RESULTADOS/PHY_GPU_110MHZ/STATUS.txt",
+    "old": "d7519ec8213f7434a6fc125f6c9b5ef3525f2bf61c4ef1df96815854dd8811a0",
+    "current": "a38979896c2fa850b4a97c41a3a435a61378e3e541992eb703ee854a6aa48044"
+  },
+  {
+    "path": "RESULTADOS/QUARTUS_STATUS.txt",
+    "old": "4ec1db4da031240bdb108dc973a0a108e05c49587b406843db59db3ff33f22e0",
+    "current": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c"
+  },
+  {
+    "path": "RESULTADOS/SIM_STATUS.txt",
+    "old": "4ec1db4da031240bdb108dc973a0a108e05c49587b406843db59db3ff33f22e0",
+    "current": "1cc9b5f40641d9570b6fbf96e9660fee7863f7a4964199d1f335f6939579713a"
+  },
+  {
+    "path": "RESULTADOS/TIMING_STATUS.txt",
+    "old": "592f1835d7fca2ebdbd7866512824d79ea897254fc63280d2583196bf246196d",
+    "current": "cf52f04bb0df224e52d9c9d629f35851ac82eeb94661c0993788f21542fda478"
+  },
+  {
+    "path": "RESULTADOS/benchmark_audit.json",
+    "old": "8a8fe2cbe45958cc8d4d7f9b9ba2235a627be896e82bd17f9883181fd2b2c850",
+    "current": "78175f9aa92d1ce34aa318fd2c7163d6438d30a28b64f2fee8743efd8bca1875"
+  },
+  {
+    "path": "RESULTADOS/benchmark_audit.log",
+    "old": "7e505ec50c710ff3496e3761cb54d2bb711e41f58cfa9556a954a3fb2c0ec952",
+    "current": "2433cf837bc0e444cee4c960150e7485d36ff041d1c90778d591ab9be217bc61"
+  },
+  {
+    "path": "RESULTADOS/sim_profile_SIM_STATUS.txt.json",
+    "old": "134e9fd01064b20f29bf42ef64763966550fd7d421120c8e17ce5387a929aed5",
+    "current": "487302701a4a9236f4a7630397c04eb750ac65a90ed8fc83da97a88a4c9547fe"
+  },
+  {
+    "path": "RESULTADOS/sim_runner_stdout.txt",
+    "old": "615f2277c04f0b5d1f4b8f74e876a7557a84f2892725d4ca9b9bea07c403a83d",
+    "current": "e9ce363177a3f90460fd47fb1a86eaf47140e6b5310275f04ea7df8838675a4c"
+  },
+  {
+    "path": "RESULTADOS/structure_audit.json",
+    "old": "26c59436a507368512cad006ea2bc3abdb4e3a77836ae40ddf784d04f818b838",
+    "current": "1e612e1a56f174e8776c4e7527f275a33ad7b3b2753ef9cd862fbcf8e1f69adc"
+  },
+  {
+    "path": "RESULTADOS/structure_audit.log",
+    "old": "8c52da5351bbbe90d9c58e4ef25df5449af651601b4703a924446ea75675e598",
+    "current": "80fe94444edaa5a1b11702ad263c0e1537d75093a97147e0081b477c85dfcf92"
+  },
+  {
+    "path": "_GPU.qsf",
+    "old": "db405a6240a004000bc9c2f4323a557d301a769dbac51ede5203ac68287ee508",
+    "current": "9a57dcd8e12b51bcf71b7c1531b079f08b6ec3a9e6cac254bb2a3a487b7daeb4"
+  },
+  {
+    "path": "assets/desktop.ini",
+    "old": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046",
+    "current": null
+  },
+  {
+    "path": "constraints/desktop.ini",
+    "old": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046",
+    "current": null
+  },
+  {
+    "path": "desktop.ini",
+    "old": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046",
+    "current": null
+  },
+  {
+    "path": "docs/desktop.ini",
+    "old": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046",
+    "current": null
+  },
+  {
+    "path": "docs/validacao_offline_BASELINE_V516/desktop.ini",
+    "old": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046",
+    "current": null
+  },
+  {
+    "path": "rtl/assets/animation/desktop.ini",
+    "old": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046",
+    "current": null
+  },
+  {
+    "path": "rtl/assets/boot/desktop.ini",
+    "old": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046",
+    "current": null
+  },
+  {
+    "path": "rtl/assets/desktop.ini",
+    "old": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046",
+    "current": null
+  },
+  {
+    "path": "rtl/assets/stream/desktop.ini",
+    "old": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046",
+    "current": null
+  },
+  {
+    "path": "rtl/common/arithmetic/desktop.ini",
+    "old": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046",
+    "current": null
+  },
+  {
+    "path": "rtl/common/cdc/desktop.ini",
+    "old": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046",
+    "current": null
+  },
+  {
+    "path": "rtl/common/desktop.ini",
+    "old": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046",
+    "current": null
+  },
+  {
+    "path": "rtl/desktop.ini",
+    "old": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046",
+    "current": null
+  },
+  {
+    "path": "rtl/graphics/core/desktop.ini",
+    "old": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046",
+    "current": null
+  },
+  {
+    "path": "rtl/graphics/depth/desktop.ini",
+    "old": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046",
+    "current": null
+  },
+  {
+    "path": "rtl/graphics/desktop.ini",
+    "old": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046",
+    "current": null
+  },
+  {
+    "path": "rtl/graphics/pixel/desktop.ini",
+    "old": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046",
+    "current": null
+  },
+  {
+    "path": "rtl/graphics/raster/desktop.ini",
+    "old": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046",
+    "current": null
+  },
+  {
+    "path": "rtl/graphics/triangle/desktop.ini",
+    "old": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046",
+    "current": null
+  },
+  {
+    "path": "rtl/graphics/vertex/desktop.ini",
+    "old": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046",
+    "current": null
+  },
+  {
+    "path": "rtl/memory/arbiter/desktop.ini",
+    "old": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046",
+    "current": null
+  },
+  {
+    "path": "rtl/memory/desktop.ini",
+    "old": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046",
+    "current": null
+  },
+  {
+    "path": "rtl/memory/framebuffer/desktop.ini",
+    "old": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046",
+    "current": null
+  },
+  {
+    "path": "rtl/memory/interface/desktop.ini",
+    "old": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046",
+    "current": null
+  },
+  {
+    "path": "rtl/memory/video/desktop.ini",
+    "old": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046",
+    "current": null
+  },
+  {
+    "path": "rtl/platform/clock_reset/desktop.ini",
+    "old": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046",
+    "current": null
+  },
+  {
+    "path": "rtl/platform/desktop.ini",
+    "old": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046",
+    "current": null
+  },
+  {
+    "path": "rtl/platform/display/desktop.ini",
+    "old": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046",
+    "current": null
+  },
+  {
+    "path": "rtl/platform/input/desktop.ini",
+    "old": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046",
+    "current": null
+  },
+  {
+    "path": "rtl/scene/desktop.ini",
+    "old": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046",
+    "current": null
+  },
+  {
+    "path": "scripts/desktop.ini",
+    "old": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046",
+    "current": null
+  },
+  {
+    "path": "verification/data/desktop.ini",
+    "old": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046",
+    "current": null
+  },
+  {
+    "path": "verification/desktop.ini",
+    "old": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046",
+    "current": null
+  },
+  {
+    "path": "verification/models/desktop.ini",
+    "old": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046",
+    "current": null
+  },
+  {
+    "path": "verification/tb/Adaptive_Raster_TB.v",
+    "old": "1533ed7fc4939f0114ccecef199e6f5d591ba903db70dde12387f3df70c1d3a6",
+    "current": "cb0b7880133692b37ee1ce15e2debbcb041de3d5cec45861dfed6a9080f7be39"
+  },
+  {
+    "path": "verification/tb/Animation_TB.v",
+    "old": "ad37c67254cf3a6587d1cbf8c81fd678ca9a7167ae96455e45cb4aaf3c7941cd",
+    "current": "edad5f69eb09eafc1c2da2a268dda7196227ed11e3a37549257f781b80b2beb7"
+  },
+  {
+    "path": "verification/tb/desktop.ini",
+    "old": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046",
+    "current": null
+  }
+]

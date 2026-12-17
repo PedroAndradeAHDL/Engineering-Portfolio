@@ -1,0 +1,10 @@
+ALTERACOES:
+- PLL GPU: 50 MHz * 6/5 = 60 MHz, periodo 16.6667 ns. Referencia CLOCK_50 permanece 50 MHz. SSRAM110 e VGA40 preservadas; fases inalteradas no RTL e SDC original intacto. TimeQuest verifica 60 MHz, 110 MHz e 40 MHz, sem novas excecoes.
+- Attribute Setup: captura alinhamento/operandos e depois F0; +2 ciclos de preparacao; nega sinal no divisor sem duplicar magnitude. Radix-4 por subtracoes em paralelo contra D,2D,3D; normalizacao/latencia variavel preservadas.
+- Raster: cobertura equivalente por comparacao modular de 67 bits; selecao tardia dos tres estados de aresta; alinhamento inicial registrado. O encerramento derivado da cobertura e diferido por um ciclo apenas se o grupo vazio apos entrada nao puder terminar pela verificacao de sufixo. O grupo extra nao emite pixels; estado da proxima linha vem da base original. Grupo convencional pode continuar a cada ciclo, sem stalls.
+- DDA: soma de tres operandos via carry-save, modulo 2^64. Precisao e Z-buffer mantidos.
+- Vertex Projector: separa formatacao do produto e soma do centro, +1 ciclo. Divisor especializado/near plane mantidos.
+- Triangle Setup: produtos de 34 bits por quatro produtos parciais de 18 bits com registros e somas em pipeline; +2 ciclos por fase de multiplicacao. Outros usos do multiplicador mantem modo original.
+- Profiler: arvore de popcount balanceada. HUD, KEY0..3, switches, rotacao e animacao recalibrados para 60 MHz.
+- Nenhuma alteracao em memoria, native burst, 16 lanes, texturas, precisao, Z9 ou BIN.
+

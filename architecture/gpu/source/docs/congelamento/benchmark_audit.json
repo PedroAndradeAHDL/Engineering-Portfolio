@@ -1,0 +1,98 @@
+{
+  "status": "PASS_OFFLINE",
+  "original_sha256": "5a17aa242facc82357b4594dbe8536d46b0f5d6c445ea568d8a18a73b446386b",
+  "benchmark_sha256": "dad9e36af19be82343834c23662d2f6e24f8f571b39ab24157d66a222b9f3d94",
+  "combined_sha256": "1cf0d08afa88d9db243d530860622a56accb93b792262c44b70cf3956954ced2",
+  "words": 746140,
+  "faces": 106000,
+  "free_words": 40292,
+  "rtl_unchanged": 58,
+  "rtl_modified": [
+    "rtl/assets/boot/Asset_Bootloader.v",
+    "rtl/assets/boot/Asset_System.v",
+    "rtl/assets/boot/Model_Catalog.v",
+    "rtl/assets/boot/Model_DMA.v",
+    "rtl/platform/DE2i150_GPU_Top.v",
+    "rtl/scene/Scene_Controller.v",
+    "rtl/scene/Scene_Render_System.v"
+  ],
+  "rtl_added": [
+    "rtl/platform/input/Boot_Mode_Select.v"
+  ],
+  "projection": "Q16.16 reference approximation; not bit-exact RTL simulation",
+  "models": [
+    {
+      "id": 0,
+      "name": "GEOMETRY_01K_1X",
+      "faces": 1000,
+      "fragments": 480006,
+      "min_fragments": 379
+    },
+    {
+      "id": 1,
+      "name": "GEOMETRY_05K_1X",
+      "faces": 5000,
+      "fragments": 479766,
+      "min_fragments": 72
+    },
+    {
+      "id": 2,
+      "name": "GEOMETRY_10K_1X",
+      "faces": 10000,
+      "fragments": 479959,
+      "min_fragments": 33
+    },
+    {
+      "id": 3,
+      "name": "GEOMETRY_15K_1X",
+      "faces": 15000,
+      "fragments": 479598,
+      "min_fragments": 20
+    },
+    {
+      "id": 4,
+      "name": "RASTER_10K_2X",
+      "faces": 10000,
+      "fragments": 960116,
+      "min_fragments": 70
+    },
+    {
+      "id": 5,
+      "name": "RASTER_15K_2X",
+      "faces": 15000,
+      "fragments": 960403,
+      "min_fragments": 46
+    },
+    {
+      "id": 6,
+      "name": "RASTER_10K_4X",
+      "faces": 10000,
+      "fragments": 1919599,
+      "min_fragments": 146
+    },
+    {
+      "id": 7,
+      "name": "RASTER_15K_4X",
+      "faces": 15000,
+      "fragments": 1919627,
+      "min_fragments": 96
+    },
+    {
+      "id": 8,
+      "name": "RASTER_10K_8X",
+      "faces": 10000,
+      "fragments": 3839833,
+      "min_fragments": 300
+    },
+    {
+      "id": 9,
+      "name": "RASTER_15K_8X",
+      "faces": 15000,
+      "fragments": 3840249,
+      "min_fragments": 195
+    }
+  ],
+  "modelsim": "PENDING",
+  "quartus": "PENDING",
+  "hardware": "PENDING"
+}

@@ -1,0 +1,20 @@
+{
+  "status": "PASS_STATIC",
+  "rtl_modules": 66,
+  "rtl_files": 66,
+  "reachable_modules": 66,
+  "static_rtl_instance_sites": 95,
+  "static_sim_instance_sites": 228,
+  "testbench_roots": 42,
+  "verification_support_files": 3,
+  "board_assignments": 553,
+  "board_assignments_sha256": "a6045eafa3c6f742a4909324df3d67bf314d108f99761575d02ca9613c012466",
+  "timing_optimization_profile": [
+    "set_global_assignment -name PHYSICAL_SYNTHESIS_EFFORT EXTRA",
+    "set_global_assignment -name PHYSICAL_SYNTHESIS_REGISTER_DUPLICATION ON",
+    "set_global_assignment -name ROUTER_EFFORT_MULTIPLIER 2.0",
+    "set_global_assignment -name FINAL_PLACEMENT_OPTIMIZATION ALWAYS"
+  ],
+  "rtl_simulation": "PENDING",
+  "quartus": "PENDING"
+}

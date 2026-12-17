@@ -1,0 +1,11 @@
+{
+  "status": "PASS_SOFTWARE_MODEL",
+  "masks": 65536,
+  "word_transactions": 245760,
+  "stalled_cycles": 82136,
+  "groups_checked": 30000,
+  "texture": "16x4096x16 TDP halves; actual Fitter and vendor simulation pending",
+  "rtl_simulation": "PENDING",
+  "quartus": "PENDING"
+}
+PASS_LANE16_SOFTWARE_MODEL (not RTL simulation)

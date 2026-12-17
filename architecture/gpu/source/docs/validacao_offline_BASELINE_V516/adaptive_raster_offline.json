@@ -1,0 +1,12 @@
+{
+  "status": "PASS_SOFTWARE_MODEL",
+  "triangles": 431,
+  "bbox_groups": 133169,
+  "adaptive_steps": 70165,
+  "jump4": 9388,
+  "early_rows": 6600,
+  "nonempty_groups": 42120,
+  "dda_cases": 20000,
+  "rtl": "PENDING",
+  "quartus": "PENDING"
+}

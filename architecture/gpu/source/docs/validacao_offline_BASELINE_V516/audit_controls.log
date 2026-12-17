@@ -1,0 +1,41 @@
+{
+  "status": "PASS_OFFLINE",
+  "models": 25,
+  "faces": 90590,
+  "words": 768282,
+  "free_words": 18150,
+  "tracks": 260,
+  "pose_records_checked": 24632,
+  "active_vertex_instances_checked": 2804448,
+  "q3_9_min": -1498,
+  "q3_9_max": 1665,
+  "rtl_vectors": 2118,
+  "frozen_image": "SHA256_IDENTICAL",
+  "rtl_simulation": "PENDING",
+  "timing": "PENDING",
+  "sha256": "5a17aa242facc82357b4594dbe8536d46b0f5d6c445ea568d8a18a73b446386b"
+}
+PASS_ASSETS_AUDIT
+{
+  "status": "PASS_OFFLINE",
+  "bin_sha256": "5a17aa242facc82357b4594dbe8536d46b0f5d6c445ea568d8a18a73b446386b",
+  "pin_assignments": "PASS",
+  "rotation_radius_by_model": {
+    "21": 2.3584257325672047,
+    "22": 2.220929002639577,
+    "23": 4.169640560622121
+  },
+  "mechanical_min_z": {
+    "21": 3.75,
+    "22": 3.75,
+    "23": 4.5
+  },
+  "min_depth_conservative": {
+    "21": 1.3815742674327953,
+    "22": 1.519070997360423,
+    "23": 0.3203594393778786
+  },
+  "rtl_simulation": "PENDING",
+  "timing": "PENDING"
+}
+PASS_CONTROLS_OFFLINE
