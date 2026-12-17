@@ -1,0 +1,126 @@
+----------------
+; Command Info ;
+----------------
+Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 15.883 
+
+Tcl Command:
+    report_timing -setup -file C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/CDC_SWAP_setup.rpt -from [get_registers {Scene_Render_System:u_demo|GPU:u_gpu|SSRAM_Framebuffer_System:u_external_video|Framebuffer_Write_Port:u_gpu_fb_port|ack_meta}] -to [get_registers {Scene_Render_System:u_demo|GPU:u_gpu|SSRAM_Framebuffer_System:u_external_video|Framebuffer_Write_Port:u_gpu_fb_port|ack_sync}] -npaths 1 -detail full_path
+
+Options:
+    -from [get_registers {Scene_Render_System:u_demo|GPU:u_gpu|SSRAM_Framebuffer_System:u_external_video|Framebuffer_Write_Port:u_gpu_fb_port|ack_meta}] 
+    -to [get_registers {Scene_Render_System:u_demo|GPU:u_gpu|SSRAM_Framebuffer_System:u_external_video|Framebuffer_Write_Port:u_gpu_fb_port|ack_sync}] 
+    -setup 
+    -npaths 1 
+    -detail full_path 
+    -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/CDC_SWAP_setup.rpt} 
+
+Delay Model:
+    Slow 1200mV 0C Model
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Summary of Paths                                                                                                                                                                                                                                                                                                                                                                                        ;
++--------+------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------+--------------------------------------------+--------------+------------+------------+
+; Slack  ; From Node                                                                                                                    ; To Node                                                                                                                      ; Launch Clock                               ; Latch Clock                                ; Relationship ; Clock Skew ; Data Delay ;
++--------+------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------+--------------------------------------------+--------------+------------+------------+
+; 15.883 ; Scene_Render_System:u_demo|GPU:u_gpu|SSRAM_Framebuffer_System:u_external_video|Framebuffer_Write_Port:u_gpu_fb_port|ack_meta ; Scene_Render_System:u_demo|GPU:u_gpu|SSRAM_Framebuffer_System:u_external_video|Framebuffer_Write_Port:u_gpu_fb_port|ack_sync ; u_pll|u_gpu_pll|auto_generated|pll1|clk[0] ; u_pll|u_gpu_pll|auto_generated|pll1|clk[0] ; 16.666       ; -0.080     ; 0.702      ;
++--------+------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------+--------------------------------------------+--------------+------------+------------+
+
+Path #1: Setup slack is 15.883 
+===============================================================================
++---------------------------------------------------------------------------------------------------------------------------------------------------+
+; Path Summary                                                                                                                                      ;
++--------------------+------------------------------------------------------------------------------------------------------------------------------+
+; Property           ; Value                                                                                                                        ;
++--------------------+------------------------------------------------------------------------------------------------------------------------------+
+; From Node          ; Scene_Render_System:u_demo|GPU:u_gpu|SSRAM_Framebuffer_System:u_external_video|Framebuffer_Write_Port:u_gpu_fb_port|ack_meta ;
+; To Node            ; Scene_Render_System:u_demo|GPU:u_gpu|SSRAM_Framebuffer_System:u_external_video|Framebuffer_Write_Port:u_gpu_fb_port|ack_sync ;
+; Launch Clock       ; u_pll|u_gpu_pll|auto_generated|pll1|clk[0]                                                                                   ;
+; Latch Clock        ; u_pll|u_gpu_pll|auto_generated|pll1|clk[0]                                                                                   ;
+; Data Arrival Time  ; 1.221                                                                                                                        ;
+; Data Required Time ; 17.104                                                                                                                       ;
+; Slack              ; 15.883                                                                                                                       ;
++--------------------+------------------------------------------------------------------------------------------------------------------------------+
+
++--------------------------------------------------------------------------------------+
+; Statistics                                                                           ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+; Property               ; Value  ; Count ; Total Delay ; % of Total ; Min    ; Max    ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+; Setup Relationship     ; 16.666 ;       ;             ;            ;        ;        ;
+; Clock Skew             ; -0.080 ;       ;             ;            ;        ;        ;
+; Data Delay             ; 0.702  ;       ;             ;            ;        ;        ;
+; Number of Logic Levels ;        ; 1     ;             ;            ;        ;        ;
+; Physical Delays        ;        ;       ;             ;            ;        ;        ;
+;  Arrival Path          ;        ;       ;             ;            ;        ;        ;
+;   Clock                ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 4     ; 6.207       ; 84         ; 0.000  ; 2.524  ;
+;    Cell                ;        ; 4     ; 1.170       ; 16         ; 0.000  ; 0.624  ;
+;    PLL Compensation    ;        ; 1     ; -6.858      ; 0          ; -6.858 ; -6.858 ;
+;   Data                 ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 2     ; 0.289       ; 41         ; 0.000  ; 0.289  ;
+;    Cell                ;        ; 3     ; 0.200       ; 28         ; 0.000  ; 0.110  ;
+;    uTco                ;        ; 1     ; 0.213       ; 30         ; 0.213  ; 0.213  ;
+;  Required Path         ;        ;       ;             ;            ;        ;        ;
+;   Clock                ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 4     ; 5.959       ; 84         ; 0.000  ; 2.423  ;
+;    Cell                ;        ; 4     ; 1.131       ; 16         ; 0.000  ; 0.624  ;
+;    PLL Compensation    ;        ; 1     ; -7.034      ; 0          ; -7.034 ; -7.034 ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+Note: Negative delays are omitted from totals when calculating percentages
+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Arrival Path                                                                                                                                                                            ;
++----------+----------+----+------+--------+--------------------+------------------------------------------------------------------------------------------------------------------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location           ; Element                                                                                                                      ;
++----------+----------+----+------+--------+--------------------+------------------------------------------------------------------------------------------------------------------------------+
+; 0.000    ; 0.000    ;    ;      ;        ;                    ; launch edge time                                                                                                             ;
+; 0.519    ; 0.519    ;    ;      ;        ;                    ; clock path                                                                                                                   ;
+;   0.000  ;   0.000  ;    ;      ;        ;                    ; source latency                                                                                                               ;
+;   0.000  ;   0.000  ;    ;      ; 1      ; PIN_AJ16           ; CLOCK_50                                                                                                                     ;
+;   0.000  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X57_Y0_N8   ; CLOCK_50~input|i                                                                                                             ;
+;   0.624  ;   0.624  ; RR ; CELL ; 2      ; IOIBUF_X57_Y0_N8   ; CLOCK_50~input|o                                                                                                             ;
+;   3.148  ;   2.524  ; RR ; IC   ; 1      ; PLL_1              ; u_pll|u_gpu_pll|auto_generated|pll1|inclk[0]                                                                                 ;
+;   -3.710 ;   -6.858 ; RR ; COMP ; 3      ; PLL_1              ; u_pll|u_gpu_pll|auto_generated|pll1|observablevcoout                                                                         ;
+;   -3.710 ;   0.000  ; RR ; CELL ; 1      ; PLL_1              ; u_pll|u_gpu_pll|auto_generated|pll1|clk[0]                                                                                   ;
+;   -1.526 ;   2.184  ; RR ; IC   ; 1      ; CLKCTRL_G29        ; u_pll|u_gpu_pll|auto_generated|clk[0]~clkctrl|inclk[0]                                                                       ;
+;   -1.526 ;   0.000  ; RR ; CELL ; 36048  ; CLKCTRL_G29        ; u_pll|u_gpu_pll|auto_generated|clk[0]~clkctrl|outclk                                                                         ;
+;   -0.027 ;   1.499  ; RR ; IC   ; 1      ; FF_X47_Y65_N13     ; u_demo|u_gpu|u_external_video|u_gpu_fb_port|ack_meta|clk                                                                     ;
+;   0.519  ;   0.546  ; RR ; CELL ; 1      ; FF_X47_Y65_N13     ; Scene_Render_System:u_demo|GPU:u_gpu|SSRAM_Framebuffer_System:u_external_video|Framebuffer_Write_Port:u_gpu_fb_port|ack_meta ;
+; 1.221    ; 0.702    ;    ;      ;        ;                    ; data path                                                                                                                    ;
+;   0.732  ;   0.213  ;    ; uTco ; 1      ; FF_X47_Y65_N13     ; Scene_Render_System:u_demo|GPU:u_gpu|SSRAM_Framebuffer_System:u_external_video|Framebuffer_Write_Port:u_gpu_fb_port|ack_meta ;
+;   0.732  ;   0.000  ; FF ; CELL ; 1      ; FF_X47_Y65_N13     ; u_demo|u_gpu|u_external_video|u_gpu_fb_port|ack_meta|q                                                                       ;
+;   1.021  ;   0.289  ; FF ; IC   ; 1      ; LCCOMB_X47_Y65_N10 ; u_demo|u_gpu|u_external_video|u_gpu_fb_port|ack_sync~feeder|datad                                                            ;
+;   1.131  ;   0.110  ; FF ; CELL ; 1      ; LCCOMB_X47_Y65_N10 ; u_demo|u_gpu|u_external_video|u_gpu_fb_port|ack_sync~feeder|combout                                                          ;
+;   1.131  ;   0.000  ; FF ; IC   ; 1      ; FF_X47_Y65_N11     ; u_demo|u_gpu|u_external_video|u_gpu_fb_port|ack_sync|d                                                                       ;
+;   1.221  ;   0.090  ; FF ; CELL ; 1      ; FF_X47_Y65_N11     ; Scene_Render_System:u_demo|GPU:u_gpu|SSRAM_Framebuffer_System:u_external_video|Framebuffer_Write_Port:u_gpu_fb_port|ack_sync ;
++----------+----------+----+------+--------+--------------------+------------------------------------------------------------------------------------------------------------------------------+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Required Path                                                                                                                                                                         ;
++----------+----------+----+------+--------+------------------+------------------------------------------------------------------------------------------------------------------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location         ; Element                                                                                                                      ;
++----------+----------+----+------+--------+------------------+------------------------------------------------------------------------------------------------------------------------------+
+; 16.666   ; 16.666   ;    ;      ;        ;                  ; latch edge time                                                                                                              ;
+; 17.105   ; 0.439    ;    ;      ;        ;                  ; clock path                                                                                                                   ;
+;   16.666 ;   0.000  ;    ;      ;        ;                  ; source latency                                                                                                               ;
+;   16.666 ;   0.000  ;    ;      ; 1      ; PIN_AJ16         ; CLOCK_50                                                                                                                     ;
+;   16.666 ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X57_Y0_N8 ; CLOCK_50~input|i                                                                                                             ;
+;   17.290 ;   0.624  ; RR ; CELL ; 2      ; IOIBUF_X57_Y0_N8 ; CLOCK_50~input|o                                                                                                             ;
+;   19.713 ;   2.423  ; RR ; IC   ; 1      ; PLL_1            ; u_pll|u_gpu_pll|auto_generated|pll1|inclk[0]                                                                                 ;
+;   12.679 ;   -7.034 ; RR ; COMP ; 3      ; PLL_1            ; u_pll|u_gpu_pll|auto_generated|pll1|observablevcoout                                                                         ;
+;   12.679 ;   0.000  ; RR ; CELL ; 1      ; PLL_1            ; u_pll|u_gpu_pll|auto_generated|pll1|clk[0]                                                                                   ;
+;   14.776 ;   2.097  ; RR ; IC   ; 1      ; CLKCTRL_G29      ; u_pll|u_gpu_pll|auto_generated|clk[0]~clkctrl|inclk[0]                                                                       ;
+;   14.776 ;   0.000  ; RR ; CELL ; 36048  ; CLKCTRL_G29      ; u_pll|u_gpu_pll|auto_generated|clk[0]~clkctrl|outclk                                                                         ;
+;   16.215 ;   1.439  ; RR ; IC   ; 1      ; FF_X47_Y65_N11   ; u_demo|u_gpu|u_external_video|u_gpu_fb_port|ack_sync|clk                                                                     ;
+;   16.722 ;   0.507  ; RR ; CELL ; 1      ; FF_X47_Y65_N11   ; Scene_Render_System:u_demo|GPU:u_gpu|SSRAM_Framebuffer_System:u_external_video|Framebuffer_Write_Port:u_gpu_fb_port|ack_sync ;
+;   17.105 ;   0.383  ;    ;      ;        ;                  ; clock pessimism removed                                                                                                      ;
+; 17.085   ; -0.020   ;    ;      ;        ;                  ; clock uncertainty                                                                                                            ;
+; 17.104   ; 0.019    ;    ; uTsu ; 1      ; FF_X47_Y65_N11   ; Scene_Render_System:u_demo|GPU:u_gpu|SSRAM_Framebuffer_System:u_external_video|Framebuffer_Write_Port:u_gpu_fb_port|ack_sync ;
++----------+----------+----+------+--------+------------------+------------------------------------------------------------------------------------------------------------------------------+
+
+----------------------------
+; Extra Fitter Information ;
+----------------------------
+HTML report is unavailable in plain text report export.
+
+

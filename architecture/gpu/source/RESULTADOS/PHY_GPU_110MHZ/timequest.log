@@ -1,0 +1,855 @@
+Info: *******************************************************************
+Info: Running Quartus Prime Timing Analyzer
+    Info: Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+    Info: Copyright (C) 2018  Intel Corporation. All rights reserved.
+    Info: Your use of Intel Corporation's design tools, logic functions 
+    Info: and other software and tools, and its AMPP partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Intel Program License 
+    Info: Subscription Agreement, the Intel Quartus Prime License Agreement,
+    Info: the Intel FPGA IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Intel and sold by Intel or its authorized distributors.  Please
+    Info: refer to the applicable agreement for further details.
+    Info: Processing started: Fri Dec 04 11:23:10 2026
+Info: Command: quartus_sta -t C:\Users\__Arsthon_Allow\_OffLine_Folder\GPU_V517\scripts\run_sta.tcl _GPU C:\Users\__Arsthon_Allow\_OffLine_Folder\GPU_V517\RESULTADOS\PHY_GPU_110MHZ\timing
+Info: Quartus(args): _GPU {C:\Users\__Arsthon_Allow\_OffLine_Folder\GPU_V517\RESULTADOS\PHY_GPU_110MHZ\timing}
+Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+Info (20030): Parallel compilation is enabled and will use 16 of the 16 processors detected
+Info (21076): High junction temperature operating condition is not set. Assuming a default value of '85'.
+Info (21076): Low junction temperature operating condition is not set. Assuming a default value of '0'.
+Info (332164): Evaluating HDL-embedded SDC commands
+    Info (332165): Entity dcfifo_02n1
+        Info (332166): set_false_path -from *rdptr_g* -to *ws_dgrp|dffpipe_rd9:dffpipe9|dffe10a* 
+        Info (332166): set_false_path -from *delayed_wrptr_g* -to *rs_dgwp|dffpipe_qd9:dffpipe6|dffe7a* 
+    Info (332165): Entity dcfifo_0vm1
+        Info (332166): set_false_path -from *rdptr_g* -to *ws_dgrp|dffpipe_hd9:dffpipe9|dffe10a* 
+        Info (332166): set_false_path -from *delayed_wrptr_g* -to *rs_dgwp|dffpipe_gd9:dffpipe6|dffe7a* 
+    Info (332165): Entity dcfifo_50n1
+        Info (332166): set_false_path -from *rdptr_g* -to *ws_dgrp|dffpipe_ld9:dffpipe15|dffe16a* 
+        Info (332166): set_false_path -from *delayed_wrptr_g* -to *rs_dgwp|dffpipe_kd9:dffpipe12|dffe13a* 
+    Info (332165): Entity dcfifo_76n1
+        Info (332166): set_false_path -from *rdptr_g* -to *ws_dgrp|dffpipe_se9:dffpipe15|dffe16a* 
+        Info (332166): set_false_path -from *delayed_wrptr_g* -to *rs_dgwp|dffpipe_re9:dffpipe12|dffe13a* 
+    Info (332165): Entity dcfifo_b0n1
+        Info (332166): set_false_path -from *rdptr_g* -to *ws_dgrp|dffpipe_nd9:dffpipe9|dffe10a* 
+        Info (332166): set_false_path -from *delayed_wrptr_g* -to *rs_dgwp|dffpipe_md9:dffpipe6|dffe7a* 
+    Info (332165): Entity dcfifo_i5n1
+        Info (332166): set_false_path -from *rdptr_g* -to *ws_dgrp|dffpipe_qe9:dffpipe15|dffe16a* 
+        Info (332166): set_false_path -from *delayed_wrptr_g* -to *rs_dgwp|dffpipe_pe9:dffpipe12|dffe13a* 
+    Info (332165): Entity dcfifo_mum1
+        Info (332166): set_false_path -from *rdptr_g* -to *ws_dgrp|dffpipe_pd9:dffpipe9|dffe10a* 
+        Info (332166): set_false_path -from *delayed_wrptr_g* -to *rs_dgwp|dffpipe_od9:dffpipe6|dffe7a* 
+    Info (332165): Entity dcfifo_oum1
+        Info (332166): set_false_path -from *rdptr_g* -to *ws_dgrp|dffpipe_dd9:dffpipe15|dffe16a* 
+        Info (332166): set_false_path -from *delayed_wrptr_g* -to *rs_dgwp|dffpipe_cd9:dffpipe12|dffe13a* 
+    Info (332165): Entity dcfifo_qum1
+        Info (332166): set_false_path -from *rdptr_g* -to *ws_dgrp|dffpipe_jd9:dffpipe9|dffe10a* 
+        Info (332166): set_false_path -from *delayed_wrptr_g* -to *rs_dgwp|dffpipe_id9:dffpipe6|dffe7a* 
+    Info (332165): Entity dcfifo_uum1
+        Info (332166): set_false_path -from *rdptr_g* -to *ws_dgrp|dffpipe_fd9:dffpipe9|dffe10a* 
+        Info (332166): set_false_path -from *delayed_wrptr_g* -to *rs_dgwp|dffpipe_ed9:dffpipe6|dffe7a* 
+Info (332104): Reading SDC File: 'constraints/GPU.sdc'
+Info (332110): Deriving PLL clocks
+    Info (332110): create_generated_clock -source {u_pll|u_gpu_pll|auto_generated|pll1|inclk[0]} -divide_by 5 -multiply_by 6 -duty_cycle 50.00 -name {u_pll|u_gpu_pll|auto_generated|pll1|clk[0]} {u_pll|u_gpu_pll|auto_generated|pll1|clk[0]}
+    Info (332110): create_generated_clock -source {u_pll|u_gpu_pll|auto_generated|pll1|inclk[0]} -divide_by 5 -multiply_by 4 -duty_cycle 50.00 -name {u_pll|u_gpu_pll|auto_generated|pll1|clk[2]} {u_pll|u_gpu_pll|auto_generated|pll1|clk[2]}
+    Info (332110): create_generated_clock -source {u_pll|u_gpu_pll|auto_generated|pll1|inclk[0]} -divide_by 5 -multiply_by 4 -phase 180.00 -duty_cycle 50.00 -name {u_pll|u_gpu_pll|auto_generated|pll1|clk[3]} {u_pll|u_gpu_pll|auto_generated|pll1|clk[3]}
+    Info (332110): create_generated_clock -source {u_pll|u_altpll|auto_generated|pll1|inclk[0]} -divide_by 5 -multiply_by 11 -phase 297.00 -duty_cycle 50.00 -name {u_pll|u_altpll|auto_generated|pll1|clk[0]} {u_pll|u_altpll|auto_generated|pll1|clk[0]}
+    Info (332110): create_generated_clock -source {u_pll|u_altpll|auto_generated|pll1|inclk[0]} -divide_by 5 -multiply_by 11 -phase 333.00 -duty_cycle 50.00 -name {u_pll|u_altpll|auto_generated|pll1|clk[1]} {u_pll|u_altpll|auto_generated|pll1|clk[1]}
+    Info (332110): create_generated_clock -source {u_pll|u_altpll|auto_generated|pll1|inclk[0]} -divide_by 5 -multiply_by 11 -duty_cycle 50.00 -name {u_pll|u_altpll|auto_generated|pll1|clk[4]} {u_pll|u_altpll|auto_generated|pll1|clk[4]}
+Info (332151): Clock uncertainty is not calculated until you update the timing netlist.
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_boot_bridge|u_response|u_fifo|auto_generated|rdaclr|dffe10a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_boot_bridge|u_response|u_fifo|auto_generated|rdaclr|dffe11a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_boot_bridge|u_response|u_fifo|auto_generated|wraclr|dffe10a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_boot_bridge|u_response|u_fifo|auto_generated|wraclr|dffe11a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_boot_bridge|u_response|wr_release[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_boot_bridge|u_response|wr_release[1]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_boot_bridge|u_response|wr_release[2]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_boot_bridge|u_response|wr_release[3]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_boot_bridge|u_request|u_fifo|auto_generated|rdaclr|dffe10a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_boot_bridge|u_request|u_fifo|auto_generated|rdaclr|dffe11a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_boot_bridge|u_request|u_fifo|auto_generated|wraclr|dffe10a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_boot_bridge|u_request|u_fifo|auto_generated|wraclr|dffe11a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_boot_bridge|u_request|rd_release[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_boot_bridge|u_request|rd_release[1]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_boot_bridge|u_request|rd_release[2]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_boot_bridge|u_request|rd_release[3]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_reset_mem|sync_ff[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_reset_mem|sync_ff[1]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_reset_mem|sync_ff[2]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_reset|sync_ff[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_reset|sync_ff[1]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_reset|sync_ff[2]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_flash_bridge|u_response|u_fifo|auto_generated|rdaclr|dffe10a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_flash_bridge|u_response|u_fifo|auto_generated|rdaclr|dffe11a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_flash_bridge|u_response|u_fifo|auto_generated|wraclr|dffe10a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_flash_bridge|u_response|u_fifo|auto_generated|wraclr|dffe11a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_flash_bridge|u_request|u_fifo|auto_generated|rdaclr|dffe10a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_flash_bridge|u_request|u_fifo|auto_generated|rdaclr|dffe11a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_flash_bridge|u_request|u_fifo|auto_generated|wraclr|dffe10a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_flash_bridge|u_request|u_fifo|auto_generated|wraclr|dffe11a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_flash_bridge|u_request|wr_release[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_flash_bridge|u_request|wr_release[1]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_flash_bridge|u_request|wr_release[2]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_flash_bridge|u_request|wr_release[3]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|u_gpu|u_external_video|u_gpu_cmd_fifo|u_fifo|auto_generated|rdaclr|dffe10a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|u_gpu|u_external_video|u_gpu_cmd_fifo|u_fifo|auto_generated|rdaclr|dffe11a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|u_gpu|u_external_video|u_gpu_cmd_fifo|u_fifo|auto_generated|wraclr|dffe10a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|u_gpu|u_external_video|u_gpu_cmd_fifo|u_fifo|auto_generated|wraclr|dffe11a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|u_gpu|u_external_video|u_gpu_cmd_fifo|wr_release[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|u_gpu|u_external_video|u_gpu_cmd_fifo|wr_release[1]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|u_gpu|u_external_video|u_gpu_cmd_fifo|wr_release[2]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|u_gpu|u_external_video|u_gpu_cmd_fifo|wr_release[3]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|u_cdc|u_requests|wr_release[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|u_cdc|u_requests|wr_release[1]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|u_cdc|u_requests|wr_release[2]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|u_cdc|u_requests|wr_release[3]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|u_cdc|u_requests|u_fifo|auto_generated|wraclr|dffe10a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|u_cdc|u_requests|u_fifo|auto_generated|wraclr|dffe11a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|u_cdc|u_responses|u_fifo|auto_generated|rdaclr|dffe10a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|u_cdc|u_responses|u_fifo|auto_generated|rdaclr|dffe11a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|u_cdc|u_responses|u_fifo|auto_generated|wraclr|dffe10a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|u_cdc|u_responses|u_fifo|auto_generated|wraclr|dffe11a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|u_cdc|u_responses|wr_release[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|u_cdc|u_responses|wr_release[1]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|u_cdc|u_responses|wr_release[2]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|u_cdc|u_responses|wr_release[3]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|u_cdc|u_responses|rd_release[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|u_cdc|u_responses|rd_release[1]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|u_cdc|u_responses|rd_release[2]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|u_cdc|u_responses|rd_release[3]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|u_cdc|u_requests|u_fifo|auto_generated|rdaclr|dffe10a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|u_cdc|u_requests|u_fifo|auto_generated|rdaclr|dffe11a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|u_cdc|u_requests|rd_release[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|u_cdc|u_requests|rd_release[1]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|u_cdc|u_requests|rd_release[2]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|u_cdc|u_requests|rd_release[3]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|u_gpu|u_external_video|u_video_fifo|u_fifo|auto_generated|wraclr|dffe10a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|u_gpu|u_external_video|u_video_fifo|u_fifo|auto_generated|wraclr|dffe11a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|u_gpu|u_external_video|u_video_fifo|u_fifo|auto_generated|rdaclr|dffe10a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|u_gpu|u_external_video|u_video_fifo|u_fifo|auto_generated|rdaclr|dffe11a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_reset_vga|sync_ff[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_reset_vga|sync_ff[1]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_reset_vga|sync_ff[2]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|u_gpu|u_external_video|u_video_fifo|wr_release[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|u_gpu|u_external_video|u_video_fifo|wr_release[1]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|u_gpu|u_external_video|u_video_fifo|wr_release[2]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|u_gpu|u_external_video|u_video_fifo|wr_release[3]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|u_gpu|u_external_video|u_video_fifo|rd_release[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|u_gpu|u_external_video|u_video_fifo|rd_release[1]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|u_gpu|u_external_video|u_video_fifo|rd_release[2]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|u_gpu|u_external_video|u_video_fifo|rd_release[3]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|u_gpu|u_external_video|u_gpu_cmd_fifo|rd_release[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|u_gpu|u_external_video|u_gpu_cmd_fifo|rd_release[1]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|u_gpu|u_external_video|u_gpu_cmd_fifo|rd_release[2]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|u_gpu|u_external_video|u_gpu_cmd_fifo|rd_release[3]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_flash_bridge|u_request|rd_release[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_flash_bridge|u_request|rd_release[1]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_flash_bridge|u_request|rd_release[2]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_flash_bridge|u_request|rd_release[3]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_flash_bridge|u_response|wr_release[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_flash_bridge|u_response|wr_release[1]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_flash_bridge|u_response|wr_release[2]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_flash_bridge|u_response|wr_release[3]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_flash_bridge|u_response|rd_release[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_flash_bridge|u_response|rd_release[1]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_flash_bridge|u_response|rd_release[2]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_flash_bridge|u_response|rd_release[3]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_boot_bridge|u_request|wr_release[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_boot_bridge|u_request|wr_release[1]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_boot_bridge|u_request|wr_release[2]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_boot_bridge|u_request|wr_release[3]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_boot_bridge|u_response|rd_release[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_boot_bridge|u_response|rd_release[1]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_boot_bridge|u_response|rd_release[2]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.u_boot_bridge|u_response|rd_release[3]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_performance_fifo|u_fifo|auto_generated|wraclr|dffe10a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_performance_fifo|u_fifo|auto_generated|wraclr|dffe11a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_performance_fifo|u_fifo|auto_generated|rdaclr|dffe10a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_performance_fifo|u_fifo|auto_generated|rdaclr|dffe11a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_performance_fifo|rd_release[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_performance_fifo|rd_release[1]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_performance_fifo|rd_release[2]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_performance_fifo|rd_release[3]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_performance_fifo|wr_release[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_performance_fifo|wr_release[1]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_performance_fifo|wr_release[2]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_performance_fifo|wr_release[3]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_performance_counter|u_profile_mem_fifo|u_fifo|auto_generated|rdaclr|dffe10a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_performance_counter|u_profile_mem_fifo|u_fifo|auto_generated|rdaclr|dffe11a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_performance_counter|u_profile_mem_fifo|u_fifo|auto_generated|wraclr|dffe10a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_performance_counter|u_profile_mem_fifo|u_fifo|auto_generated|wraclr|dffe11a[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_performance_counter|u_profile_mem_fifo|wr_release[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_performance_counter|u_profile_mem_fifo|wr_release[1]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_performance_counter|u_profile_mem_fifo|wr_release[2]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_performance_counter|u_profile_mem_fifo|wr_release[3]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_performance_counter|u_profile_mem_fifo|rd_release[0]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_performance_counter|u_profile_mem_fifo|rd_release[1]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_performance_counter|u_profile_mem_fifo|rd_release[2]|clrn
+ASYNC RESET SYNC CLEAR ONLY: u_performance_counter|u_profile_mem_fifo|rd_release[3]|clrn
+RESET_SYNC_CLEAR_COUNT=129
+VIDEO_CDC_FIRST_STAGE_COUNT=2
+BOOT/SWAP CDC FIRST STAGE ONLY: BOOT (1 source names) -> Scene_Render_System:u_demo|Asset_System:Gen_BootSystem.u_boot_system|g_boot_cdc.done_meta
+BOOT/SWAP CDC FIRST STAGE ONLY: SWAP (1 source names) -> Scene_Render_System:u_demo|GPU:u_gpu|SSRAM_Framebuffer_System:u_external_video|Framebuffer_Write_Port:u_gpu_fb_port|ack_meta
+BOOT_SWAP_CDC_FIRST_STAGE_COUNT=2
+PROFILE_SW17_FIRST_STAGE_COUNT=1
+BENCH_SW16_FIRST_STAGE_COUNT=1
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+CLOCK u_pll|u_altpll|auto_generated|pll1|clk[4] PERIOD=9.090 WAVEFORM=0.000 4.545 
+CLOCK u_pll|u_altpll|auto_generated|pll1|clk[1] PERIOD=9.090 WAVEFORM=8.408 12.953 
+CLOCK SSRAM_CLK_PAD PERIOD=9.090 WAVEFORM=8.408 12.953 
+CLOCK u_pll|u_altpll|auto_generated|pll1|clk[0] PERIOD=9.090 WAVEFORM=7.499 12.044 
+ACTUAL_PHASE_NS=8.408 RX_PHASE_NS=7.499 CONTROLLER_HIGH_NS=4.545 PAD_PHASE_NS=8.408
+RX_INTERVAL_NS=8.18190909091
+Info (21077): Core supply voltage is 1.2V
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+Info (332115): Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 7.789
+    Info (332115): -from [get_registers {Scene_Render_System:u_demo|Asset_System:Gen_BootSystem.u_boot_system|g_boot_cdc.done_meta}]
+    Info (332115): -to [get_registers {Scene_Render_System:u_demo|Asset_System:Gen_BootSystem.u_boot_system|g_boot_cdc.done_sync}]
+    Info (332115): -setup
+    Info (332115): -npaths 1
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/CDC_BOOT_setup.rpt}
+Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.828
+    Info (332115): -from [get_registers {Scene_Render_System:u_demo|Asset_System:Gen_BootSystem.u_boot_system|g_boot_cdc.done_meta}]
+    Info (332115): -to [get_registers {Scene_Render_System:u_demo|Asset_System:Gen_BootSystem.u_boot_system|g_boot_cdc.done_sync}]
+    Info (332115): -hold
+    Info (332115): -npaths 1
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/CDC_BOOT_hold.rpt}
+Info (332115): Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 15.795
+    Info (332115): -from [get_registers {Scene_Render_System:u_demo|GPU:u_gpu|SSRAM_Framebuffer_System:u_external_video|Framebuffer_Write_Port:u_gpu_fb_port|ack_meta}]
+    Info (332115): -to [get_registers {Scene_Render_System:u_demo|GPU:u_gpu|SSRAM_Framebuffer_System:u_external_video|Framebuffer_Write_Port:u_gpu_fb_port|ack_sync}]
+    Info (332115): -setup
+    Info (332115): -npaths 1
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/CDC_SWAP_setup.rpt}
+Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.418
+    Info (332115): -from [get_registers {Scene_Render_System:u_demo|GPU:u_gpu|SSRAM_Framebuffer_System:u_external_video|Framebuffer_Write_Port:u_gpu_fb_port|ack_meta}]
+    Info (332115): -to [get_registers {Scene_Render_System:u_demo|GPU:u_gpu|SSRAM_Framebuffer_System:u_external_video|Framebuffer_Write_Port:u_gpu_fb_port|ack_sync}]
+    Info (332115): -hold
+    Info (332115): -npaths 1
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/CDC_SWAP_hold.rpt}
+Info (332115): Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 23.929
+    Info (332115): -from [get_registers {*VGA_HUD:u_vga_hud|profile_meta}]
+    Info (332115): -to [get_registers {*VGA_HUD:u_vga_hud|profile_sync}]
+    Info (332115): -setup
+    Info (332115): -npaths 1
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/CDC_SW17_setup.rpt}
+Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.578
+    Info (332115): -from [get_registers {*VGA_HUD:u_vga_hud|profile_meta}]
+    Info (332115): -to [get_registers {*VGA_HUD:u_vga_hud|profile_sync}]
+    Info (332115): -hold
+    Info (332115): -npaths 1
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/CDC_SW17_hold.rpt}
+PROFILE_SW17_SECOND_STAGE_PASS=SLOW_85
+Info (332115): Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 15.790
+    Info (332115): -from [get_registers {*Boot_Mode_Select:u_boot_mode|mode_meta}]
+    Info (332115): -to [get_registers {*Boot_Mode_Select:u_boot_mode|mode_sync}]
+    Info (332115): -setup
+    Info (332115): -npaths 1
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/CDC_SW16_setup.rpt}
+Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.416
+    Info (332115): -from [get_registers {*Boot_Mode_Select:u_boot_mode|mode_meta}]
+    Info (332115): -to [get_registers {*Boot_Mode_Select:u_boot_mode|mode_sync}]
+    Info (332115): -hold
+    Info (332115): -npaths 1
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/CDC_SW16_hold.rpt}
+BENCH_SW16_SECOND_STAGE_PASS=SLOW_85
+Info (332102): Design is not fully constrained for setup requirements
+Info (332102): Design is not fully constrained for hold requirements
+Info (332115): Report Timing: Found 12 setup paths (0 violated).  Worst case slack is 0.052
+    Info (332115): -setup
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/ALL_setup.rpt}
+Info (332115): Report Timing: Found 12 setup paths (0 violated).  Worst case slack is 0.518
+    Info (332115): -from_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -to_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -setup
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/INTERNAL_MEM_setup.rpt}
+Info (332115): Report Timing: Found 12 setup paths (0 violated).  Worst case slack is 1.387
+    Info (332115): -from_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[0]}}]
+    Info (332115): -to_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -setup
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/RX_TRANSFER_setup.rpt}
+Info (332115): Report Timing: Found 12 setup paths (0 violated).  Worst case slack is 0.052
+    Info (332115): -from_clock [get_clocks {{u_pll|u_gpu_pll|auto_generated|pll1|clk[0]}}]
+    Info (332115): -to_clock [get_clocks {{u_pll|u_gpu_pll|auto_generated|pll1|clk[0]}}]
+    Info (332115): -setup
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/SLOW_LOGIC_setup.rpt}
+Info (332115): Report Timing: Found 12 setup paths (0 violated).  Worst case slack is 0.293
+    Info (332115): -to [get_ports {{FS_ADDR[2]} {FS_ADDR[3]} {FS_ADDR[4]} {FS_ADDR[5]} {FS_ADDR[6]} {FS_ADDR[7]} {FS_ADDR[8]} {FS_ADDR[9]} {FS_ADDR[10]} {FS_ADDR[11]} {FS_ADDR[12]} {FS_ADDR[13]} {FS_ADDR[14]} {FS_ADDR[15]} {FS_ADDR[16]} {FS_ADDR[17]} {FS_ADDR[18]} {FS_ADDR[19]} {FS_ADDR[20]}}]
+    Info (332115): -from_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -setup
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/TX_ADDR_setup.rpt}
+Info (332115): Report Timing: Found 12 setup paths (0 violated).  Worst case slack is 0.292
+    Info (332115): -to [get_ports {{FS_DQ[0]} {FS_DQ[1]} {FS_DQ[2]} {FS_DQ[3]} {FS_DQ[4]} {FS_DQ[5]} {FS_DQ[6]} {FS_DQ[7]} {FS_DQ[8]} {FS_DQ[9]} {FS_DQ[10]} {FS_DQ[11]} {FS_DQ[12]} {FS_DQ[13]} {FS_DQ[14]} {FS_DQ[15]} {FS_DQ[16]} {FS_DQ[17]} {FS_DQ[18]} {FS_DQ[19]} {FS_DQ[20]} {FS_DQ[21]} {FS_DQ[22]} {FS_DQ[23]} {FS_DQ[24]} {FS_DQ[25]} {FS_DQ[26]} {FS_DQ[27]} {FS_DQ[28]} {FS_DQ[29]} {FS_DQ[30]} {FS_DQ[31]}}]
+    Info (332115): -from_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -setup
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/TX_DQ_setup.rpt}
+Info (332115): Report Timing: Found 10 setup paths (0 violated).  Worst case slack is 1.530
+    Info (332115): -to [get_ports {SSRAM0_CE_N SSRAM1_CE_N SSRAM_ADSC_N SSRAM_WE_N SSRAM_OE_N SSRAM_ADV_N {SSRAM_BE[0]} {SSRAM_BE[1]} {SSRAM_BE[2]} {SSRAM_BE[3]}}]
+    Info (332115): -from_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -setup
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/TX_CTRL_setup.rpt}
+Info (332115): Report Timing: Found 12 setup paths (0 violated).  Worst case slack is 0.522
+    Info (332115): -from [get_ports {{FS_DQ[0]} {FS_DQ[1]} {FS_DQ[2]} {FS_DQ[3]} {FS_DQ[4]} {FS_DQ[5]} {FS_DQ[6]} {FS_DQ[7]} {FS_DQ[8]} {FS_DQ[9]} {FS_DQ[10]} {FS_DQ[11]} {FS_DQ[12]} {FS_DQ[13]} {FS_DQ[14]} {FS_DQ[15]} {FS_DQ[16]} {FS_DQ[17]} {FS_DQ[18]} {FS_DQ[19]} {FS_DQ[20]} {FS_DQ[21]} {FS_DQ[22]} {FS_DQ[23]} {FS_DQ[24]} {FS_DQ[25]} {FS_DQ[26]} {FS_DQ[27]} {FS_DQ[28]} {FS_DQ[29]} {FS_DQ[30]} {FS_DQ[31]}}]
+    Info (332115): -to_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[0]}}]
+    Info (332115): -setup
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/RX_DQ_setup.rpt}
+Info (332115): Report Timing: Found 12 hold paths (0 violated).  Worst case slack is 0.274
+    Info (332115): -hold
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/ALL_hold.rpt}
+Info (332115): Report Timing: Found 12 hold paths (0 violated).  Worst case slack is 0.320
+    Info (332115): -from_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -to_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -hold
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/INTERNAL_MEM_hold.rpt}
+Info (332115): Report Timing: Found 12 hold paths (0 violated).  Worst case slack is 5.532
+    Info (332115): -from_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[0]}}]
+    Info (332115): -to_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -hold
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/RX_TRANSFER_hold.rpt}
+Info (332115): Report Timing: Found 12 hold paths (0 violated).  Worst case slack is 0.274
+    Info (332115): -from_clock [get_clocks {{u_pll|u_gpu_pll|auto_generated|pll1|clk[0]}}]
+    Info (332115): -to_clock [get_clocks {{u_pll|u_gpu_pll|auto_generated|pll1|clk[0]}}]
+    Info (332115): -hold
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/SLOW_LOGIC_hold.rpt}
+Info (332115): Report Timing: Found 12 hold paths (0 violated).  Worst case slack is 1.876
+    Info (332115): -to [get_ports {{FS_ADDR[2]} {FS_ADDR[3]} {FS_ADDR[4]} {FS_ADDR[5]} {FS_ADDR[6]} {FS_ADDR[7]} {FS_ADDR[8]} {FS_ADDR[9]} {FS_ADDR[10]} {FS_ADDR[11]} {FS_ADDR[12]} {FS_ADDR[13]} {FS_ADDR[14]} {FS_ADDR[15]} {FS_ADDR[16]} {FS_ADDR[17]} {FS_ADDR[18]} {FS_ADDR[19]} {FS_ADDR[20]}}]
+    Info (332115): -from_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -hold
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/TX_ADDR_hold.rpt}
+Info (332115): Report Timing: Found 12 hold paths (0 violated).  Worst case slack is 1.609
+    Info (332115): -to [get_ports {{FS_DQ[0]} {FS_DQ[1]} {FS_DQ[2]} {FS_DQ[3]} {FS_DQ[4]} {FS_DQ[5]} {FS_DQ[6]} {FS_DQ[7]} {FS_DQ[8]} {FS_DQ[9]} {FS_DQ[10]} {FS_DQ[11]} {FS_DQ[12]} {FS_DQ[13]} {FS_DQ[14]} {FS_DQ[15]} {FS_DQ[16]} {FS_DQ[17]} {FS_DQ[18]} {FS_DQ[19]} {FS_DQ[20]} {FS_DQ[21]} {FS_DQ[22]} {FS_DQ[23]} {FS_DQ[24]} {FS_DQ[25]} {FS_DQ[26]} {FS_DQ[27]} {FS_DQ[28]} {FS_DQ[29]} {FS_DQ[30]} {FS_DQ[31]}}]
+    Info (332115): -from_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -hold
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/TX_DQ_hold.rpt}
+Info (332115): Report Timing: Found 10 hold paths (0 violated).  Worst case slack is 1.850
+    Info (332115): -to [get_ports {SSRAM0_CE_N SSRAM1_CE_N SSRAM_ADSC_N SSRAM_WE_N SSRAM_OE_N SSRAM_ADV_N {SSRAM_BE[0]} {SSRAM_BE[1]} {SSRAM_BE[2]} {SSRAM_BE[3]}}]
+    Info (332115): -from_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -hold
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/TX_CTRL_hold.rpt}
+Info (332115): Report Timing: Found 12 hold paths (0 violated).  Worst case slack is 2.959
+    Info (332115): -from [get_ports {{FS_DQ[0]} {FS_DQ[1]} {FS_DQ[2]} {FS_DQ[3]} {FS_DQ[4]} {FS_DQ[5]} {FS_DQ[6]} {FS_DQ[7]} {FS_DQ[8]} {FS_DQ[9]} {FS_DQ[10]} {FS_DQ[11]} {FS_DQ[12]} {FS_DQ[13]} {FS_DQ[14]} {FS_DQ[15]} {FS_DQ[16]} {FS_DQ[17]} {FS_DQ[18]} {FS_DQ[19]} {FS_DQ[20]} {FS_DQ[21]} {FS_DQ[22]} {FS_DQ[23]} {FS_DQ[24]} {FS_DQ[25]} {FS_DQ[26]} {FS_DQ[27]} {FS_DQ[28]} {FS_DQ[29]} {FS_DQ[30]} {FS_DQ[31]}}]
+    Info (332115): -to_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[0]}}]
+    Info (332115): -hold
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/RX_DQ_hold.rpt}
+Info (332115): Report Timing: Found 12 recovery paths (0 violated).  Worst case slack is 2.997
+    Info (332115): -recovery
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/RESET_ALL_recovery.rpt}
+Info (332115): Report Timing: Found 12 removal paths (0 violated).  Worst case slack is 0.742
+    Info (332115): -removal
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/RESET_ALL_removal.rpt}
+Info (21077): Core supply voltage is 1.2V
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+Info (332115): Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 7.911
+    Info (332115): -from [get_registers {Scene_Render_System:u_demo|Asset_System:Gen_BootSystem.u_boot_system|g_boot_cdc.done_meta}]
+    Info (332115): -to [get_registers {Scene_Render_System:u_demo|Asset_System:Gen_BootSystem.u_boot_system|g_boot_cdc.done_sync}]
+    Info (332115): -setup
+    Info (332115): -npaths 1
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/CDC_BOOT_setup.rpt}
+Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.763
+    Info (332115): -from [get_registers {Scene_Render_System:u_demo|Asset_System:Gen_BootSystem.u_boot_system|g_boot_cdc.done_meta}]
+    Info (332115): -to [get_registers {Scene_Render_System:u_demo|Asset_System:Gen_BootSystem.u_boot_system|g_boot_cdc.done_sync}]
+    Info (332115): -hold
+    Info (332115): -npaths 1
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/CDC_BOOT_hold.rpt}
+Info (332115): Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 15.883
+    Info (332115): -from [get_registers {Scene_Render_System:u_demo|GPU:u_gpu|SSRAM_Framebuffer_System:u_external_video|Framebuffer_Write_Port:u_gpu_fb_port|ack_meta}]
+    Info (332115): -to [get_registers {Scene_Render_System:u_demo|GPU:u_gpu|SSRAM_Framebuffer_System:u_external_video|Framebuffer_Write_Port:u_gpu_fb_port|ack_sync}]
+    Info (332115): -setup
+    Info (332115): -npaths 1
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/CDC_SWAP_setup.rpt}
+Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.383
+    Info (332115): -from [get_registers {Scene_Render_System:u_demo|GPU:u_gpu|SSRAM_Framebuffer_System:u_external_video|Framebuffer_Write_Port:u_gpu_fb_port|ack_meta}]
+    Info (332115): -to [get_registers {Scene_Render_System:u_demo|GPU:u_gpu|SSRAM_Framebuffer_System:u_external_video|Framebuffer_Write_Port:u_gpu_fb_port|ack_sync}]
+    Info (332115): -hold
+    Info (332115): -npaths 1
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/CDC_SWAP_hold.rpt}
+Info (332115): Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 24.027
+    Info (332115): -from [get_registers {*VGA_HUD:u_vga_hud|profile_meta}]
+    Info (332115): -to [get_registers {*VGA_HUD:u_vga_hud|profile_sync}]
+    Info (332115): -setup
+    Info (332115): -npaths 1
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/CDC_SW17_setup.rpt}
+Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.528
+    Info (332115): -from [get_registers {*VGA_HUD:u_vga_hud|profile_meta}]
+    Info (332115): -to [get_registers {*VGA_HUD:u_vga_hud|profile_sync}]
+    Info (332115): -hold
+    Info (332115): -npaths 1
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/CDC_SW17_hold.rpt}
+PROFILE_SW17_SECOND_STAGE_PASS=SLOW_0
+Info (332115): Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 15.880
+    Info (332115): -from [get_registers {*Boot_Mode_Select:u_boot_mode|mode_meta}]
+    Info (332115): -to [get_registers {*Boot_Mode_Select:u_boot_mode|mode_sync}]
+    Info (332115): -setup
+    Info (332115): -npaths 1
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/CDC_SW16_setup.rpt}
+Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.382
+    Info (332115): -from [get_registers {*Boot_Mode_Select:u_boot_mode|mode_meta}]
+    Info (332115): -to [get_registers {*Boot_Mode_Select:u_boot_mode|mode_sync}]
+    Info (332115): -hold
+    Info (332115): -npaths 1
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/CDC_SW16_hold.rpt}
+BENCH_SW16_SECOND_STAGE_PASS=SLOW_0
+Info (332102): Design is not fully constrained for setup requirements
+Info (332102): Design is not fully constrained for hold requirements
+Info (332115): Report Timing: Found 12 setup paths (0 violated).  Worst case slack is 0.630
+    Info (332115): -setup
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/ALL_setup.rpt}
+Info (332115): Report Timing: Found 12 setup paths (0 violated).  Worst case slack is 1.211
+    Info (332115): -from_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -to_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -setup
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/INTERNAL_MEM_setup.rpt}
+Info (332115): Report Timing: Found 12 setup paths (0 violated).  Worst case slack is 1.758
+    Info (332115): -from_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[0]}}]
+    Info (332115): -to_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -setup
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/RX_TRANSFER_setup.rpt}
+Info (332115): Report Timing: Found 12 setup paths (0 violated).  Worst case slack is 1.653
+    Info (332115): -from_clock [get_clocks {{u_pll|u_gpu_pll|auto_generated|pll1|clk[0]}}]
+    Info (332115): -to_clock [get_clocks {{u_pll|u_gpu_pll|auto_generated|pll1|clk[0]}}]
+    Info (332115): -setup
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/SLOW_LOGIC_setup.rpt}
+Info (332115): Report Timing: Found 12 setup paths (0 violated).  Worst case slack is 0.893
+    Info (332115): -to [get_ports {{FS_ADDR[2]} {FS_ADDR[3]} {FS_ADDR[4]} {FS_ADDR[5]} {FS_ADDR[6]} {FS_ADDR[7]} {FS_ADDR[8]} {FS_ADDR[9]} {FS_ADDR[10]} {FS_ADDR[11]} {FS_ADDR[12]} {FS_ADDR[13]} {FS_ADDR[14]} {FS_ADDR[15]} {FS_ADDR[16]} {FS_ADDR[17]} {FS_ADDR[18]} {FS_ADDR[19]} {FS_ADDR[20]}}]
+    Info (332115): -from_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -setup
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/TX_ADDR_setup.rpt}
+Info (332115): Report Timing: Found 12 setup paths (0 violated).  Worst case slack is 0.892
+    Info (332115): -to [get_ports {{FS_DQ[0]} {FS_DQ[1]} {FS_DQ[2]} {FS_DQ[3]} {FS_DQ[4]} {FS_DQ[5]} {FS_DQ[6]} {FS_DQ[7]} {FS_DQ[8]} {FS_DQ[9]} {FS_DQ[10]} {FS_DQ[11]} {FS_DQ[12]} {FS_DQ[13]} {FS_DQ[14]} {FS_DQ[15]} {FS_DQ[16]} {FS_DQ[17]} {FS_DQ[18]} {FS_DQ[19]} {FS_DQ[20]} {FS_DQ[21]} {FS_DQ[22]} {FS_DQ[23]} {FS_DQ[24]} {FS_DQ[25]} {FS_DQ[26]} {FS_DQ[27]} {FS_DQ[28]} {FS_DQ[29]} {FS_DQ[30]} {FS_DQ[31]}}]
+    Info (332115): -from_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -setup
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/TX_DQ_setup.rpt}
+Info (332115): Report Timing: Found 10 setup paths (0 violated).  Worst case slack is 1.997
+    Info (332115): -to [get_ports {SSRAM0_CE_N SSRAM1_CE_N SSRAM_ADSC_N SSRAM_WE_N SSRAM_OE_N SSRAM_ADV_N {SSRAM_BE[0]} {SSRAM_BE[1]} {SSRAM_BE[2]} {SSRAM_BE[3]}}]
+    Info (332115): -from_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -setup
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/TX_CTRL_setup.rpt}
+Info (332115): Report Timing: Found 12 setup paths (0 violated).  Worst case slack is 0.630
+    Info (332115): -from [get_ports {{FS_DQ[0]} {FS_DQ[1]} {FS_DQ[2]} {FS_DQ[3]} {FS_DQ[4]} {FS_DQ[5]} {FS_DQ[6]} {FS_DQ[7]} {FS_DQ[8]} {FS_DQ[9]} {FS_DQ[10]} {FS_DQ[11]} {FS_DQ[12]} {FS_DQ[13]} {FS_DQ[14]} {FS_DQ[15]} {FS_DQ[16]} {FS_DQ[17]} {FS_DQ[18]} {FS_DQ[19]} {FS_DQ[20]} {FS_DQ[21]} {FS_DQ[22]} {FS_DQ[23]} {FS_DQ[24]} {FS_DQ[25]} {FS_DQ[26]} {FS_DQ[27]} {FS_DQ[28]} {FS_DQ[29]} {FS_DQ[30]} {FS_DQ[31]}}]
+    Info (332115): -to_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[0]}}]
+    Info (332115): -setup
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/RX_DQ_setup.rpt}
+Info (332115): Report Timing: Found 12 hold paths (0 violated).  Worst case slack is 0.282
+    Info (332115): -hold
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/ALL_hold.rpt}
+Info (332115): Report Timing: Found 12 hold paths (0 violated).  Worst case slack is 0.325
+    Info (332115): -from_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -to_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -hold
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/INTERNAL_MEM_hold.rpt}
+Info (332115): Report Timing: Found 12 hold paths (0 violated).  Worst case slack is 5.288
+    Info (332115): -from_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[0]}}]
+    Info (332115): -to_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -hold
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/RX_TRANSFER_hold.rpt}
+Info (332115): Report Timing: Found 12 hold paths (0 violated).  Worst case slack is 0.282
+    Info (332115): -from_clock [get_clocks {{u_pll|u_gpu_pll|auto_generated|pll1|clk[0]}}]
+    Info (332115): -to_clock [get_clocks {{u_pll|u_gpu_pll|auto_generated|pll1|clk[0]}}]
+    Info (332115): -hold
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/SLOW_LOGIC_hold.rpt}
+Info (332115): Report Timing: Found 12 hold paths (0 violated).  Worst case slack is 1.495
+    Info (332115): -to [get_ports {{FS_ADDR[2]} {FS_ADDR[3]} {FS_ADDR[4]} {FS_ADDR[5]} {FS_ADDR[6]} {FS_ADDR[7]} {FS_ADDR[8]} {FS_ADDR[9]} {FS_ADDR[10]} {FS_ADDR[11]} {FS_ADDR[12]} {FS_ADDR[13]} {FS_ADDR[14]} {FS_ADDR[15]} {FS_ADDR[16]} {FS_ADDR[17]} {FS_ADDR[18]} {FS_ADDR[19]} {FS_ADDR[20]}}]
+    Info (332115): -from_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -hold
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/TX_ADDR_hold.rpt}
+Info (332115): Report Timing: Found 12 hold paths (0 violated).  Worst case slack is 1.250
+    Info (332115): -to [get_ports {{FS_DQ[0]} {FS_DQ[1]} {FS_DQ[2]} {FS_DQ[3]} {FS_DQ[4]} {FS_DQ[5]} {FS_DQ[6]} {FS_DQ[7]} {FS_DQ[8]} {FS_DQ[9]} {FS_DQ[10]} {FS_DQ[11]} {FS_DQ[12]} {FS_DQ[13]} {FS_DQ[14]} {FS_DQ[15]} {FS_DQ[16]} {FS_DQ[17]} {FS_DQ[18]} {FS_DQ[19]} {FS_DQ[20]} {FS_DQ[21]} {FS_DQ[22]} {FS_DQ[23]} {FS_DQ[24]} {FS_DQ[25]} {FS_DQ[26]} {FS_DQ[27]} {FS_DQ[28]} {FS_DQ[29]} {FS_DQ[30]} {FS_DQ[31]}}]
+    Info (332115): -from_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -hold
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/TX_DQ_hold.rpt}
+Info (332115): Report Timing: Found 10 hold paths (0 violated).  Worst case slack is 1.469
+    Info (332115): -to [get_ports {SSRAM0_CE_N SSRAM1_CE_N SSRAM_ADSC_N SSRAM_WE_N SSRAM_OE_N SSRAM_ADV_N {SSRAM_BE[0]} {SSRAM_BE[1]} {SSRAM_BE[2]} {SSRAM_BE[3]}}]
+    Info (332115): -from_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -hold
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/TX_CTRL_hold.rpt}
+Info (332115): Report Timing: Found 12 hold paths (0 violated).  Worst case slack is 2.897
+    Info (332115): -from [get_ports {{FS_DQ[0]} {FS_DQ[1]} {FS_DQ[2]} {FS_DQ[3]} {FS_DQ[4]} {FS_DQ[5]} {FS_DQ[6]} {FS_DQ[7]} {FS_DQ[8]} {FS_DQ[9]} {FS_DQ[10]} {FS_DQ[11]} {FS_DQ[12]} {FS_DQ[13]} {FS_DQ[14]} {FS_DQ[15]} {FS_DQ[16]} {FS_DQ[17]} {FS_DQ[18]} {FS_DQ[19]} {FS_DQ[20]} {FS_DQ[21]} {FS_DQ[22]} {FS_DQ[23]} {FS_DQ[24]} {FS_DQ[25]} {FS_DQ[26]} {FS_DQ[27]} {FS_DQ[28]} {FS_DQ[29]} {FS_DQ[30]} {FS_DQ[31]}}]
+    Info (332115): -to_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[0]}}]
+    Info (332115): -hold
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/RX_DQ_hold.rpt}
+Info (332115): Report Timing: Found 12 recovery paths (0 violated).  Worst case slack is 3.510
+    Info (332115): -recovery
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/RESET_ALL_recovery.rpt}
+Info (332115): Report Timing: Found 12 removal paths (0 violated).  Worst case slack is 0.680
+    Info (332115): -removal
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/RESET_ALL_removal.rpt}
+Info (21077): Core supply voltage is 1.2V
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+Info (332115): Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 8.455
+    Info (332115): -from [get_registers {Scene_Render_System:u_demo|Asset_System:Gen_BootSystem.u_boot_system|g_boot_cdc.done_meta}]
+    Info (332115): -to [get_registers {Scene_Render_System:u_demo|Asset_System:Gen_BootSystem.u_boot_system|g_boot_cdc.done_sync}]
+    Info (332115): -setup
+    Info (332115): -npaths 1
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/CDC_BOOT_setup.rpt}
+Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.377
+    Info (332115): -from [get_registers {Scene_Render_System:u_demo|Asset_System:Gen_BootSystem.u_boot_system|g_boot_cdc.done_meta}]
+    Info (332115): -to [get_registers {Scene_Render_System:u_demo|Asset_System:Gen_BootSystem.u_boot_system|g_boot_cdc.done_sync}]
+    Info (332115): -hold
+    Info (332115): -npaths 1
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/CDC_BOOT_hold.rpt}
+Info (332115): Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 16.234
+    Info (332115): -from [get_registers {Scene_Render_System:u_demo|GPU:u_gpu|SSRAM_Framebuffer_System:u_external_video|Framebuffer_Write_Port:u_gpu_fb_port|ack_meta}]
+    Info (332115): -to [get_registers {Scene_Render_System:u_demo|GPU:u_gpu|SSRAM_Framebuffer_System:u_external_video|Framebuffer_Write_Port:u_gpu_fb_port|ack_sync}]
+    Info (332115): -setup
+    Info (332115): -npaths 1
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/CDC_SWAP_setup.rpt}
+Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.182
+    Info (332115): -from [get_registers {Scene_Render_System:u_demo|GPU:u_gpu|SSRAM_Framebuffer_System:u_external_video|Framebuffer_Write_Port:u_gpu_fb_port|ack_meta}]
+    Info (332115): -to [get_registers {Scene_Render_System:u_demo|GPU:u_gpu|SSRAM_Framebuffer_System:u_external_video|Framebuffer_Write_Port:u_gpu_fb_port|ack_sync}]
+    Info (332115): -hold
+    Info (332115): -npaths 1
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/CDC_SWAP_hold.rpt}
+Info (332115): Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 24.493
+    Info (332115): -from [get_registers {*VGA_HUD:u_vga_hud|profile_meta}]
+    Info (332115): -to [get_registers {*VGA_HUD:u_vga_hud|profile_sync}]
+    Info (332115): -setup
+    Info (332115): -npaths 1
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/CDC_SW17_setup.rpt}
+Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.252
+    Info (332115): -from [get_registers {*VGA_HUD:u_vga_hud|profile_meta}]
+    Info (332115): -to [get_registers {*VGA_HUD:u_vga_hud|profile_sync}]
+    Info (332115): -hold
+    Info (332115): -npaths 1
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/CDC_SW17_hold.rpt}
+PROFILE_SW17_SECOND_STAGE_PASS=FAST_0
+Info (332115): Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 16.232
+    Info (332115): -from [get_registers {*Boot_Mode_Select:u_boot_mode|mode_meta}]
+    Info (332115): -to [get_registers {*Boot_Mode_Select:u_boot_mode|mode_sync}]
+    Info (332115): -setup
+    Info (332115): -npaths 1
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/CDC_SW16_setup.rpt}
+Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.181
+    Info (332115): -from [get_registers {*Boot_Mode_Select:u_boot_mode|mode_meta}]
+    Info (332115): -to [get_registers {*Boot_Mode_Select:u_boot_mode|mode_sync}]
+    Info (332115): -hold
+    Info (332115): -npaths 1
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/CDC_SW16_hold.rpt}
+BENCH_SW16_SECOND_STAGE_PASS=FAST_0
+Info (332102): Design is not fully constrained for setup requirements
+Info (332102): Design is not fully constrained for hold requirements
+Info (332115): Report Timing: Found 12 setup paths (0 violated).  Worst case slack is 0.993
+    Info (332115): -setup
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/ALL_setup.rpt}
+Info (332115): Report Timing: Found 12 setup paths (0 violated).  Worst case slack is 2.893
+    Info (332115): -from_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -to_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -setup
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/INTERNAL_MEM_setup.rpt}
+Info (332115): Report Timing: Found 12 setup paths (0 violated).  Worst case slack is 3.499
+    Info (332115): -from_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[0]}}]
+    Info (332115): -to_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -setup
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/RX_TRANSFER_setup.rpt}
+Info (332115): Report Timing: Found 12 setup paths (0 violated).  Worst case slack is 7.871
+    Info (332115): -from_clock [get_clocks {{u_pll|u_gpu_pll|auto_generated|pll1|clk[0]}}]
+    Info (332115): -to_clock [get_clocks {{u_pll|u_gpu_pll|auto_generated|pll1|clk[0]}}]
+    Info (332115): -setup
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/SLOW_LOGIC_setup.rpt}
+Info (332115): Report Timing: Found 12 setup paths (0 violated).  Worst case slack is 2.222
+    Info (332115): -to [get_ports {{FS_ADDR[2]} {FS_ADDR[3]} {FS_ADDR[4]} {FS_ADDR[5]} {FS_ADDR[6]} {FS_ADDR[7]} {FS_ADDR[8]} {FS_ADDR[9]} {FS_ADDR[10]} {FS_ADDR[11]} {FS_ADDR[12]} {FS_ADDR[13]} {FS_ADDR[14]} {FS_ADDR[15]} {FS_ADDR[16]} {FS_ADDR[17]} {FS_ADDR[18]} {FS_ADDR[19]} {FS_ADDR[20]}}]
+    Info (332115): -from_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -setup
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/TX_ADDR_setup.rpt}
+Info (332115): Report Timing: Found 12 setup paths (0 violated).  Worst case slack is 2.222
+    Info (332115): -to [get_ports {{FS_DQ[0]} {FS_DQ[1]} {FS_DQ[2]} {FS_DQ[3]} {FS_DQ[4]} {FS_DQ[5]} {FS_DQ[6]} {FS_DQ[7]} {FS_DQ[8]} {FS_DQ[9]} {FS_DQ[10]} {FS_DQ[11]} {FS_DQ[12]} {FS_DQ[13]} {FS_DQ[14]} {FS_DQ[15]} {FS_DQ[16]} {FS_DQ[17]} {FS_DQ[18]} {FS_DQ[19]} {FS_DQ[20]} {FS_DQ[21]} {FS_DQ[22]} {FS_DQ[23]} {FS_DQ[24]} {FS_DQ[25]} {FS_DQ[26]} {FS_DQ[27]} {FS_DQ[28]} {FS_DQ[29]} {FS_DQ[30]} {FS_DQ[31]}}]
+    Info (332115): -from_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -setup
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/TX_DQ_setup.rpt}
+Info (332115): Report Timing: Found 10 setup paths (0 violated).  Worst case slack is 3.275
+    Info (332115): -to [get_ports {SSRAM0_CE_N SSRAM1_CE_N SSRAM_ADSC_N SSRAM_WE_N SSRAM_OE_N SSRAM_ADV_N {SSRAM_BE[0]} {SSRAM_BE[1]} {SSRAM_BE[2]} {SSRAM_BE[3]}}]
+    Info (332115): -from_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -setup
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/TX_CTRL_setup.rpt}
+Info (332115): Report Timing: Found 12 setup paths (0 violated).  Worst case slack is 0.993
+    Info (332115): -from [get_ports {{FS_DQ[0]} {FS_DQ[1]} {FS_DQ[2]} {FS_DQ[3]} {FS_DQ[4]} {FS_DQ[5]} {FS_DQ[6]} {FS_DQ[7]} {FS_DQ[8]} {FS_DQ[9]} {FS_DQ[10]} {FS_DQ[11]} {FS_DQ[12]} {FS_DQ[13]} {FS_DQ[14]} {FS_DQ[15]} {FS_DQ[16]} {FS_DQ[17]} {FS_DQ[18]} {FS_DQ[19]} {FS_DQ[20]} {FS_DQ[21]} {FS_DQ[22]} {FS_DQ[23]} {FS_DQ[24]} {FS_DQ[25]} {FS_DQ[26]} {FS_DQ[27]} {FS_DQ[28]} {FS_DQ[29]} {FS_DQ[30]} {FS_DQ[31]}}]
+    Info (332115): -to_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[0]}}]
+    Info (332115): -setup
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/RX_DQ_setup.rpt}
+Info (332115): Report Timing: Found 12 hold paths (0 violated).  Worst case slack is 0.095
+    Info (332115): -hold
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/ALL_hold.rpt}
+Info (332115): Report Timing: Found 12 hold paths (0 violated).  Worst case slack is 0.122
+    Info (332115): -from_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -to_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -hold
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/INTERNAL_MEM_hold.rpt}
+Info (332115): Report Timing: Found 12 hold paths (0 violated).  Worst case slack is 4.249
+    Info (332115): -from_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[0]}}]
+    Info (332115): -to_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -hold
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/RX_TRANSFER_hold.rpt}
+Info (332115): Report Timing: Found 12 hold paths (0 violated).  Worst case slack is 0.095
+    Info (332115): -from_clock [get_clocks {{u_pll|u_gpu_pll|auto_generated|pll1|clk[0]}}]
+    Info (332115): -to_clock [get_clocks {{u_pll|u_gpu_pll|auto_generated|pll1|clk[0]}}]
+    Info (332115): -hold
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/SLOW_LOGIC_hold.rpt}
+Info (332115): Report Timing: Found 12 hold paths (0 violated).  Worst case slack is 0.418
+    Info (332115): -to [get_ports {{FS_ADDR[2]} {FS_ADDR[3]} {FS_ADDR[4]} {FS_ADDR[5]} {FS_ADDR[6]} {FS_ADDR[7]} {FS_ADDR[8]} {FS_ADDR[9]} {FS_ADDR[10]} {FS_ADDR[11]} {FS_ADDR[12]} {FS_ADDR[13]} {FS_ADDR[14]} {FS_ADDR[15]} {FS_ADDR[16]} {FS_ADDR[17]} {FS_ADDR[18]} {FS_ADDR[19]} {FS_ADDR[20]}}]
+    Info (332115): -from_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -hold
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/TX_ADDR_hold.rpt}
+Info (332115): Report Timing: Found 12 hold paths (0 violated).  Worst case slack is 0.280
+    Info (332115): -to [get_ports {{FS_DQ[0]} {FS_DQ[1]} {FS_DQ[2]} {FS_DQ[3]} {FS_DQ[4]} {FS_DQ[5]} {FS_DQ[6]} {FS_DQ[7]} {FS_DQ[8]} {FS_DQ[9]} {FS_DQ[10]} {FS_DQ[11]} {FS_DQ[12]} {FS_DQ[13]} {FS_DQ[14]} {FS_DQ[15]} {FS_DQ[16]} {FS_DQ[17]} {FS_DQ[18]} {FS_DQ[19]} {FS_DQ[20]} {FS_DQ[21]} {FS_DQ[22]} {FS_DQ[23]} {FS_DQ[24]} {FS_DQ[25]} {FS_DQ[26]} {FS_DQ[27]} {FS_DQ[28]} {FS_DQ[29]} {FS_DQ[30]} {FS_DQ[31]}}]
+    Info (332115): -from_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -hold
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/TX_DQ_hold.rpt}
+Info (332115): Report Timing: Found 10 hold paths (0 violated).  Worst case slack is 0.392
+    Info (332115): -to [get_ports {SSRAM0_CE_N SSRAM1_CE_N SSRAM_ADSC_N SSRAM_WE_N SSRAM_OE_N SSRAM_ADV_N {SSRAM_BE[0]} {SSRAM_BE[1]} {SSRAM_BE[2]} {SSRAM_BE[3]}}]
+    Info (332115): -from_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[4]}}]
+    Info (332115): -hold
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/TX_CTRL_hold.rpt}
+Info (332115): Report Timing: Found 12 hold paths (0 violated).  Worst case slack is 2.374
+    Info (332115): -from [get_ports {{FS_DQ[0]} {FS_DQ[1]} {FS_DQ[2]} {FS_DQ[3]} {FS_DQ[4]} {FS_DQ[5]} {FS_DQ[6]} {FS_DQ[7]} {FS_DQ[8]} {FS_DQ[9]} {FS_DQ[10]} {FS_DQ[11]} {FS_DQ[12]} {FS_DQ[13]} {FS_DQ[14]} {FS_DQ[15]} {FS_DQ[16]} {FS_DQ[17]} {FS_DQ[18]} {FS_DQ[19]} {FS_DQ[20]} {FS_DQ[21]} {FS_DQ[22]} {FS_DQ[23]} {FS_DQ[24]} {FS_DQ[25]} {FS_DQ[26]} {FS_DQ[27]} {FS_DQ[28]} {FS_DQ[29]} {FS_DQ[30]} {FS_DQ[31]}}]
+    Info (332115): -to_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[0]}}]
+    Info (332115): -hold
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/RX_DQ_hold.rpt}
+Info (332115): Report Timing: Found 12 recovery paths (0 violated).  Worst case slack is 5.816
+    Info (332115): -recovery
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/RESET_ALL_recovery.rpt}
+Info (332115): Report Timing: Found 12 removal paths (0 violated).  Worst case slack is 0.353
+    Info (332115): -removal
+    Info (332115): -nworst 1
+    Info (332115): -npaths 12
+    Info (332115): -show_routing
+    Info (332115): -detail full_path
+    Info (332115): -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/RESET_ALL_removal.rpt}
+ROWS=612 NEGATIVE=0 MISSING=0 EXIT=0

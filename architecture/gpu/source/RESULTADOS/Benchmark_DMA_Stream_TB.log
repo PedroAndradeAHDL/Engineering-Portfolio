@@ -1,0 +1,26 @@
+Reading C:/intelFPGA_lite/18.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -onfinish stop -t 1ps -lib work_gpu -L altera_mf_ver Benchmark_DMA_Stream_TB -do "onerror {quit -code 1}; run -all; quit -f" 
+# Start time: 12:00:41 on Dec 04,2026
+# Loading sv_std.std
+# Loading work_gpu.Benchmark_DMA_Stream_TB
+# Loading work_gpu.Model_Manager
+# Loading work_gpu.Model_DMA
+# Loading work_gpu.Model_Catalog
+# Loading work_gpu.Asset_Address_Map
+# Loading work_gpu.Geometry_SSRAM_Stream
+# Loading work_gpu.Model_Read_Arbiter_GPU
+# Loading work_gpu.Animation_Track_Address
+# onerror {quit -code 1}
+#  Warning: onerror command for use within macro
+#  run -all
+# PASS_BENCH_DMA_STREAM ten_descriptors textures=40960 faces=25322 boundary wrap limits
+# ** Note: $stop    : C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Benchmark_DMA_Stream_TB.v(108)
+#    Time: 3241910 ns  Iteration: 1  Instance: /Benchmark_DMA_Stream_TB
+# Break in Module Benchmark_DMA_Stream_TB at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Benchmark_DMA_Stream_TB.v line 108
+# Stopped at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Benchmark_DMA_Stream_TB.v line 108
+#  quit -f
+# End time: 12:00:45 on Dec 04,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0

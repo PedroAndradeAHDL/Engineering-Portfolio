@@ -1,0 +1,32 @@
+Reading C:/intelFPGA_lite/18.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -onfinish stop -t 1ps -lib work_gpu -L altera_mf_ver Framebuffer_Fence_TB -do "quit -f" 
+# Start time: 11:39:12 on Dec 04,2026
+# Loading sv_std.std
+# Loading work_gpu.Framebuffer_Fence_TB
+# Loading work_gpu.SSRAM_Fence_Ready_Gate
+# Loading work_gpu.Boot_Engine_Gate
+# Loading work_gpu.SSRAM_Framebuffer_Engine
+# Loading work_gpu.SSRAM_Access_Arbiter
+# ** Warning: (vsim-3015) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Framebuffer_Fence_TB.v(37): [PCDPC] - Port size (20) does not match connection size (19) for port 'words_copied'. The port definition is at: C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/memory/arbiter/Boot_Engine_Gate.v(10).
+#    Time: 0 ps  Iteration: 0  Instance: /Framebuffer_Fence_TB/u_mode_A File: C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/memory/arbiter/Boot_Engine_Gate.v
+# ** Warning: (vsim-3017) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Framebuffer_Fence_TB.v(43): [TFMPC] - Too few port connections. Expected 26, found 20.
+#    Time: 0 ps  Iteration: 0  Instance: /Framebuffer_Fence_TB/u_framebuffer File: C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/memory/framebuffer/SSRAM_Framebuffer_Engine.v
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Framebuffer_Fence_TB.v(43): [TFMPC] - Missing connection for port 'cmd_native'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Framebuffer_Fence_TB.v(43): [TFMPC] - Missing connection for port 'cmd_extra'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Framebuffer_Fence_TB.v(43): [TFMPC] - Missing connection for port 'video_flush_ack'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Framebuffer_Fence_TB.v(43): [TFMPC] - Missing connection for port 'mem_req_burst'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Framebuffer_Fence_TB.v(43): [TFMPC] - Missing connection for port 'mem_req_native'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Framebuffer_Fence_TB.v(43): [TFMPC] - Missing connection for port 'mem_req_extra'.
+# ** Warning: (vsim-3017) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Framebuffer_Fence_TB.v(56): [TFMPC] - Too few port connections. Expected 36, found 31.
+#    Time: 0 ps  Iteration: 0  Instance: /Framebuffer_Fence_TB/u_arbiter File: C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/memory/arbiter/SSRAM_Access_Arbiter.v
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Framebuffer_Fence_TB.v(56): [TFMPC] - Missing connection for port 'e_req_native'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Framebuffer_Fence_TB.v(56): [TFMPC] - Missing connection for port 'e_req_extra'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Framebuffer_Fence_TB.v(56): [TFMPC] - Missing connection for port 'mem_req_native'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Framebuffer_Fence_TB.v(56): [TFMPC] - Missing connection for port 'mem_req_extra'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Framebuffer_Fence_TB.v(56): [TFMPC] - Missing connection for port 'mem_req_burst'.
+# quit -f
+# End time: 11:39:13 on Dec 04,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 14

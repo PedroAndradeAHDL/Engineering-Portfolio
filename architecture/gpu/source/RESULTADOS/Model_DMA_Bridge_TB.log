@@ -1,0 +1,32 @@
+Reading C:/intelFPGA_lite/18.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -onfinish stop -t 1ps -lib work_gpu -L altera_mf_ver Model_DMA_Bridge_TB -do "onerror {quit -code 1}; run -all; quit -f" 
+# Start time: 12:00:46 on Dec 04,2026
+# Loading sv_std.std
+# Loading work_gpu.Model_DMA_Bridge_TB
+# Loading work_gpu.Model_Manager
+# Loading work_gpu.Model_DMA
+# Loading work_gpu.Model_Catalog
+# Loading work_gpu.Asset_Address_Map
+# Loading work_gpu.Model_Read_Bridge
+# Loading work_gpu.Async_FIFO
+# ** Warning: (vsim-3017) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Model_DMA_Bridge_TB.v(63): [TFMPC] - Too few port connections. Expected 16, found 15.
+#    Time: 0 ps  Iteration: 0  Instance: /Model_DMA_Bridge_TB/u_bridge File: C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/assets/stream/Model_Read_Bridge.v
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Model_DMA_Bridge_TB.v(63): [TFMPC] - Missing connection for port 'fifo_reset_n'.
+# onerror {quit -code 1}
+#  Warning: onerror command for use within macro
+#  run -all
+# PASS_NORMAL model=0 faces=6 req_rsp=4100 mem_gpu_match=1
+# PASS_CORRUPT_MEM descriptor1=FFFFFFFF
+# PASS_CORRUPT_AFTER_FIFO gpu=FFFFFFFF mem=00000006
+# PASS_BAD_MODEL model=25 no_reads=1
+# PASS_DMA_BRIDGE_TESTS cases=4 geom_BRAM_writes=0
+# ** Note: $stop    : C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Model_DMA_Bridge_TB.v(263)
+#    Time: 826283192 ps  Iteration: 1  Instance: /Model_DMA_Bridge_TB
+# Break in Module Model_DMA_Bridge_TB at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Model_DMA_Bridge_TB.v line 263
+# Stopped at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Model_DMA_Bridge_TB.v line 263
+#  quit -f
+# End time: 12:00:47 on Dec 04,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 2

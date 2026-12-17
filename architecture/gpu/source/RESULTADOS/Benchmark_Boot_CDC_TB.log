@@ -1,0 +1,40 @@
+Reading C:/intelFPGA_lite/18.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -onfinish stop -t 1ps -lib work_gpu -L altera_mf_ver Benchmark_Boot_CDC_TB -do "onerror {quit -code 1}; run -all; quit -f" 
+# Start time: 12:00:48 on Dec 04,2026
+# Loading sv_std.std
+# Loading work_gpu.Benchmark_Boot_CDC_TB
+# Loading work_gpu.Boot_Mode_Select
+# Loading work_gpu.Reset_Synchronizer
+# Loading work_gpu.Asset_System
+# Loading work_gpu.Flash_Controller
+# Loading work_gpu.Asset_Bootloader
+# Loading work_gpu.Asset_Address_Map
+# Loading work_gpu.Geometry_SSRAM_Stream
+# Loading work_gpu.Model_Manager
+# Loading work_gpu.Model_DMA
+# Loading work_gpu.Model_Catalog
+# Loading work_gpu.Model_Read_Arbiter_GPU
+# Loading work_gpu.Model_Read_Bridge
+# Loading work_gpu.Async_FIFO
+# Loading work_gpu.SSRAM_Controller
+# Loading work_gpu.Shared_Memory_PHY
+# Loading work_gpu.SSRAM_ISSI_Model
+# Loading work_gpu.Memory_Request_CDC
+# ** Warning: (vsim-3017) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Benchmark_Boot_CDC_TB.v(52): [TFMPC] - Too few port connections. Expected 32, found 30.
+#    Time: 0 ps  Iteration: 0  Instance: /Benchmark_Boot_CDC_TB/u_controller File: C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/memory/interface/SSRAM_Controller.v
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Benchmark_Boot_CDC_TB.v(52): [TFMPC] - Missing connection for port 'req_native'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Benchmark_Boot_CDC_TB.v(52): [TFMPC] - Missing connection for port 'req_extra'.
+# onerror {quit -code 1}
+#  Warning: onerror command for use within macro
+#  run -all
+# PASS_BENCH_BOOT_CDC both_bases latch reset count_reject readback
+# ** Note: $stop    : C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Benchmark_Boot_CDC_TB.v(120)
+#    Time: 453881844 ps  Iteration: 1  Instance: /Benchmark_Boot_CDC_TB
+# Break in Module Benchmark_Boot_CDC_TB at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Benchmark_Boot_CDC_TB.v line 120
+# Stopped at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Benchmark_Boot_CDC_TB.v line 120
+#  quit -f
+# End time: 12:00:49 on Dec 04,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 3

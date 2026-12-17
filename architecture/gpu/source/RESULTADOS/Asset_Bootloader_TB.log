@@ -1,0 +1,21 @@
+Reading C:/intelFPGA_lite/18.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -onfinish stop -t 1ps -lib work_gpu -L altera_mf_ver Asset_Bootloader_TB -do "onerror {quit -code 1}; run -all; quit -f" 
+# Start time: 12:00:41 on Dec 04,2026
+# Loading sv_std.std
+# Loading work_gpu.Asset_Bootloader_TB
+# Loading work_gpu.Asset_Bootloader
+# Loading work_gpu.Asset_Address_Map
+# onerror {quit -code 1}
+#  Warning: onerror command for use within macro
+#  run -all
+# PASS_BOOT_25_MODELS words=768282 boundary=OK checksum=OK
+# ** Note: $stop    : C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Asset_Bootloader_TB.v(145)
+#    Time: 92193915 ns  Iteration: 2  Instance: /Asset_Bootloader_TB
+# Break in Module Asset_Bootloader_TB at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Asset_Bootloader_TB.v line 145
+# Stopped at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Asset_Bootloader_TB.v line 145
+#  quit -f
+# End time: 12:01:05 on Dec 04,2026, Elapsed time: 0:00:24
+# Errors: 0, Warnings: 0

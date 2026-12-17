@@ -1,0 +1,16 @@
+{
+  "project": "_GPU",
+  "clock_mhz": 110,
+  "phase_requested_ps": 8409,
+  "rx_phase_requested_ps": 7500,
+  "slow_clock_mhz": 60,
+  "sof_sha256": "504cea8648574d92dacfc78cd2feab9764b2df0b3a24904b89b549f62979d0b3",
+  "timing_model": "PCB hypothetical, not board signoff",
+  "hardware": "PENDING",
+  "architecture": "V517_BENCHMARK_MODE",
+  "raster_lanes": 16,
+  "asset_sha256": "5a17aa242facc82357b4594dbe8536d46b0f5d6c445ea568d8a18a73b446386b",
+  "benchmark_sha256": "dad9e36af19be82343834c23662d2f6e24f8f571b39ab24157d66a222b9f3d94",
+  "combined_sha256": "1cf0d08afa88d9db243d530860622a56accb93b792262c44b70cf3956954ced2",
+  "source_sha256": "1ce70288ebe5d09caa40d1ca21917f2e1c371617bcf5bcd5f229908ff60b5bd4"
+}

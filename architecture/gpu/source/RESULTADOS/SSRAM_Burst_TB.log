@@ -1,0 +1,25 @@
+Reading C:/intelFPGA_lite/18.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -onfinish stop -t 1ps -lib work_gpu -L altera_mf_ver SSRAM_Burst_TB -do "onerror {quit -code 1}; run -all; quit -f" 
+# Start time: 12:01:09 on Dec 04,2026
+# Loading sv_std.std
+# Loading work_gpu.SSRAM_Burst_TB
+# Loading work_gpu.SSRAM_Burst_Harness
+# Loading work_gpu.SSRAM_Controller
+# Loading work_gpu.Shared_Memory_PHY
+# Loading work_gpu.SSRAM_ISSI_Model
+# onerror {quit -code 1}
+#  Warning: onerror command for use within macro
+#  run -all
+# METRIC_BURST mode=          0 requests=         60 responses=         59 aborted=          1 reads=         19 advances=         51 writes=         10 advances=         18
+# METRIC_BURST mode=          1 requests=         60 responses=         59 aborted=          1 reads=         19 advances=         51 writes=         10 advances=         18
+# PASS_BURST_CONTROLLER both_modes=OK
+# ** Note: $stop    : C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/SSRAM_Burst_TB.v(205)
+#    Time: 4090500 ps  Iteration: 2  Instance: /SSRAM_Burst_TB
+# Break in Module SSRAM_Burst_TB at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/SSRAM_Burst_TB.v line 205
+# Stopped at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/SSRAM_Burst_TB.v line 205
+#  quit -f
+# End time: 12:01:10 on Dec 04,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0

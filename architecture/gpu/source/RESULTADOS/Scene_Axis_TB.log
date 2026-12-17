@@ -1,0 +1,25 @@
+Reading C:/intelFPGA_lite/18.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -onfinish stop -t 1ps -lib work_gpu -L altera_mf_ver Scene_Axis_TB -do "onerror {quit -code 1}; run -all; quit -f" 
+# Start time: 11:39:30 on Dec 04,2026
+# Loading sv_std.std
+# Loading work_gpu.Scene_Axis_TB
+# Loading work_gpu.Button_ShortLong
+# Loading work_gpu.Scene_Controller
+# ** Warning: (vsim-3017) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Scene_Axis_TB.v(35): [TFMPC] - Too few port connections. Expected 29, found 27.
+#    Time: 0 ps  Iteration: 0  Instance: /Scene_Axis_TB/dut File: C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/scene/Scene_Controller.v
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Scene_Axis_TB.v(35): [TFMPC] - Missing connection for port 'geometry_ready'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Scene_Axis_TB.v(35): [TFMPC] - Missing connection for port 'profile_scene_events'.
+# onerror {quit -code 1}
+#  Warning: onerror command for use within macro
+#  run -all
+# PASS_KEY3_AXIS_SCENE Y_X_Y=PASS camera_Z_unchanged=PASS
+# ** Note: $stop    : C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Scene_Axis_TB.v(96)
+#    Time: 2010 ns  Iteration: 1  Instance: /Scene_Axis_TB
+# Break in Module Scene_Axis_TB at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Scene_Axis_TB.v line 96
+# Stopped at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Scene_Axis_TB.v line 96
+#  quit -f
+# End time: 11:39:30 on Dec 04,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 3

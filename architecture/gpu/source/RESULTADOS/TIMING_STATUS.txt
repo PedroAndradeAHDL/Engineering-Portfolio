@@ -1,0 +1,1 @@
+PASS_MODELO_SSRAM_110MHZ_SETUP_HOLD_IO; hardware pendente

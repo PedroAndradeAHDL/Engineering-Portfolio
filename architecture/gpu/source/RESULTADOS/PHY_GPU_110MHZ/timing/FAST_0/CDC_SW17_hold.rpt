@@ -1,0 +1,124 @@
+----------------
+; Command Info ;
+----------------
+Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.252 
+
+Tcl Command:
+    report_timing -hold -file C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/CDC_SW17_hold.rpt -from [get_registers {*VGA_HUD:u_vga_hud|profile_meta}] -to [get_registers {*VGA_HUD:u_vga_hud|profile_sync}] -npaths 1 -detail full_path
+
+Options:
+    -from [get_registers {*VGA_HUD:u_vga_hud|profile_meta}] 
+    -to [get_registers {*VGA_HUD:u_vga_hud|profile_sync}] 
+    -hold 
+    -npaths 1 
+    -detail full_path 
+    -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/CDC_SW17_hold.rpt} 
+
+Delay Model:
+    Fast 1200mV 0C Model
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Summary of Paths                                                                                                                                                                                           ;
++-------+--------------------------------+--------------------------------+--------------------------------------------+--------------------------------------------+--------------+------------+------------+
+; Slack ; From Node                      ; To Node                        ; Launch Clock                               ; Latch Clock                                ; Relationship ; Clock Skew ; Data Delay ;
++-------+--------------------------------+--------------------------------+--------------------------------------------+--------------------------------------------+--------------+------------+------------+
+; 0.252 ; VGA_HUD:u_vga_hud|profile_meta ; VGA_HUD:u_vga_hud|profile_sync ; u_pll|u_gpu_pll|auto_generated|pll1|clk[2] ; u_pll|u_gpu_pll|auto_generated|pll1|clk[2] ; 0.000        ; 0.055      ; 0.391      ;
++-------+--------------------------------+--------------------------------+--------------------------------------------+--------------------------------------------+--------------+------------+------------+
+
+Path #1: Hold slack is 0.252 
+===============================================================================
++-----------------------------------------------------------------+
+; Path Summary                                                    ;
++--------------------+--------------------------------------------+
+; Property           ; Value                                      ;
++--------------------+--------------------------------------------+
+; From Node          ; VGA_HUD:u_vga_hud|profile_meta             ;
+; To Node            ; VGA_HUD:u_vga_hud|profile_sync             ;
+; Launch Clock       ; u_pll|u_gpu_pll|auto_generated|pll1|clk[2] ;
+; Latch Clock        ; u_pll|u_gpu_pll|auto_generated|pll1|clk[2] ;
+; Data Arrival Time  ; 0.374                                      ;
+; Data Required Time ; 0.122                                      ;
+; Slack              ; 0.252                                      ;
++--------------------+--------------------------------------------+
+
++-------------------------------------------------------------------------------------+
+; Statistics                                                                          ;
++------------------------+-------+-------+-------------+------------+--------+--------+
+; Property               ; Value ; Count ; Total Delay ; % of Total ; Min    ; Max    ;
++------------------------+-------+-------+-------------+------------+--------+--------+
+; Hold Relationship      ; 0.000 ;       ;             ;            ;        ;        ;
+; Clock Skew             ; 0.055 ;       ;             ;            ;        ;        ;
+; Data Delay             ; 0.391 ;       ;             ;            ;        ;        ;
+; Number of Logic Levels ;       ; 0     ;             ;            ;        ;        ;
+; Physical Delays        ;       ;       ;             ;            ;        ;        ;
+;  Arrival Path          ;       ;       ;             ;            ;        ;        ;
+;   Clock                ;       ;       ;             ;            ;        ;        ;
+;    IC                  ;       ; 4     ; 3.845       ; 89         ; 0.000  ; 1.469  ;
+;    Cell                ;       ; 4     ; 0.496       ; 11         ; 0.000  ; 0.273  ;
+;    PLL Compensation    ;       ; 1     ; -4.358      ; 0          ; -4.358 ; -4.358 ;
+;   Data                 ;       ;       ;             ;            ;        ;        ;
+;    IC                  ;       ; 1     ; 0.116       ; 30         ; 0.116  ; 0.116  ;
+;    Cell                ;       ; 2     ; 0.170       ; 43         ; 0.000  ; 0.170  ;
+;    uTco                ;       ; 1     ; 0.105       ; 27         ; 0.105  ; 0.105  ;
+;  Required Path         ;       ;       ;             ;            ;        ;        ;
+;   Clock                ;       ;       ;             ;            ;        ;        ;
+;    IC                  ;       ; 4     ; 4.005       ; 89         ; 0.000  ; 1.530  ;
+;    Cell                ;       ; 4     ; 0.518       ; 11         ; 0.000  ; 0.295  ;
+;    PLL Compensation    ;       ; 1     ; -4.336      ; 0          ; -4.336 ; -4.336 ;
++------------------------+-------+-------+-------------+------------+--------+--------+
+Note: Negative delays are omitted from totals when calculating percentages
+
++----------------------------------------------------------------------------------------------------------------------+
+; Data Arrival Path                                                                                                    ;
++----------+----------+----+------+--------+------------------+--------------------------------------------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location         ; Element                                                ;
++----------+----------+----+------+--------+------------------+--------------------------------------------------------+
+; 0.000    ; 0.000    ;    ;      ;        ;                  ; launch edge time                                       ;
+; -0.017   ; -0.017   ;    ;      ;        ;                  ; clock path                                             ;
+;   0.000  ;   0.000  ;    ;      ;        ;                  ; source latency                                         ;
+;   0.000  ;   0.000  ;    ;      ; 1      ; PIN_AJ16         ; CLOCK_50                                               ;
+;   0.000  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X57_Y0_N8 ; CLOCK_50~input|i                                       ;
+;   0.223  ;   0.223  ; RR ; CELL ; 2      ; IOIBUF_X57_Y0_N8 ; CLOCK_50~input|o                                       ;
+;   1.692  ;   1.469  ; RR ; IC   ; 1      ; PLL_1            ; u_pll|u_gpu_pll|auto_generated|pll1|inclk[0]           ;
+;   -2.666 ;   -4.358 ; RR ; COMP ; 3      ; PLL_1            ; u_pll|u_gpu_pll|auto_generated|pll1|observablevcoout   ;
+;   -2.666 ;   0.000  ; RR ; CELL ; 1      ; PLL_1            ; u_pll|u_gpu_pll|auto_generated|pll1|clk[2]             ;
+;   -1.387 ;   1.279  ; RR ; IC   ; 1      ; CLKCTRL_G28      ; u_pll|u_gpu_pll|auto_generated|clk[2]~clkctrl|inclk[0] ;
+;   -1.387 ;   0.000  ; RR ; CELL ; 388    ; CLKCTRL_G28      ; u_pll|u_gpu_pll|auto_generated|clk[2]~clkctrl|outclk   ;
+;   -0.290 ;   1.097  ; RR ; IC   ; 1      ; FF_X33_Y55_N9    ; u_vga_hud|profile_meta|clk                             ;
+;   -0.017 ;   0.273  ; RR ; CELL ; 1      ; FF_X33_Y55_N9    ; VGA_HUD:u_vga_hud|profile_meta                         ;
+; 0.374    ; 0.391    ;    ;      ;        ;                  ; data path                                              ;
+;   0.088  ;   0.105  ;    ; uTco ; 1      ; FF_X33_Y55_N9    ; VGA_HUD:u_vga_hud|profile_meta                         ;
+;   0.088  ;   0.000  ; RR ; CELL ; 1      ; FF_X33_Y55_N9    ; u_vga_hud|profile_meta|q                               ;
+;   0.204  ;   0.116  ; RR ; IC   ; 1      ; FF_X33_Y55_N23   ; u_vga_hud|profile_sync|asdata                          ;
+;   0.374  ;   0.170  ; RR ; CELL ; 1      ; FF_X33_Y55_N23   ; VGA_HUD:u_vga_hud|profile_sync                         ;
++----------+----------+----+------+--------+------------------+--------------------------------------------------------+
+
++----------------------------------------------------------------------------------------------------------------------+
+; Data Required Path                                                                                                   ;
++----------+----------+----+------+--------+------------------+--------------------------------------------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location         ; Element                                                ;
++----------+----------+----+------+--------+------------------+--------------------------------------------------------+
+; 0.000    ; 0.000    ;    ;      ;        ;                  ; latch edge time                                        ;
+; 0.038    ; 0.038    ;    ;      ;        ;                  ; clock path                                             ;
+;   0.000  ;   0.000  ;    ;      ;        ;                  ; source latency                                         ;
+;   0.000  ;   0.000  ;    ;      ; 1      ; PIN_AJ16         ; CLOCK_50                                               ;
+;   0.000  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X57_Y0_N8 ; CLOCK_50~input|i                                       ;
+;   0.223  ;   0.223  ; RR ; CELL ; 2      ; IOIBUF_X57_Y0_N8 ; CLOCK_50~input|o                                       ;
+;   1.753  ;   1.530  ; RR ; IC   ; 1      ; PLL_1            ; u_pll|u_gpu_pll|auto_generated|pll1|inclk[0]           ;
+;   -2.583 ;   -4.336 ; RR ; COMP ; 3      ; PLL_1            ; u_pll|u_gpu_pll|auto_generated|pll1|observablevcoout   ;
+;   -2.583 ;   0.000  ; RR ; CELL ; 1      ; PLL_1            ; u_pll|u_gpu_pll|auto_generated|pll1|clk[2]             ;
+;   -1.251 ;   1.332  ; RR ; IC   ; 1      ; CLKCTRL_G28      ; u_pll|u_gpu_pll|auto_generated|clk[2]~clkctrl|inclk[0] ;
+;   -1.251 ;   0.000  ; RR ; CELL ; 388    ; CLKCTRL_G28      ; u_pll|u_gpu_pll|auto_generated|clk[2]~clkctrl|outclk   ;
+;   -0.108 ;   1.143  ; RR ; IC   ; 1      ; FF_X33_Y55_N23   ; u_vga_hud|profile_sync|clk                             ;
+;   0.187  ;   0.295  ; RR ; CELL ; 1      ; FF_X33_Y55_N23   ; VGA_HUD:u_vga_hud|profile_sync                         ;
+;   0.038  ;   -0.149 ;    ;      ;        ;                  ; clock pessimism removed                                ;
+; 0.038    ; 0.000    ;    ;      ;        ;                  ; clock uncertainty                                      ;
+; 0.122    ; 0.084    ;    ; uTh  ; 1      ; FF_X33_Y55_N23   ; VGA_HUD:u_vga_hud|profile_sync                         ;
++----------+----------+----+------+--------+------------------+--------------------------------------------------------+
+
+----------------------------
+; Extra Fitter Information ;
+----------------------------
+HTML report is unavailable in plain text report export.
+
+

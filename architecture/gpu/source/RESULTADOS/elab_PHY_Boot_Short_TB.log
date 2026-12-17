@@ -1,0 +1,28 @@
+Reading C:/intelFPGA_lite/18.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -onfinish stop -t 1ps -lib work_gpu -L altera_mf_ver PHY_Boot_Short_TB -do "quit -f" 
+# Start time: 11:39:17 on Dec 04,2026
+# Loading sv_std.std
+# Loading work_gpu.PHY_Boot_Short_TB
+# Loading work_gpu.PHY_Boot_Harness
+# Loading work_gpu.Memory_PHY_Test_Core
+# Loading work_gpu.Memory_Request_CDC
+# Loading work_gpu.Async_FIFO
+# Loading work_gpu.Flash_Controller
+# Loading work_gpu.Asset_Bootloader
+# Loading work_gpu.Asset_Address_Map
+# Loading work_gpu.SSRAM_Controller
+# Loading work_gpu.Shared_Memory_PHY
+# Loading work_gpu.SSRAM_ISSI_Model
+# ** Warning: (vsim-3017) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/models/PHY_Boot_Harness.v(28): [TFMPC] - Too few port connections. Expected 32, found 31.
+#    Time: 0 ps  Iteration: 0  Instance: /PHY_Boot_Short_TB/t/dut File: C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/models/Memory_PHY_Test_Core.v
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/models/PHY_Boot_Harness.v(28): [TFMPC] - Missing connection for port 'fifo_reset_n'.
+# ** Warning: (vsim-3017) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/models/Memory_PHY_Test_Core.v(135): [TFMPC] - Too few port connections. Expected 32, found 30.
+#    Time: 0 ps  Iteration: 0  Instance: /PHY_Boot_Short_TB/t/dut/u_ssram_controller File: C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/memory/interface/SSRAM_Controller.v
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/models/Memory_PHY_Test_Core.v(135): [TFMPC] - Missing connection for port 'req_native'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/models/Memory_PHY_Test_Core.v(135): [TFMPC] - Missing connection for port 'req_extra'.
+# quit -f
+# End time: 11:39:17 on Dec 04,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 5

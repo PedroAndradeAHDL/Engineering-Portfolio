@@ -1,0 +1,1588 @@
+----------------
+; Command Info ;
+----------------
+Report Timing: Found 12 hold paths (0 violated).  Worst case slack is 2.959 
+
+Tcl Command:
+    report_timing -hold -show_routing -file C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/RX_DQ_hold.rpt -from [get_ports {{FS_DQ[0]} {FS_DQ[1]} {FS_DQ[2]} {FS_DQ[3]} {FS_DQ[4]} {FS_DQ[5]} {FS_DQ[6]} {FS_DQ[7]} {FS_DQ[8]} {FS_DQ[9]} {FS_DQ[10]} {FS_DQ[11]} {FS_DQ[12]} {FS_DQ[13]} {FS_DQ[14]} {FS_DQ[15]} {FS_DQ[16]} {FS_DQ[17]} {FS_DQ[18]} {FS_DQ[19]} {FS_DQ[20]} {FS_DQ[21]} {FS_DQ[22]} {FS_DQ[23]} {FS_DQ[24]} {FS_DQ[25]} {FS_DQ[26]} {FS_DQ[27]} {FS_DQ[28]} {FS_DQ[29]} {FS_DQ[30]} {FS_DQ[31]}}] -to_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[0]}}] -nworst 1 -npaths 12 -detail full_path
+
+Options:
+    -from [get_ports {{FS_DQ[0]} {FS_DQ[1]} {FS_DQ[2]} {FS_DQ[3]} {FS_DQ[4]} {FS_DQ[5]} {FS_DQ[6]} {FS_DQ[7]} {FS_DQ[8]} {FS_DQ[9]} {FS_DQ[10]} {FS_DQ[11]} {FS_DQ[12]} {FS_DQ[13]} {FS_DQ[14]} {FS_DQ[15]} {FS_DQ[16]} {FS_DQ[17]} {FS_DQ[18]} {FS_DQ[19]} {FS_DQ[20]} {FS_DQ[21]} {FS_DQ[22]} {FS_DQ[23]} {FS_DQ[24]} {FS_DQ[25]} {FS_DQ[26]} {FS_DQ[27]} {FS_DQ[28]} {FS_DQ[29]} {FS_DQ[30]} {FS_DQ[31]}}] 
+    -to_clock [get_clocks {{u_pll|u_altpll|auto_generated|pll1|clk[0]}}] 
+    -hold 
+    -nworst 1 
+    -npaths 12 
+    -show_routing 
+    -detail full_path 
+    -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/RX_DQ_hold.rpt} 
+
+Delay Model:
+    Slow 1200mV 85C Model
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Summary of Paths                                                                                                                                                                         ;
++-------+-----------+-----------------------------------------------------------------+---------------+-------------------------------------------+--------------+------------+------------+
+; Slack ; From Node ; To Node                                                         ; Launch Clock  ; Latch Clock                               ; Relationship ; Clock Skew ; Data Delay ;
++-------+-----------+-----------------------------------------------------------------+---------------+-------------------------------------------+--------------+------------+------------+
+; 2.959 ; FS_DQ[1]  ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[1]  ; SSRAM_CLK_PAD ; u_pll|u_altpll|auto_generated|pll1|clk[0] ; -0.909       ; -0.094     ; 1.125      ;
+; 2.963 ; FS_DQ[22] ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[22] ; SSRAM_CLK_PAD ; u_pll|u_altpll|auto_generated|pll1|clk[0] ; -0.909       ; -0.098     ; 1.125      ;
+; 2.964 ; FS_DQ[25] ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[25] ; SSRAM_CLK_PAD ; u_pll|u_altpll|auto_generated|pll1|clk[0] ; -0.909       ; -0.099     ; 1.125      ;
+; 2.966 ; FS_DQ[8]  ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[8]  ; SSRAM_CLK_PAD ; u_pll|u_altpll|auto_generated|pll1|clk[0] ; -0.909       ; -0.101     ; 1.125      ;
+; 2.992 ; FS_DQ[4]  ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[4]  ; SSRAM_CLK_PAD ; u_pll|u_altpll|auto_generated|pll1|clk[0] ; -0.909       ; -0.097     ; 1.155      ;
+; 2.994 ; FS_DQ[2]  ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[2]  ; SSRAM_CLK_PAD ; u_pll|u_altpll|auto_generated|pll1|clk[0] ; -0.909       ; -0.099     ; 1.155      ;
+; 2.998 ; FS_DQ[5]  ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[5]  ; SSRAM_CLK_PAD ; u_pll|u_altpll|auto_generated|pll1|clk[0] ; -0.909       ; -0.123     ; 1.135      ;
+; 2.999 ; FS_DQ[23] ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[23] ; SSRAM_CLK_PAD ; u_pll|u_altpll|auto_generated|pll1|clk[0] ; -0.909       ; -0.094     ; 1.165      ;
+; 3.003 ; FS_DQ[24] ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[24] ; SSRAM_CLK_PAD ; u_pll|u_altpll|auto_generated|pll1|clk[0] ; -0.909       ; -0.098     ; 1.165      ;
+; 3.009 ; FS_DQ[27] ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[27] ; SSRAM_CLK_PAD ; u_pll|u_altpll|auto_generated|pll1|clk[0] ; -0.909       ; -0.094     ; 1.175      ;
+; 3.009 ; FS_DQ[20] ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[20] ; SSRAM_CLK_PAD ; u_pll|u_altpll|auto_generated|pll1|clk[0] ; -0.909       ; -0.094     ; 1.175      ;
+; 3.011 ; FS_DQ[3]  ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[3]  ; SSRAM_CLK_PAD ; u_pll|u_altpll|auto_generated|pll1|clk[0] ; -0.909       ; -0.106     ; 1.165      ;
++-------+-----------+-----------------------------------------------------------------+---------------+-------------------------------------------+--------------+------------+------------+
+
+Path #1: Hold slack is 2.959 
+===============================================================================
++-------------------------------------------------------------------------------------+
+; Path Summary                                                                        ;
++--------------------+----------------------------------------------------------------+
+; Property           ; Value                                                          ;
++--------------------+----------------------------------------------------------------+
+; From Node          ; FS_DQ[1]                                                       ;
+; To Node            ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[1] ;
+; Launch Clock       ; SSRAM_CLK_PAD                                                  ;
+; Latch Clock        ; u_pll|u_altpll|auto_generated|pll1|clk[0]                      ;
+; Data Arrival Time  ; 10.723                                                         ;
+; Data Required Time ; 7.764                                                          ;
+; Slack              ; 2.959                                                          ;
++--------------------+----------------------------------------------------------------+
+
++--------------------------------------------------------------------------------------+
+; Statistics                                                                           ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+; Property               ; Value  ; Count ; Total Delay ; % of Total ; Min    ; Max    ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+; Hold Relationship      ; -0.909 ;       ;             ;            ;        ;        ;
+; Clock Skew             ; -0.094 ;       ;             ;            ;        ;        ;
+; Data Delay             ; 1.125  ;       ;             ;            ;        ;        ;
+; Number of Logic Levels ;        ; 1     ;             ;            ;        ;        ;
+; Physical Delays        ;        ;       ;             ;            ;        ;        ;
+;  Arrival Path          ;        ;       ;             ;            ;        ;        ;
+;   Clock                ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 4     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;    Cell                ;        ; 5     ; 3.388       ; 42         ; 0.000  ; 2.745  ;
+;    PLL Compensation    ;        ; 1     ; -7.794      ; 0          ; -7.794 ; -7.794 ;
+;    Routing Element     ;        ; 11    ; 4.596       ; 58         ; 0.000  ; 2.660  ;
+;   Data                 ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 2     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;    Cell                ;        ; 2     ; 1.125       ; 100        ; 0.512  ; 0.613  ;
+;    Routing Element     ;        ; 2     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;  Required Path         ;        ;       ;             ;            ;        ;        ;
+;   Clock                ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 4     ; 0.001       ; 0          ; 0.000  ; 0.001  ;
+;    Cell                ;        ; 4     ; 1.088       ; 14         ; 0.000  ; 0.643  ;
+;    PLL Compensation    ;        ; 1     ; -7.602      ; 0          ; -7.602 ; -7.602 ;
+;    Routing Element     ;        ; 15    ; 6.912       ; 86         ; 0.000  ; 2.771  ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+Note: Negative delays are omitted from totals when calculating percentages
+
++----------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Arrival Path                                                                                                                                  ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location                            ; Element                                                           ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+; 8.408    ; 8.408    ;    ;      ;        ;                                     ; launch edge time                                                  ;
+; 8.598    ; 0.190    ;    ;      ;        ;                                     ; clock path                                                        ;
+;   8.408  ;   0.000  ;    ;      ;        ;                                     ; source latency                                                    ;
+;   8.408  ;   0.000  ;    ;      ; 1      ; PIN_AJ16                            ; CLOCK_50                                                          ;
+;   8.408  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X57_Y0_N7                     ; CUDA_IO_PAD                                                       ;
+;   8.408  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|i                                                  ;
+;   9.051  ;   0.643  ; RR ; CELL ; 2      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|o                                                  ;
+;   9.051  ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X57_Y0_N8                    ; CUDA_IO_IBUF                                                      ;
+;   9.051  ;   0.000  ;    ; RE   ; 2      ; CLK_BUFFER_X57_Y0_N1_I0             ; CLK_BUFFER                                                        ;
+;   11.711 ;   2.660  ;    ; RE   ; 1      ; CLKPIN_TO_PLLCLKIN_MUX_X57_Y0_N0_I2 ; CLKPIN_TO_PLLCLKIN_MUX                                            ;
+;   11.711 ;   0.000  ;    ; RE   ; 1      ; PLL_CLKIN_X117_Y1_N0_I0             ; PLL_CLKIN                                                         ;
+;   11.711 ;   0.000  ; RR ; IC   ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|inclk[0]                       ;
+;   3.917  ;   -7.794 ; RR ; COMP ; 3      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|observablevcoout               ;
+;   3.917  ;   0.000  ; RR ; CELL ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|clk[1]                         ;
+;   3.917  ;   0.000  ;    ; RE   ; 5      ; PLL_3                               ; PLL                                                               ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; PLL_BUFFER_X117_Y1_N0_I0            ; PLLBUF                                                            ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; CLKBUF_IN_X117_Y1_N1_I0             ; CLKBUF_IN                                                         ;
+;   3.917  ;   0.000  ; RR ; IC   ; 1      ; CLKCTRL_PLL3E0                      ; u_pll|u_altpll|auto_generated|clk[1]~clkctrl_e_SSRAM_CLK|inclk[0] ;
+;   3.917  ;   0.000  ; RR ; CELL ; 1      ; CLKCTRL_PLL3E0                      ; u_pll|u_altpll|auto_generated|clk[1]~clkctrl_e_SSRAM_CLK|outclk   ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; CLKCTRL_PLL3E0                      ; CUDA_CLKBUF                                                       ;
+;   5.853  ;   1.936  ;    ; RE   ; 1      ; CLKBUF_OUT_X117_Y1_N1_I0            ; CLKBUF_OUT                                                        ;
+;   5.853  ;   0.000  ;    ; RE   ; 1      ; IO_RAW_DATAOUT_X115_Y0_N3_I0        ; IO_RAWDATAOUT                                                     ;
+;   5.853  ;   0.000  ; RR ; IC   ; 1      ; IOOBUF_X115_Y0_N23                  ; SSRAM_CLK~output|i                                                ;
+;   8.598  ;   2.745  ; RR ; CELL ; 1      ; IOOBUF_X115_Y0_N23                  ; SSRAM_CLK~output|o                                                ;
+;   8.598  ;   0.000  ; RR ; CELL ; 0      ; PIN_AF24                            ; SSRAM_CLK                                                         ;
+; 9.598    ; 1.000    ; R  ; iExt ; 1      ; PIN_AE23                            ; FS_DQ[1]                                                          ;
+; 10.723   ; 1.125    ;    ;      ;        ;                                     ; data path                                                         ;
+;   9.598  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X113_Y0_N21                   ; CUDA_IO_PAD                                                       ;
+;   9.598  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X113_Y0_N22                  ; FS_DQ[1]~input|i                                                  ;
+;   10.211 ;   0.613  ; RR ; CELL ; 1      ; IOIBUF_X113_Y0_N22                  ; FS_DQ[1]~input|o                                                  ;
+;   10.211 ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X113_Y0_N22                  ; CUDA_IO_IBUF                                                      ;
+;   10.211 ;   0.000  ; RR ; IC   ; 1      ; FF_X113_Y0_N24                      ; u_memory_phy|g_independent_rx.rx_pad_data[1]|d                    ;
+;   10.723 ;   0.512  ; RR ; CELL ; 1      ; FF_X113_Y0_N24                      ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[1]    ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Required Path                                                                                                                              ;
++----------+----------+----+------+--------+-------------------------------------+----------------------------------------------------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location                            ; Element                                                        ;
++----------+----------+----+------+--------+-------------------------------------+----------------------------------------------------------------+
+; 7.499    ; 7.499    ;    ;      ;        ;                                     ; latch edge time                                                ;
+; 7.595    ; 0.096    ;    ;      ;        ;                                     ; clock path                                                     ;
+;   7.499  ;   0.000  ;    ;      ;        ;                                     ; source latency                                                 ;
+;   7.499  ;   0.000  ;    ;      ; 1      ; PIN_AJ16                            ; CLOCK_50                                                       ;
+;   7.499  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X57_Y0_N7                     ; CUDA_IO_PAD                                                    ;
+;   7.499  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|i                                               ;
+;   8.142  ;   0.643  ; RR ; CELL ; 2      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|o                                               ;
+;   8.142  ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X57_Y0_N8                    ; CUDA_IO_IBUF                                                   ;
+;   8.142  ;   0.000  ;    ; RE   ; 2      ; CLK_BUFFER_X57_Y0_N1_I0             ; CLK_BUFFER                                                     ;
+;   10.913 ;   2.771  ;    ; RE   ; 1      ; CLKPIN_TO_PLLCLKIN_MUX_X57_Y0_N0_I2 ; CLKPIN_TO_PLLCLKIN_MUX                                         ;
+;   10.913 ;   0.000  ;    ; RE   ; 1      ; PLL_CLKIN_X117_Y1_N0_I0             ; PLL_CLKIN                                                      ;
+;   10.913 ;   0.000  ; RR ; IC   ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|inclk[0]                    ;
+;   3.311  ;   -7.602 ; RR ; COMP ; 3      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|observablevcoout            ;
+;   3.311  ;   0.000  ; RR ; CELL ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|clk[0]                      ;
+;   3.311  ;   0.000  ;    ; RE   ; 5      ; PLL_3                               ; PLL                                                            ;
+;   5.662  ;   2.351  ;    ; RE   ; 1      ; PLL_BUFFER_X117_Y1_N0_I2            ; PLLBUF                                                         ;
+;   5.662  ;   0.000  ;    ; RE   ; 1      ; CLKBUF_IN_X57_Y0_N28_I3             ; CLKBUF_IN                                                      ;
+;   5.662  ;   0.000  ; RR ; IC   ; 1      ; CLKCTRL_G24                         ; u_pll|u_altpll|auto_generated|clk[0]~clkctrl|inclk[0]          ;
+;   5.662  ;   0.000  ; RR ; CELL ; 32     ; CLKCTRL_G24                         ; u_pll|u_altpll|auto_generated|clk[0]~clkctrl|outclk            ;
+;   5.662  ;   0.000  ;    ; RE   ; 1      ; CLKCTRL_G24                         ; CUDA_CLKBUF                                                    ;
+;   5.669  ;   0.007  ;    ; RE   ; 1      ; CLKBUF_OUT_X57_Y0_N28_I0            ; CLKBUF_OUT                                                     ;
+;   6.218  ;   0.549  ;    ; RE   ; 2      ; GLOBAL_CLK_H_X0_Y45_N0_I24          ; GLOBAL_CLK_H                                                   ;
+;   6.670  ;   0.452  ;    ; RE   ; 1      ; GLOBAL_CLK_V_X87_Y0_N0_I24          ; GLOBAL_CLK_V                                                   ;
+;   6.866  ;   0.196  ;    ; RE   ; 1      ; SCLK_TO_ROWCLK_BUF_X87_Y0_N0_I49    ; SCLK_TO_ROWCLK_BUF                                             ;
+;   7.392  ;   0.526  ;    ; RE   ; 14     ; TB_IO_CLK_X59_Y0_N0_I4              ; TB_IO_CLK                                                      ;
+;   7.452  ;   0.060  ;    ; RE   ; 1      ; BLK_CLK_BUF_X113_Y0_N0_I4           ; BLK_CLK_BUF                                                    ;
+;   7.453  ;   0.001  ; RR ; IC   ; 1      ; FF_X113_Y0_N24                      ; u_memory_phy|g_independent_rx.rx_pad_data[1]|clk               ;
+;   7.898  ;   0.445  ; RR ; CELL ; 1      ; FF_X113_Y0_N24                      ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[1] ;
+;   7.595  ;   -0.303 ;    ;      ;        ;                                     ; clock pessimism removed                                        ;
+; 7.705    ; 0.110    ;    ;      ;        ;                                     ; clock uncertainty                                              ;
+; 7.764    ; 0.059    ;    ; uTh  ; 1      ; FF_X113_Y0_N24                      ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[1] ;
++----------+----------+----+------+--------+-------------------------------------+----------------------------------------------------------------+
+
+----------------------------
+; Extra Fitter Information ;
+----------------------------
+HTML report is unavailable in plain text report export.
+
+
+Path #2: Hold slack is 2.963 
+===============================================================================
++--------------------------------------------------------------------------------------+
+; Path Summary                                                                         ;
++--------------------+-----------------------------------------------------------------+
+; Property           ; Value                                                           ;
++--------------------+-----------------------------------------------------------------+
+; From Node          ; FS_DQ[22]                                                       ;
+; To Node            ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[22] ;
+; Launch Clock       ; SSRAM_CLK_PAD                                                   ;
+; Latch Clock        ; u_pll|u_altpll|auto_generated|pll1|clk[0]                       ;
+; Data Arrival Time  ; 10.723                                                          ;
+; Data Required Time ; 7.760                                                           ;
+; Slack              ; 2.963                                                           ;
++--------------------+-----------------------------------------------------------------+
+
++--------------------------------------------------------------------------------------+
+; Statistics                                                                           ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+; Property               ; Value  ; Count ; Total Delay ; % of Total ; Min    ; Max    ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+; Hold Relationship      ; -0.909 ;       ;             ;            ;        ;        ;
+; Clock Skew             ; -0.098 ;       ;             ;            ;        ;        ;
+; Data Delay             ; 1.125  ;       ;             ;            ;        ;        ;
+; Number of Logic Levels ;        ; 1     ;             ;            ;        ;        ;
+; Physical Delays        ;        ;       ;             ;            ;        ;        ;
+;  Arrival Path          ;        ;       ;             ;            ;        ;        ;
+;   Clock                ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 4     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;    Cell                ;        ; 5     ; 3.388       ; 42         ; 0.000  ; 2.745  ;
+;    PLL Compensation    ;        ; 1     ; -7.794      ; 0          ; -7.794 ; -7.794 ;
+;    Routing Element     ;        ; 11    ; 4.596       ; 58         ; 0.000  ; 2.660  ;
+;   Data                 ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 2     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;    Cell                ;        ; 2     ; 1.125       ; 100        ; 0.512  ; 0.613  ;
+;    Routing Element     ;        ; 2     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;  Required Path         ;        ;       ;             ;            ;        ;        ;
+;   Clock                ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 4     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;    Cell                ;        ; 4     ; 1.088       ; 14         ; 0.000  ; 0.643  ;
+;    PLL Compensation    ;        ; 1     ; -7.602      ; 0          ; -7.602 ; -7.602 ;
+;    Routing Element     ;        ; 15    ; 6.909       ; 86         ; 0.000  ; 2.771  ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+Note: Negative delays are omitted from totals when calculating percentages
+
++----------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Arrival Path                                                                                                                                  ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location                            ; Element                                                           ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+; 8.408    ; 8.408    ;    ;      ;        ;                                     ; launch edge time                                                  ;
+; 8.598    ; 0.190    ;    ;      ;        ;                                     ; clock path                                                        ;
+;   8.408  ;   0.000  ;    ;      ;        ;                                     ; source latency                                                    ;
+;   8.408  ;   0.000  ;    ;      ; 1      ; PIN_AJ16                            ; CLOCK_50                                                          ;
+;   8.408  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X57_Y0_N7                     ; CUDA_IO_PAD                                                       ;
+;   8.408  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|i                                                  ;
+;   9.051  ;   0.643  ; RR ; CELL ; 2      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|o                                                  ;
+;   9.051  ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X57_Y0_N8                    ; CUDA_IO_IBUF                                                      ;
+;   9.051  ;   0.000  ;    ; RE   ; 2      ; CLK_BUFFER_X57_Y0_N1_I0             ; CLK_BUFFER                                                        ;
+;   11.711 ;   2.660  ;    ; RE   ; 1      ; CLKPIN_TO_PLLCLKIN_MUX_X57_Y0_N0_I2 ; CLKPIN_TO_PLLCLKIN_MUX                                            ;
+;   11.711 ;   0.000  ;    ; RE   ; 1      ; PLL_CLKIN_X117_Y1_N0_I0             ; PLL_CLKIN                                                         ;
+;   11.711 ;   0.000  ; RR ; IC   ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|inclk[0]                       ;
+;   3.917  ;   -7.794 ; RR ; COMP ; 3      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|observablevcoout               ;
+;   3.917  ;   0.000  ; RR ; CELL ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|clk[1]                         ;
+;   3.917  ;   0.000  ;    ; RE   ; 5      ; PLL_3                               ; PLL                                                               ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; PLL_BUFFER_X117_Y1_N0_I0            ; PLLBUF                                                            ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; CLKBUF_IN_X117_Y1_N1_I0             ; CLKBUF_IN                                                         ;
+;   3.917  ;   0.000  ; RR ; IC   ; 1      ; CLKCTRL_PLL3E0                      ; u_pll|u_altpll|auto_generated|clk[1]~clkctrl_e_SSRAM_CLK|inclk[0] ;
+;   3.917  ;   0.000  ; RR ; CELL ; 1      ; CLKCTRL_PLL3E0                      ; u_pll|u_altpll|auto_generated|clk[1]~clkctrl_e_SSRAM_CLK|outclk   ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; CLKCTRL_PLL3E0                      ; CUDA_CLKBUF                                                       ;
+;   5.853  ;   1.936  ;    ; RE   ; 1      ; CLKBUF_OUT_X117_Y1_N1_I0            ; CLKBUF_OUT                                                        ;
+;   5.853  ;   0.000  ;    ; RE   ; 1      ; IO_RAW_DATAOUT_X115_Y0_N3_I0        ; IO_RAWDATAOUT                                                     ;
+;   5.853  ;   0.000  ; RR ; IC   ; 1      ; IOOBUF_X115_Y0_N23                  ; SSRAM_CLK~output|i                                                ;
+;   8.598  ;   2.745  ; RR ; CELL ; 1      ; IOOBUF_X115_Y0_N23                  ; SSRAM_CLK~output|o                                                ;
+;   8.598  ;   0.000  ; RR ; CELL ; 0      ; PIN_AF24                            ; SSRAM_CLK                                                         ;
+; 9.598    ; 1.000    ; R  ; iExt ; 1      ; PIN_AC16                            ; FS_DQ[22]                                                         ;
+; 10.723   ; 1.125    ;    ;      ;        ;                                     ; data path                                                         ;
+;   9.598  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X48_Y0_N7                     ; CUDA_IO_PAD                                                       ;
+;   9.598  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X48_Y0_N8                    ; FS_DQ[22]~input|i                                                 ;
+;   10.211 ;   0.613  ; RR ; CELL ; 1      ; IOIBUF_X48_Y0_N8                    ; FS_DQ[22]~input|o                                                 ;
+;   10.211 ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X48_Y0_N8                    ; CUDA_IO_IBUF                                                      ;
+;   10.211 ;   0.000  ; RR ; IC   ; 1      ; FF_X48_Y0_N10                       ; u_memory_phy|g_independent_rx.rx_pad_data[22]|d                   ;
+;   10.723 ;   0.512  ; RR ; CELL ; 1      ; FF_X48_Y0_N10                       ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[22]   ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Required Path                                                                                                                               ;
++----------+----------+----+------+--------+-------------------------------------+-----------------------------------------------------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location                            ; Element                                                         ;
++----------+----------+----+------+--------+-------------------------------------+-----------------------------------------------------------------+
+; 7.499    ; 7.499    ;    ;      ;        ;                                     ; latch edge time                                                 ;
+; 7.591    ; 0.092    ;    ;      ;        ;                                     ; clock path                                                      ;
+;   7.499  ;   0.000  ;    ;      ;        ;                                     ; source latency                                                  ;
+;   7.499  ;   0.000  ;    ;      ; 1      ; PIN_AJ16                            ; CLOCK_50                                                        ;
+;   7.499  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X57_Y0_N7                     ; CUDA_IO_PAD                                                     ;
+;   7.499  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|i                                                ;
+;   8.142  ;   0.643  ; RR ; CELL ; 2      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|o                                                ;
+;   8.142  ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X57_Y0_N8                    ; CUDA_IO_IBUF                                                    ;
+;   8.142  ;   0.000  ;    ; RE   ; 2      ; CLK_BUFFER_X57_Y0_N1_I0             ; CLK_BUFFER                                                      ;
+;   10.913 ;   2.771  ;    ; RE   ; 1      ; CLKPIN_TO_PLLCLKIN_MUX_X57_Y0_N0_I2 ; CLKPIN_TO_PLLCLKIN_MUX                                          ;
+;   10.913 ;   0.000  ;    ; RE   ; 1      ; PLL_CLKIN_X117_Y1_N0_I0             ; PLL_CLKIN                                                       ;
+;   10.913 ;   0.000  ; RR ; IC   ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|inclk[0]                     ;
+;   3.311  ;   -7.602 ; RR ; COMP ; 3      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|observablevcoout             ;
+;   3.311  ;   0.000  ; RR ; CELL ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|clk[0]                       ;
+;   3.311  ;   0.000  ;    ; RE   ; 5      ; PLL_3                               ; PLL                                                             ;
+;   5.662  ;   2.351  ;    ; RE   ; 1      ; PLL_BUFFER_X117_Y1_N0_I2            ; PLLBUF                                                          ;
+;   5.662  ;   0.000  ;    ; RE   ; 1      ; CLKBUF_IN_X57_Y0_N28_I3             ; CLKBUF_IN                                                       ;
+;   5.662  ;   0.000  ; RR ; IC   ; 1      ; CLKCTRL_G24                         ; u_pll|u_altpll|auto_generated|clk[0]~clkctrl|inclk[0]           ;
+;   5.662  ;   0.000  ; RR ; CELL ; 32     ; CLKCTRL_G24                         ; u_pll|u_altpll|auto_generated|clk[0]~clkctrl|outclk             ;
+;   5.662  ;   0.000  ;    ; RE   ; 1      ; CLKCTRL_G24                         ; CUDA_CLKBUF                                                     ;
+;   5.669  ;   0.007  ;    ; RE   ; 1      ; CLKBUF_OUT_X57_Y0_N28_I0            ; CLKBUF_OUT                                                      ;
+;   6.218  ;   0.549  ;    ; RE   ; 2      ; GLOBAL_CLK_H_X0_Y45_N0_I24          ; GLOBAL_CLK_H                                                    ;
+;   6.670  ;   0.452  ;    ; RE   ; 1      ; GLOBAL_CLK_V_X29_Y0_N0_I24          ; GLOBAL_CLK_V                                                    ;
+;   6.866  ;   0.196  ;    ; RE   ; 1      ; SCLK_TO_ROWCLK_BUF_X29_Y0_N0_I49    ; SCLK_TO_ROWCLK_BUF                                              ;
+;   7.389  ;   0.523  ;    ; RE   ; 5      ; TB_IO_CLK_X1_Y0_N0_I4               ; TB_IO_CLK                                                       ;
+;   7.449  ;   0.060  ;    ; RE   ; 2      ; BLK_CLK_BUF_X48_Y0_N0_I4            ; BLK_CLK_BUF                                                     ;
+;   7.449  ;   0.000  ; RR ; IC   ; 1      ; FF_X48_Y0_N10                       ; u_memory_phy|g_independent_rx.rx_pad_data[22]|clk               ;
+;   7.894  ;   0.445  ; RR ; CELL ; 1      ; FF_X48_Y0_N10                       ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[22] ;
+;   7.591  ;   -0.303 ;    ;      ;        ;                                     ; clock pessimism removed                                         ;
+; 7.701    ; 0.110    ;    ;      ;        ;                                     ; clock uncertainty                                               ;
+; 7.760    ; 0.059    ;    ; uTh  ; 1      ; FF_X48_Y0_N10                       ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[22] ;
++----------+----------+----+------+--------+-------------------------------------+-----------------------------------------------------------------+
+
+----------------------------
+; Extra Fitter Information ;
+----------------------------
+HTML report is unavailable in plain text report export.
+
+
+Path #3: Hold slack is 2.964 
+===============================================================================
++--------------------------------------------------------------------------------------+
+; Path Summary                                                                         ;
++--------------------+-----------------------------------------------------------------+
+; Property           ; Value                                                           ;
++--------------------+-----------------------------------------------------------------+
+; From Node          ; FS_DQ[25]                                                       ;
+; To Node            ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[25] ;
+; Launch Clock       ; SSRAM_CLK_PAD                                                   ;
+; Latch Clock        ; u_pll|u_altpll|auto_generated|pll1|clk[0]                       ;
+; Data Arrival Time  ; 10.723                                                          ;
+; Data Required Time ; 7.759                                                           ;
+; Slack              ; 2.964                                                           ;
++--------------------+-----------------------------------------------------------------+
+
++--------------------------------------------------------------------------------------+
+; Statistics                                                                           ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+; Property               ; Value  ; Count ; Total Delay ; % of Total ; Min    ; Max    ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+; Hold Relationship      ; -0.909 ;       ;             ;            ;        ;        ;
+; Clock Skew             ; -0.099 ;       ;             ;            ;        ;        ;
+; Data Delay             ; 1.125  ;       ;             ;            ;        ;        ;
+; Number of Logic Levels ;        ; 1     ;             ;            ;        ;        ;
+; Physical Delays        ;        ;       ;             ;            ;        ;        ;
+;  Arrival Path          ;        ;       ;             ;            ;        ;        ;
+;   Clock                ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 4     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;    Cell                ;        ; 5     ; 3.388       ; 42         ; 0.000  ; 2.745  ;
+;    PLL Compensation    ;        ; 1     ; -7.794      ; 0          ; -7.794 ; -7.794 ;
+;    Routing Element     ;        ; 11    ; 4.596       ; 58         ; 0.000  ; 2.660  ;
+;   Data                 ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 2     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;    Cell                ;        ; 2     ; 1.125       ; 100        ; 0.512  ; 0.613  ;
+;    Routing Element     ;        ; 2     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;  Required Path         ;        ;       ;             ;            ;        ;        ;
+;   Clock                ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 4     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;    Cell                ;        ; 4     ; 1.088       ; 14         ; 0.000  ; 0.643  ;
+;    PLL Compensation    ;        ; 1     ; -7.602      ; 0          ; -7.602 ; -7.602 ;
+;    Routing Element     ;        ; 15    ; 6.908       ; 86         ; 0.000  ; 2.771  ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+Note: Negative delays are omitted from totals when calculating percentages
+
++----------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Arrival Path                                                                                                                                  ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location                            ; Element                                                           ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+; 8.408    ; 8.408    ;    ;      ;        ;                                     ; launch edge time                                                  ;
+; 8.598    ; 0.190    ;    ;      ;        ;                                     ; clock path                                                        ;
+;   8.408  ;   0.000  ;    ;      ;        ;                                     ; source latency                                                    ;
+;   8.408  ;   0.000  ;    ;      ; 1      ; PIN_AJ16                            ; CLOCK_50                                                          ;
+;   8.408  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X57_Y0_N7                     ; CUDA_IO_PAD                                                       ;
+;   8.408  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|i                                                  ;
+;   9.051  ;   0.643  ; RR ; CELL ; 2      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|o                                                  ;
+;   9.051  ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X57_Y0_N8                    ; CUDA_IO_IBUF                                                      ;
+;   9.051  ;   0.000  ;    ; RE   ; 2      ; CLK_BUFFER_X57_Y0_N1_I0             ; CLK_BUFFER                                                        ;
+;   11.711 ;   2.660  ;    ; RE   ; 1      ; CLKPIN_TO_PLLCLKIN_MUX_X57_Y0_N0_I2 ; CLKPIN_TO_PLLCLKIN_MUX                                            ;
+;   11.711 ;   0.000  ;    ; RE   ; 1      ; PLL_CLKIN_X117_Y1_N0_I0             ; PLL_CLKIN                                                         ;
+;   11.711 ;   0.000  ; RR ; IC   ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|inclk[0]                       ;
+;   3.917  ;   -7.794 ; RR ; COMP ; 3      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|observablevcoout               ;
+;   3.917  ;   0.000  ; RR ; CELL ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|clk[1]                         ;
+;   3.917  ;   0.000  ;    ; RE   ; 5      ; PLL_3                               ; PLL                                                               ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; PLL_BUFFER_X117_Y1_N0_I0            ; PLLBUF                                                            ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; CLKBUF_IN_X117_Y1_N1_I0             ; CLKBUF_IN                                                         ;
+;   3.917  ;   0.000  ; RR ; IC   ; 1      ; CLKCTRL_PLL3E0                      ; u_pll|u_altpll|auto_generated|clk[1]~clkctrl_e_SSRAM_CLK|inclk[0] ;
+;   3.917  ;   0.000  ; RR ; CELL ; 1      ; CLKCTRL_PLL3E0                      ; u_pll|u_altpll|auto_generated|clk[1]~clkctrl_e_SSRAM_CLK|outclk   ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; CLKCTRL_PLL3E0                      ; CUDA_CLKBUF                                                       ;
+;   5.853  ;   1.936  ;    ; RE   ; 1      ; CLKBUF_OUT_X117_Y1_N1_I0            ; CLKBUF_OUT                                                        ;
+;   5.853  ;   0.000  ;    ; RE   ; 1      ; IO_RAW_DATAOUT_X115_Y0_N3_I0        ; IO_RAWDATAOUT                                                     ;
+;   5.853  ;   0.000  ; RR ; IC   ; 1      ; IOOBUF_X115_Y0_N23                  ; SSRAM_CLK~output|i                                                ;
+;   8.598  ;   2.745  ; RR ; CELL ; 1      ; IOOBUF_X115_Y0_N23                  ; SSRAM_CLK~output|o                                                ;
+;   8.598  ;   0.000  ; RR ; CELL ; 0      ; PIN_AF24                            ; SSRAM_CLK                                                         ;
+; 9.598    ; 1.000    ; R  ; iExt ; 1      ; PIN_AD16                            ; FS_DQ[25]                                                         ;
+; 10.723   ; 1.125    ;    ;      ;        ;                                     ; data path                                                         ;
+;   9.598  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X63_Y0_N7                     ; CUDA_IO_PAD                                                       ;
+;   9.598  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X63_Y0_N8                    ; FS_DQ[25]~input|i                                                 ;
+;   10.211 ;   0.613  ; RR ; CELL ; 1      ; IOIBUF_X63_Y0_N8                    ; FS_DQ[25]~input|o                                                 ;
+;   10.211 ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X63_Y0_N8                    ; CUDA_IO_IBUF                                                      ;
+;   10.211 ;   0.000  ; RR ; IC   ; 1      ; FF_X63_Y0_N10                       ; u_memory_phy|g_independent_rx.rx_pad_data[25]|d                   ;
+;   10.723 ;   0.512  ; RR ; CELL ; 1      ; FF_X63_Y0_N10                       ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[25]   ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Required Path                                                                                                                               ;
++----------+----------+----+------+--------+-------------------------------------+-----------------------------------------------------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location                            ; Element                                                         ;
++----------+----------+----+------+--------+-------------------------------------+-----------------------------------------------------------------+
+; 7.499    ; 7.499    ;    ;      ;        ;                                     ; latch edge time                                                 ;
+; 7.590    ; 0.091    ;    ;      ;        ;                                     ; clock path                                                      ;
+;   7.499  ;   0.000  ;    ;      ;        ;                                     ; source latency                                                  ;
+;   7.499  ;   0.000  ;    ;      ; 1      ; PIN_AJ16                            ; CLOCK_50                                                        ;
+;   7.499  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X57_Y0_N7                     ; CUDA_IO_PAD                                                     ;
+;   7.499  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|i                                                ;
+;   8.142  ;   0.643  ; RR ; CELL ; 2      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|o                                                ;
+;   8.142  ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X57_Y0_N8                    ; CUDA_IO_IBUF                                                    ;
+;   8.142  ;   0.000  ;    ; RE   ; 2      ; CLK_BUFFER_X57_Y0_N1_I0             ; CLK_BUFFER                                                      ;
+;   10.913 ;   2.771  ;    ; RE   ; 1      ; CLKPIN_TO_PLLCLKIN_MUX_X57_Y0_N0_I2 ; CLKPIN_TO_PLLCLKIN_MUX                                          ;
+;   10.913 ;   0.000  ;    ; RE   ; 1      ; PLL_CLKIN_X117_Y1_N0_I0             ; PLL_CLKIN                                                       ;
+;   10.913 ;   0.000  ; RR ; IC   ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|inclk[0]                     ;
+;   3.311  ;   -7.602 ; RR ; COMP ; 3      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|observablevcoout             ;
+;   3.311  ;   0.000  ; RR ; CELL ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|clk[0]                       ;
+;   3.311  ;   0.000  ;    ; RE   ; 5      ; PLL_3                               ; PLL                                                             ;
+;   5.662  ;   2.351  ;    ; RE   ; 1      ; PLL_BUFFER_X117_Y1_N0_I2            ; PLLBUF                                                          ;
+;   5.662  ;   0.000  ;    ; RE   ; 1      ; CLKBUF_IN_X57_Y0_N28_I3             ; CLKBUF_IN                                                       ;
+;   5.662  ;   0.000  ; RR ; IC   ; 1      ; CLKCTRL_G24                         ; u_pll|u_altpll|auto_generated|clk[0]~clkctrl|inclk[0]           ;
+;   5.662  ;   0.000  ; RR ; CELL ; 32     ; CLKCTRL_G24                         ; u_pll|u_altpll|auto_generated|clk[0]~clkctrl|outclk             ;
+;   5.662  ;   0.000  ;    ; RE   ; 1      ; CLKCTRL_G24                         ; CUDA_CLKBUF                                                     ;
+;   5.669  ;   0.007  ;    ; RE   ; 1      ; CLKBUF_OUT_X57_Y0_N28_I0            ; CLKBUF_OUT                                                      ;
+;   6.218  ;   0.549  ;    ; RE   ; 2      ; GLOBAL_CLK_H_X0_Y45_N0_I24          ; GLOBAL_CLK_H                                                    ;
+;   6.670  ;   0.452  ;    ; RE   ; 1      ; GLOBAL_CLK_V_X87_Y0_N0_I24          ; GLOBAL_CLK_V                                                    ;
+;   6.866  ;   0.196  ;    ; RE   ; 1      ; SCLK_TO_ROWCLK_BUF_X87_Y0_N0_I49    ; SCLK_TO_ROWCLK_BUF                                              ;
+;   7.388  ;   0.522  ;    ; RE   ; 14     ; TB_IO_CLK_X59_Y0_N0_I4              ; TB_IO_CLK                                                       ;
+;   7.448  ;   0.060  ;    ; RE   ; 3      ; BLK_CLK_BUF_X63_Y0_N0_I4            ; BLK_CLK_BUF                                                     ;
+;   7.448  ;   0.000  ; RR ; IC   ; 1      ; FF_X63_Y0_N10                       ; u_memory_phy|g_independent_rx.rx_pad_data[25]|clk               ;
+;   7.893  ;   0.445  ; RR ; CELL ; 1      ; FF_X63_Y0_N10                       ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[25] ;
+;   7.590  ;   -0.303 ;    ;      ;        ;                                     ; clock pessimism removed                                         ;
+; 7.700    ; 0.110    ;    ;      ;        ;                                     ; clock uncertainty                                               ;
+; 7.759    ; 0.059    ;    ; uTh  ; 1      ; FF_X63_Y0_N10                       ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[25] ;
++----------+----------+----+------+--------+-------------------------------------+-----------------------------------------------------------------+
+
+----------------------------
+; Extra Fitter Information ;
+----------------------------
+HTML report is unavailable in plain text report export.
+
+
+Path #4: Hold slack is 2.966 
+===============================================================================
++-------------------------------------------------------------------------------------+
+; Path Summary                                                                        ;
++--------------------+----------------------------------------------------------------+
+; Property           ; Value                                                          ;
++--------------------+----------------------------------------------------------------+
+; From Node          ; FS_DQ[8]                                                       ;
+; To Node            ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[8] ;
+; Launch Clock       ; SSRAM_CLK_PAD                                                  ;
+; Latch Clock        ; u_pll|u_altpll|auto_generated|pll1|clk[0]                      ;
+; Data Arrival Time  ; 10.723                                                         ;
+; Data Required Time ; 7.757                                                          ;
+; Slack              ; 2.966                                                          ;
++--------------------+----------------------------------------------------------------+
+
++--------------------------------------------------------------------------------------+
+; Statistics                                                                           ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+; Property               ; Value  ; Count ; Total Delay ; % of Total ; Min    ; Max    ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+; Hold Relationship      ; -0.909 ;       ;             ;            ;        ;        ;
+; Clock Skew             ; -0.101 ;       ;             ;            ;        ;        ;
+; Data Delay             ; 1.125  ;       ;             ;            ;        ;        ;
+; Number of Logic Levels ;        ; 1     ;             ;            ;        ;        ;
+; Physical Delays        ;        ;       ;             ;            ;        ;        ;
+;  Arrival Path          ;        ;       ;             ;            ;        ;        ;
+;   Clock                ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 4     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;    Cell                ;        ; 5     ; 3.388       ; 42         ; 0.000  ; 2.745  ;
+;    PLL Compensation    ;        ; 1     ; -7.794      ; 0          ; -7.794 ; -7.794 ;
+;    Routing Element     ;        ; 11    ; 4.596       ; 58         ; 0.000  ; 2.660  ;
+;   Data                 ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 2     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;    Cell                ;        ; 2     ; 1.125       ; 100        ; 0.512  ; 0.613  ;
+;    Routing Element     ;        ; 2     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;  Required Path         ;        ;       ;             ;            ;        ;        ;
+;   Clock                ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 4     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;    Cell                ;        ; 4     ; 1.088       ; 14         ; 0.000  ; 0.643  ;
+;    PLL Compensation    ;        ; 1     ; -7.602      ; 0          ; -7.602 ; -7.602 ;
+;    Routing Element     ;        ; 15    ; 6.906       ; 86         ; 0.000  ; 2.771  ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+Note: Negative delays are omitted from totals when calculating percentages
+
++----------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Arrival Path                                                                                                                                  ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location                            ; Element                                                           ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+; 8.408    ; 8.408    ;    ;      ;        ;                                     ; launch edge time                                                  ;
+; 8.598    ; 0.190    ;    ;      ;        ;                                     ; clock path                                                        ;
+;   8.408  ;   0.000  ;    ;      ;        ;                                     ; source latency                                                    ;
+;   8.408  ;   0.000  ;    ;      ; 1      ; PIN_AJ16                            ; CLOCK_50                                                          ;
+;   8.408  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X57_Y0_N7                     ; CUDA_IO_PAD                                                       ;
+;   8.408  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|i                                                  ;
+;   9.051  ;   0.643  ; RR ; CELL ; 2      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|o                                                  ;
+;   9.051  ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X57_Y0_N8                    ; CUDA_IO_IBUF                                                      ;
+;   9.051  ;   0.000  ;    ; RE   ; 2      ; CLK_BUFFER_X57_Y0_N1_I0             ; CLK_BUFFER                                                        ;
+;   11.711 ;   2.660  ;    ; RE   ; 1      ; CLKPIN_TO_PLLCLKIN_MUX_X57_Y0_N0_I2 ; CLKPIN_TO_PLLCLKIN_MUX                                            ;
+;   11.711 ;   0.000  ;    ; RE   ; 1      ; PLL_CLKIN_X117_Y1_N0_I0             ; PLL_CLKIN                                                         ;
+;   11.711 ;   0.000  ; RR ; IC   ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|inclk[0]                       ;
+;   3.917  ;   -7.794 ; RR ; COMP ; 3      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|observablevcoout               ;
+;   3.917  ;   0.000  ; RR ; CELL ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|clk[1]                         ;
+;   3.917  ;   0.000  ;    ; RE   ; 5      ; PLL_3                               ; PLL                                                               ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; PLL_BUFFER_X117_Y1_N0_I0            ; PLLBUF                                                            ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; CLKBUF_IN_X117_Y1_N1_I0             ; CLKBUF_IN                                                         ;
+;   3.917  ;   0.000  ; RR ; IC   ; 1      ; CLKCTRL_PLL3E0                      ; u_pll|u_altpll|auto_generated|clk[1]~clkctrl_e_SSRAM_CLK|inclk[0] ;
+;   3.917  ;   0.000  ; RR ; CELL ; 1      ; CLKCTRL_PLL3E0                      ; u_pll|u_altpll|auto_generated|clk[1]~clkctrl_e_SSRAM_CLK|outclk   ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; CLKCTRL_PLL3E0                      ; CUDA_CLKBUF                                                       ;
+;   5.853  ;   1.936  ;    ; RE   ; 1      ; CLKBUF_OUT_X117_Y1_N1_I0            ; CLKBUF_OUT                                                        ;
+;   5.853  ;   0.000  ;    ; RE   ; 1      ; IO_RAW_DATAOUT_X115_Y0_N3_I0        ; IO_RAWDATAOUT                                                     ;
+;   5.853  ;   0.000  ; RR ; IC   ; 1      ; IOOBUF_X115_Y0_N23                  ; SSRAM_CLK~output|i                                                ;
+;   8.598  ;   2.745  ; RR ; CELL ; 1      ; IOOBUF_X115_Y0_N23                  ; SSRAM_CLK~output|o                                                ;
+;   8.598  ;   0.000  ; RR ; CELL ; 0      ; PIN_AF24                            ; SSRAM_CLK                                                         ;
+; 9.598    ; 1.000    ; R  ; iExt ; 1      ; PIN_AB17                            ; FS_DQ[8]                                                          ;
+; 10.723   ; 1.125    ;    ;      ;        ;                                     ; data path                                                         ;
+;   9.598  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X66_Y0_N21                    ; CUDA_IO_PAD                                                       ;
+;   9.598  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X66_Y0_N22                   ; FS_DQ[8]~input|i                                                  ;
+;   10.211 ;   0.613  ; RR ; CELL ; 1      ; IOIBUF_X66_Y0_N22                   ; FS_DQ[8]~input|o                                                  ;
+;   10.211 ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X66_Y0_N22                   ; CUDA_IO_IBUF                                                      ;
+;   10.211 ;   0.000  ; RR ; IC   ; 1      ; FF_X66_Y0_N24                       ; u_memory_phy|g_independent_rx.rx_pad_data[8]|d                    ;
+;   10.723 ;   0.512  ; RR ; CELL ; 1      ; FF_X66_Y0_N24                       ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[8]    ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Required Path                                                                                                                              ;
++----------+----------+----+------+--------+-------------------------------------+----------------------------------------------------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location                            ; Element                                                        ;
++----------+----------+----+------+--------+-------------------------------------+----------------------------------------------------------------+
+; 7.499    ; 7.499    ;    ;      ;        ;                                     ; latch edge time                                                ;
+; 7.588    ; 0.089    ;    ;      ;        ;                                     ; clock path                                                     ;
+;   7.499  ;   0.000  ;    ;      ;        ;                                     ; source latency                                                 ;
+;   7.499  ;   0.000  ;    ;      ; 1      ; PIN_AJ16                            ; CLOCK_50                                                       ;
+;   7.499  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X57_Y0_N7                     ; CUDA_IO_PAD                                                    ;
+;   7.499  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|i                                               ;
+;   8.142  ;   0.643  ; RR ; CELL ; 2      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|o                                               ;
+;   8.142  ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X57_Y0_N8                    ; CUDA_IO_IBUF                                                   ;
+;   8.142  ;   0.000  ;    ; RE   ; 2      ; CLK_BUFFER_X57_Y0_N1_I0             ; CLK_BUFFER                                                     ;
+;   10.913 ;   2.771  ;    ; RE   ; 1      ; CLKPIN_TO_PLLCLKIN_MUX_X57_Y0_N0_I2 ; CLKPIN_TO_PLLCLKIN_MUX                                         ;
+;   10.913 ;   0.000  ;    ; RE   ; 1      ; PLL_CLKIN_X117_Y1_N0_I0             ; PLL_CLKIN                                                      ;
+;   10.913 ;   0.000  ; RR ; IC   ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|inclk[0]                    ;
+;   3.311  ;   -7.602 ; RR ; COMP ; 3      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|observablevcoout            ;
+;   3.311  ;   0.000  ; RR ; CELL ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|clk[0]                      ;
+;   3.311  ;   0.000  ;    ; RE   ; 5      ; PLL_3                               ; PLL                                                            ;
+;   5.662  ;   2.351  ;    ; RE   ; 1      ; PLL_BUFFER_X117_Y1_N0_I2            ; PLLBUF                                                         ;
+;   5.662  ;   0.000  ;    ; RE   ; 1      ; CLKBUF_IN_X57_Y0_N28_I3             ; CLKBUF_IN                                                      ;
+;   5.662  ;   0.000  ; RR ; IC   ; 1      ; CLKCTRL_G24                         ; u_pll|u_altpll|auto_generated|clk[0]~clkctrl|inclk[0]          ;
+;   5.662  ;   0.000  ; RR ; CELL ; 32     ; CLKCTRL_G24                         ; u_pll|u_altpll|auto_generated|clk[0]~clkctrl|outclk            ;
+;   5.662  ;   0.000  ;    ; RE   ; 1      ; CLKCTRL_G24                         ; CUDA_CLKBUF                                                    ;
+;   5.669  ;   0.007  ;    ; RE   ; 1      ; CLKBUF_OUT_X57_Y0_N28_I0            ; CLKBUF_OUT                                                     ;
+;   6.218  ;   0.549  ;    ; RE   ; 2      ; GLOBAL_CLK_H_X0_Y45_N0_I24          ; GLOBAL_CLK_H                                                   ;
+;   6.670  ;   0.452  ;    ; RE   ; 1      ; GLOBAL_CLK_V_X87_Y0_N0_I24          ; GLOBAL_CLK_V                                                   ;
+;   6.866  ;   0.196  ;    ; RE   ; 1      ; SCLK_TO_ROWCLK_BUF_X87_Y0_N0_I49    ; SCLK_TO_ROWCLK_BUF                                             ;
+;   7.386  ;   0.520  ;    ; RE   ; 14     ; TB_IO_CLK_X59_Y0_N0_I4              ; TB_IO_CLK                                                      ;
+;   7.446  ;   0.060  ;    ; RE   ; 1      ; BLK_CLK_BUF_X66_Y0_N0_I4            ; BLK_CLK_BUF                                                    ;
+;   7.446  ;   0.000  ; RR ; IC   ; 1      ; FF_X66_Y0_N24                       ; u_memory_phy|g_independent_rx.rx_pad_data[8]|clk               ;
+;   7.891  ;   0.445  ; RR ; CELL ; 1      ; FF_X66_Y0_N24                       ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[8] ;
+;   7.588  ;   -0.303 ;    ;      ;        ;                                     ; clock pessimism removed                                        ;
+; 7.698    ; 0.110    ;    ;      ;        ;                                     ; clock uncertainty                                              ;
+; 7.757    ; 0.059    ;    ; uTh  ; 1      ; FF_X66_Y0_N24                       ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[8] ;
++----------+----------+----+------+--------+-------------------------------------+----------------------------------------------------------------+
+
+----------------------------
+; Extra Fitter Information ;
+----------------------------
+HTML report is unavailable in plain text report export.
+
+
+Path #5: Hold slack is 2.992 
+===============================================================================
++-------------------------------------------------------------------------------------+
+; Path Summary                                                                        ;
++--------------------+----------------------------------------------------------------+
+; Property           ; Value                                                          ;
++--------------------+----------------------------------------------------------------+
+; From Node          ; FS_DQ[4]                                                       ;
+; To Node            ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[4] ;
+; Launch Clock       ; SSRAM_CLK_PAD                                                  ;
+; Latch Clock        ; u_pll|u_altpll|auto_generated|pll1|clk[0]                      ;
+; Data Arrival Time  ; 10.753                                                         ;
+; Data Required Time ; 7.761                                                          ;
+; Slack              ; 2.992                                                          ;
++--------------------+----------------------------------------------------------------+
+
++--------------------------------------------------------------------------------------+
+; Statistics                                                                           ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+; Property               ; Value  ; Count ; Total Delay ; % of Total ; Min    ; Max    ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+; Hold Relationship      ; -0.909 ;       ;             ;            ;        ;        ;
+; Clock Skew             ; -0.097 ;       ;             ;            ;        ;        ;
+; Data Delay             ; 1.155  ;       ;             ;            ;        ;        ;
+; Number of Logic Levels ;        ; 1     ;             ;            ;        ;        ;
+; Physical Delays        ;        ;       ;             ;            ;        ;        ;
+;  Arrival Path          ;        ;       ;             ;            ;        ;        ;
+;   Clock                ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 4     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;    Cell                ;        ; 5     ; 3.388       ; 42         ; 0.000  ; 2.745  ;
+;    PLL Compensation    ;        ; 1     ; -7.794      ; 0          ; -7.794 ; -7.794 ;
+;    Routing Element     ;        ; 11    ; 4.596       ; 58         ; 0.000  ; 2.660  ;
+;   Data                 ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 2     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;    Cell                ;        ; 2     ; 1.155       ; 100        ; 0.512  ; 0.643  ;
+;    Routing Element     ;        ; 2     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;  Required Path         ;        ;       ;             ;            ;        ;        ;
+;   Clock                ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 4     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;    Cell                ;        ; 4     ; 1.088       ; 14         ; 0.000  ; 0.643  ;
+;    PLL Compensation    ;        ; 1     ; -7.602      ; 0          ; -7.602 ; -7.602 ;
+;    Routing Element     ;        ; 15    ; 6.910       ; 86         ; 0.000  ; 2.771  ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+Note: Negative delays are omitted from totals when calculating percentages
+
++----------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Arrival Path                                                                                                                                  ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location                            ; Element                                                           ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+; 8.408    ; 8.408    ;    ;      ;        ;                                     ; launch edge time                                                  ;
+; 8.598    ; 0.190    ;    ;      ;        ;                                     ; clock path                                                        ;
+;   8.408  ;   0.000  ;    ;      ;        ;                                     ; source latency                                                    ;
+;   8.408  ;   0.000  ;    ;      ; 1      ; PIN_AJ16                            ; CLOCK_50                                                          ;
+;   8.408  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X57_Y0_N7                     ; CUDA_IO_PAD                                                       ;
+;   8.408  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|i                                                  ;
+;   9.051  ;   0.643  ; RR ; CELL ; 2      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|o                                                  ;
+;   9.051  ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X57_Y0_N8                    ; CUDA_IO_IBUF                                                      ;
+;   9.051  ;   0.000  ;    ; RE   ; 2      ; CLK_BUFFER_X57_Y0_N1_I0             ; CLK_BUFFER                                                        ;
+;   11.711 ;   2.660  ;    ; RE   ; 1      ; CLKPIN_TO_PLLCLKIN_MUX_X57_Y0_N0_I2 ; CLKPIN_TO_PLLCLKIN_MUX                                            ;
+;   11.711 ;   0.000  ;    ; RE   ; 1      ; PLL_CLKIN_X117_Y1_N0_I0             ; PLL_CLKIN                                                         ;
+;   11.711 ;   0.000  ; RR ; IC   ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|inclk[0]                       ;
+;   3.917  ;   -7.794 ; RR ; COMP ; 3      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|observablevcoout               ;
+;   3.917  ;   0.000  ; RR ; CELL ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|clk[1]                         ;
+;   3.917  ;   0.000  ;    ; RE   ; 5      ; PLL_3                               ; PLL                                                               ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; PLL_BUFFER_X117_Y1_N0_I0            ; PLLBUF                                                            ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; CLKBUF_IN_X117_Y1_N1_I0             ; CLKBUF_IN                                                         ;
+;   3.917  ;   0.000  ; RR ; IC   ; 1      ; CLKCTRL_PLL3E0                      ; u_pll|u_altpll|auto_generated|clk[1]~clkctrl_e_SSRAM_CLK|inclk[0] ;
+;   3.917  ;   0.000  ; RR ; CELL ; 1      ; CLKCTRL_PLL3E0                      ; u_pll|u_altpll|auto_generated|clk[1]~clkctrl_e_SSRAM_CLK|outclk   ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; CLKCTRL_PLL3E0                      ; CUDA_CLKBUF                                                       ;
+;   5.853  ;   1.936  ;    ; RE   ; 1      ; CLKBUF_OUT_X117_Y1_N1_I0            ; CLKBUF_OUT                                                        ;
+;   5.853  ;   0.000  ;    ; RE   ; 1      ; IO_RAW_DATAOUT_X115_Y0_N3_I0        ; IO_RAWDATAOUT                                                     ;
+;   5.853  ;   0.000  ; RR ; IC   ; 1      ; IOOBUF_X115_Y0_N23                  ; SSRAM_CLK~output|i                                                ;
+;   8.598  ;   2.745  ; RR ; CELL ; 1      ; IOOBUF_X115_Y0_N23                  ; SSRAM_CLK~output|o                                                ;
+;   8.598  ;   0.000  ; RR ; CELL ; 0      ; PIN_AF24                            ; SSRAM_CLK                                                         ;
+; 9.598    ; 1.000    ; R  ; iExt ; 1      ; PIN_AA21                            ; FS_DQ[4]                                                          ;
+; 10.753   ; 1.155    ;    ;      ;        ;                                     ; data path                                                         ;
+;   9.598  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X108_Y0_N7                    ; CUDA_IO_PAD                                                       ;
+;   9.598  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X108_Y0_N8                   ; FS_DQ[4]~input|i                                                  ;
+;   10.241 ;   0.643  ; RR ; CELL ; 1      ; IOIBUF_X108_Y0_N8                   ; FS_DQ[4]~input|o                                                  ;
+;   10.241 ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X108_Y0_N8                   ; CUDA_IO_IBUF                                                      ;
+;   10.241 ;   0.000  ; RR ; IC   ; 1      ; FF_X108_Y0_N10                      ; u_memory_phy|g_independent_rx.rx_pad_data[4]|d                    ;
+;   10.753 ;   0.512  ; RR ; CELL ; 1      ; FF_X108_Y0_N10                      ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[4]    ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Required Path                                                                                                                              ;
++----------+----------+----+------+--------+-------------------------------------+----------------------------------------------------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location                            ; Element                                                        ;
++----------+----------+----+------+--------+-------------------------------------+----------------------------------------------------------------+
+; 7.499    ; 7.499    ;    ;      ;        ;                                     ; latch edge time                                                ;
+; 7.592    ; 0.093    ;    ;      ;        ;                                     ; clock path                                                     ;
+;   7.499  ;   0.000  ;    ;      ;        ;                                     ; source latency                                                 ;
+;   7.499  ;   0.000  ;    ;      ; 1      ; PIN_AJ16                            ; CLOCK_50                                                       ;
+;   7.499  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X57_Y0_N7                     ; CUDA_IO_PAD                                                    ;
+;   7.499  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|i                                               ;
+;   8.142  ;   0.643  ; RR ; CELL ; 2      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|o                                               ;
+;   8.142  ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X57_Y0_N8                    ; CUDA_IO_IBUF                                                   ;
+;   8.142  ;   0.000  ;    ; RE   ; 2      ; CLK_BUFFER_X57_Y0_N1_I0             ; CLK_BUFFER                                                     ;
+;   10.913 ;   2.771  ;    ; RE   ; 1      ; CLKPIN_TO_PLLCLKIN_MUX_X57_Y0_N0_I2 ; CLKPIN_TO_PLLCLKIN_MUX                                         ;
+;   10.913 ;   0.000  ;    ; RE   ; 1      ; PLL_CLKIN_X117_Y1_N0_I0             ; PLL_CLKIN                                                      ;
+;   10.913 ;   0.000  ; RR ; IC   ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|inclk[0]                    ;
+;   3.311  ;   -7.602 ; RR ; COMP ; 3      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|observablevcoout            ;
+;   3.311  ;   0.000  ; RR ; CELL ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|clk[0]                      ;
+;   3.311  ;   0.000  ;    ; RE   ; 5      ; PLL_3                               ; PLL                                                            ;
+;   5.662  ;   2.351  ;    ; RE   ; 1      ; PLL_BUFFER_X117_Y1_N0_I2            ; PLLBUF                                                         ;
+;   5.662  ;   0.000  ;    ; RE   ; 1      ; CLKBUF_IN_X57_Y0_N28_I3             ; CLKBUF_IN                                                      ;
+;   5.662  ;   0.000  ; RR ; IC   ; 1      ; CLKCTRL_G24                         ; u_pll|u_altpll|auto_generated|clk[0]~clkctrl|inclk[0]          ;
+;   5.662  ;   0.000  ; RR ; CELL ; 32     ; CLKCTRL_G24                         ; u_pll|u_altpll|auto_generated|clk[0]~clkctrl|outclk            ;
+;   5.662  ;   0.000  ;    ; RE   ; 1      ; CLKCTRL_G24                         ; CUDA_CLKBUF                                                    ;
+;   5.669  ;   0.007  ;    ; RE   ; 1      ; CLKBUF_OUT_X57_Y0_N28_I0            ; CLKBUF_OUT                                                     ;
+;   6.218  ;   0.549  ;    ; RE   ; 2      ; GLOBAL_CLK_H_X0_Y45_N0_I24          ; GLOBAL_CLK_H                                                   ;
+;   6.670  ;   0.452  ;    ; RE   ; 1      ; GLOBAL_CLK_V_X87_Y0_N0_I24          ; GLOBAL_CLK_V                                                   ;
+;   6.866  ;   0.196  ;    ; RE   ; 1      ; SCLK_TO_ROWCLK_BUF_X87_Y0_N0_I49    ; SCLK_TO_ROWCLK_BUF                                             ;
+;   7.390  ;   0.524  ;    ; RE   ; 14     ; TB_IO_CLK_X59_Y0_N0_I4              ; TB_IO_CLK                                                      ;
+;   7.450  ;   0.060  ;    ; RE   ; 1      ; BLK_CLK_BUF_X108_Y0_N0_I4           ; BLK_CLK_BUF                                                    ;
+;   7.450  ;   0.000  ; RR ; IC   ; 1      ; FF_X108_Y0_N10                      ; u_memory_phy|g_independent_rx.rx_pad_data[4]|clk               ;
+;   7.895  ;   0.445  ; RR ; CELL ; 1      ; FF_X108_Y0_N10                      ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[4] ;
+;   7.592  ;   -0.303 ;    ;      ;        ;                                     ; clock pessimism removed                                        ;
+; 7.702    ; 0.110    ;    ;      ;        ;                                     ; clock uncertainty                                              ;
+; 7.761    ; 0.059    ;    ; uTh  ; 1      ; FF_X108_Y0_N10                      ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[4] ;
++----------+----------+----+------+--------+-------------------------------------+----------------------------------------------------------------+
+
+----------------------------
+; Extra Fitter Information ;
+----------------------------
+HTML report is unavailable in plain text report export.
+
+
+Path #6: Hold slack is 2.994 
+===============================================================================
++-------------------------------------------------------------------------------------+
+; Path Summary                                                                        ;
++--------------------+----------------------------------------------------------------+
+; Property           ; Value                                                          ;
++--------------------+----------------------------------------------------------------+
+; From Node          ; FS_DQ[2]                                                       ;
+; To Node            ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[2] ;
+; Launch Clock       ; SSRAM_CLK_PAD                                                  ;
+; Latch Clock        ; u_pll|u_altpll|auto_generated|pll1|clk[0]                      ;
+; Data Arrival Time  ; 10.753                                                         ;
+; Data Required Time ; 7.759                                                          ;
+; Slack              ; 2.994                                                          ;
++--------------------+----------------------------------------------------------------+
+
++--------------------------------------------------------------------------------------+
+; Statistics                                                                           ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+; Property               ; Value  ; Count ; Total Delay ; % of Total ; Min    ; Max    ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+; Hold Relationship      ; -0.909 ;       ;             ;            ;        ;        ;
+; Clock Skew             ; -0.099 ;       ;             ;            ;        ;        ;
+; Data Delay             ; 1.155  ;       ;             ;            ;        ;        ;
+; Number of Logic Levels ;        ; 1     ;             ;            ;        ;        ;
+; Physical Delays        ;        ;       ;             ;            ;        ;        ;
+;  Arrival Path          ;        ;       ;             ;            ;        ;        ;
+;   Clock                ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 4     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;    Cell                ;        ; 5     ; 3.388       ; 42         ; 0.000  ; 2.745  ;
+;    PLL Compensation    ;        ; 1     ; -7.794      ; 0          ; -7.794 ; -7.794 ;
+;    Routing Element     ;        ; 11    ; 4.596       ; 58         ; 0.000  ; 2.660  ;
+;   Data                 ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 2     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;    Cell                ;        ; 2     ; 1.155       ; 100        ; 0.512  ; 0.643  ;
+;    Routing Element     ;        ; 2     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;  Required Path         ;        ;       ;             ;            ;        ;        ;
+;   Clock                ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 4     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;    Cell                ;        ; 4     ; 1.088       ; 14         ; 0.000  ; 0.643  ;
+;    PLL Compensation    ;        ; 1     ; -7.602      ; 0          ; -7.602 ; -7.602 ;
+;    Routing Element     ;        ; 15    ; 6.908       ; 86         ; 0.000  ; 2.771  ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+Note: Negative delays are omitted from totals when calculating percentages
+
++----------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Arrival Path                                                                                                                                  ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location                            ; Element                                                           ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+; 8.408    ; 8.408    ;    ;      ;        ;                                     ; launch edge time                                                  ;
+; 8.598    ; 0.190    ;    ;      ;        ;                                     ; clock path                                                        ;
+;   8.408  ;   0.000  ;    ;      ;        ;                                     ; source latency                                                    ;
+;   8.408  ;   0.000  ;    ;      ; 1      ; PIN_AJ16                            ; CLOCK_50                                                          ;
+;   8.408  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X57_Y0_N7                     ; CUDA_IO_PAD                                                       ;
+;   8.408  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|i                                                  ;
+;   9.051  ;   0.643  ; RR ; CELL ; 2      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|o                                                  ;
+;   9.051  ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X57_Y0_N8                    ; CUDA_IO_IBUF                                                      ;
+;   9.051  ;   0.000  ;    ; RE   ; 2      ; CLK_BUFFER_X57_Y0_N1_I0             ; CLK_BUFFER                                                        ;
+;   11.711 ;   2.660  ;    ; RE   ; 1      ; CLKPIN_TO_PLLCLKIN_MUX_X57_Y0_N0_I2 ; CLKPIN_TO_PLLCLKIN_MUX                                            ;
+;   11.711 ;   0.000  ;    ; RE   ; 1      ; PLL_CLKIN_X117_Y1_N0_I0             ; PLL_CLKIN                                                         ;
+;   11.711 ;   0.000  ; RR ; IC   ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|inclk[0]                       ;
+;   3.917  ;   -7.794 ; RR ; COMP ; 3      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|observablevcoout               ;
+;   3.917  ;   0.000  ; RR ; CELL ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|clk[1]                         ;
+;   3.917  ;   0.000  ;    ; RE   ; 5      ; PLL_3                               ; PLL                                                               ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; PLL_BUFFER_X117_Y1_N0_I0            ; PLLBUF                                                            ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; CLKBUF_IN_X117_Y1_N1_I0             ; CLKBUF_IN                                                         ;
+;   3.917  ;   0.000  ; RR ; IC   ; 1      ; CLKCTRL_PLL3E0                      ; u_pll|u_altpll|auto_generated|clk[1]~clkctrl_e_SSRAM_CLK|inclk[0] ;
+;   3.917  ;   0.000  ; RR ; CELL ; 1      ; CLKCTRL_PLL3E0                      ; u_pll|u_altpll|auto_generated|clk[1]~clkctrl_e_SSRAM_CLK|outclk   ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; CLKCTRL_PLL3E0                      ; CUDA_CLKBUF                                                       ;
+;   5.853  ;   1.936  ;    ; RE   ; 1      ; CLKBUF_OUT_X117_Y1_N1_I0            ; CLKBUF_OUT                                                        ;
+;   5.853  ;   0.000  ;    ; RE   ; 1      ; IO_RAW_DATAOUT_X115_Y0_N3_I0        ; IO_RAWDATAOUT                                                     ;
+;   5.853  ;   0.000  ; RR ; IC   ; 1      ; IOOBUF_X115_Y0_N23                  ; SSRAM_CLK~output|i                                                ;
+;   8.598  ;   2.745  ; RR ; CELL ; 1      ; IOOBUF_X115_Y0_N23                  ; SSRAM_CLK~output|o                                                ;
+;   8.598  ;   0.000  ; RR ; CELL ; 0      ; PIN_AF24                            ; SSRAM_CLK                                                         ;
+; 9.598    ; 1.000    ; R  ; iExt ; 1      ; PIN_AH24                            ; FS_DQ[2]                                                          ;
+; 10.753   ; 1.155    ;    ;      ;        ;                                     ; data path                                                         ;
+;   9.598  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X104_Y0_N14                   ; CUDA_IO_PAD                                                       ;
+;   9.598  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X104_Y0_N15                  ; FS_DQ[2]~input|i                                                  ;
+;   10.241 ;   0.643  ; RR ; CELL ; 1      ; IOIBUF_X104_Y0_N15                  ; FS_DQ[2]~input|o                                                  ;
+;   10.241 ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X104_Y0_N15                  ; CUDA_IO_IBUF                                                      ;
+;   10.241 ;   0.000  ; RR ; IC   ; 1      ; FF_X104_Y0_N17                      ; u_memory_phy|g_independent_rx.rx_pad_data[2]|d                    ;
+;   10.753 ;   0.512  ; RR ; CELL ; 1      ; FF_X104_Y0_N17                      ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[2]    ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Required Path                                                                                                                              ;
++----------+----------+----+------+--------+-------------------------------------+----------------------------------------------------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location                            ; Element                                                        ;
++----------+----------+----+------+--------+-------------------------------------+----------------------------------------------------------------+
+; 7.499    ; 7.499    ;    ;      ;        ;                                     ; latch edge time                                                ;
+; 7.590    ; 0.091    ;    ;      ;        ;                                     ; clock path                                                     ;
+;   7.499  ;   0.000  ;    ;      ;        ;                                     ; source latency                                                 ;
+;   7.499  ;   0.000  ;    ;      ; 1      ; PIN_AJ16                            ; CLOCK_50                                                       ;
+;   7.499  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X57_Y0_N7                     ; CUDA_IO_PAD                                                    ;
+;   7.499  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|i                                               ;
+;   8.142  ;   0.643  ; RR ; CELL ; 2      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|o                                               ;
+;   8.142  ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X57_Y0_N8                    ; CUDA_IO_IBUF                                                   ;
+;   8.142  ;   0.000  ;    ; RE   ; 2      ; CLK_BUFFER_X57_Y0_N1_I0             ; CLK_BUFFER                                                     ;
+;   10.913 ;   2.771  ;    ; RE   ; 1      ; CLKPIN_TO_PLLCLKIN_MUX_X57_Y0_N0_I2 ; CLKPIN_TO_PLLCLKIN_MUX                                         ;
+;   10.913 ;   0.000  ;    ; RE   ; 1      ; PLL_CLKIN_X117_Y1_N0_I0             ; PLL_CLKIN                                                      ;
+;   10.913 ;   0.000  ; RR ; IC   ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|inclk[0]                    ;
+;   3.311  ;   -7.602 ; RR ; COMP ; 3      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|observablevcoout            ;
+;   3.311  ;   0.000  ; RR ; CELL ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|clk[0]                      ;
+;   3.311  ;   0.000  ;    ; RE   ; 5      ; PLL_3                               ; PLL                                                            ;
+;   5.662  ;   2.351  ;    ; RE   ; 1      ; PLL_BUFFER_X117_Y1_N0_I2            ; PLLBUF                                                         ;
+;   5.662  ;   0.000  ;    ; RE   ; 1      ; CLKBUF_IN_X57_Y0_N28_I3             ; CLKBUF_IN                                                      ;
+;   5.662  ;   0.000  ; RR ; IC   ; 1      ; CLKCTRL_G24                         ; u_pll|u_altpll|auto_generated|clk[0]~clkctrl|inclk[0]          ;
+;   5.662  ;   0.000  ; RR ; CELL ; 32     ; CLKCTRL_G24                         ; u_pll|u_altpll|auto_generated|clk[0]~clkctrl|outclk            ;
+;   5.662  ;   0.000  ;    ; RE   ; 1      ; CLKCTRL_G24                         ; CUDA_CLKBUF                                                    ;
+;   5.669  ;   0.007  ;    ; RE   ; 1      ; CLKBUF_OUT_X57_Y0_N28_I0            ; CLKBUF_OUT                                                     ;
+;   6.218  ;   0.549  ;    ; RE   ; 2      ; GLOBAL_CLK_H_X0_Y45_N0_I24          ; GLOBAL_CLK_H                                                   ;
+;   6.670  ;   0.452  ;    ; RE   ; 1      ; GLOBAL_CLK_V_X87_Y0_N0_I24          ; GLOBAL_CLK_V                                                   ;
+;   6.866  ;   0.196  ;    ; RE   ; 1      ; SCLK_TO_ROWCLK_BUF_X87_Y0_N0_I49    ; SCLK_TO_ROWCLK_BUF                                             ;
+;   7.388  ;   0.522  ;    ; RE   ; 14     ; TB_IO_CLK_X59_Y0_N0_I4              ; TB_IO_CLK                                                      ;
+;   7.448  ;   0.060  ;    ; RE   ; 1      ; BLK_CLK_BUF_X104_Y0_N0_I4           ; BLK_CLK_BUF                                                    ;
+;   7.448  ;   0.000  ; RR ; IC   ; 1      ; FF_X104_Y0_N17                      ; u_memory_phy|g_independent_rx.rx_pad_data[2]|clk               ;
+;   7.893  ;   0.445  ; RR ; CELL ; 1      ; FF_X104_Y0_N17                      ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[2] ;
+;   7.590  ;   -0.303 ;    ;      ;        ;                                     ; clock pessimism removed                                        ;
+; 7.700    ; 0.110    ;    ;      ;        ;                                     ; clock uncertainty                                              ;
+; 7.759    ; 0.059    ;    ; uTh  ; 1      ; FF_X104_Y0_N17                      ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[2] ;
++----------+----------+----+------+--------+-------------------------------------+----------------------------------------------------------------+
+
+----------------------------
+; Extra Fitter Information ;
+----------------------------
+HTML report is unavailable in plain text report export.
+
+
+Path #7: Hold slack is 2.998 
+===============================================================================
++-------------------------------------------------------------------------------------+
+; Path Summary                                                                        ;
++--------------------+----------------------------------------------------------------+
+; Property           ; Value                                                          ;
++--------------------+----------------------------------------------------------------+
+; From Node          ; FS_DQ[5]                                                       ;
+; To Node            ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[5] ;
+; Launch Clock       ; SSRAM_CLK_PAD                                                  ;
+; Latch Clock        ; u_pll|u_altpll|auto_generated|pll1|clk[0]                      ;
+; Data Arrival Time  ; 10.733                                                         ;
+; Data Required Time ; 7.735                                                          ;
+; Slack              ; 2.998                                                          ;
++--------------------+----------------------------------------------------------------+
+
++--------------------------------------------------------------------------------------+
+; Statistics                                                                           ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+; Property               ; Value  ; Count ; Total Delay ; % of Total ; Min    ; Max    ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+; Hold Relationship      ; -0.909 ;       ;             ;            ;        ;        ;
+; Clock Skew             ; -0.123 ;       ;             ;            ;        ;        ;
+; Data Delay             ; 1.135  ;       ;             ;            ;        ;        ;
+; Number of Logic Levels ;        ; 1     ;             ;            ;        ;        ;
+; Physical Delays        ;        ;       ;             ;            ;        ;        ;
+;  Arrival Path          ;        ;       ;             ;            ;        ;        ;
+;   Clock                ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 4     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;    Cell                ;        ; 5     ; 3.388       ; 42         ; 0.000  ; 2.745  ;
+;    PLL Compensation    ;        ; 1     ; -7.794      ; 0          ; -7.794 ; -7.794 ;
+;    Routing Element     ;        ; 11    ; 4.596       ; 58         ; 0.000  ; 2.660  ;
+;   Data                 ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 2     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;    Cell                ;        ; 2     ; 1.135       ; 100        ; 0.512  ; 0.623  ;
+;    Routing Element     ;        ; 2     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;  Required Path         ;        ;       ;             ;            ;        ;        ;
+;   Clock                ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 4     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;    Cell                ;        ; 4     ; 1.088       ; 14         ; 0.000  ; 0.643  ;
+;    PLL Compensation    ;        ; 1     ; -7.602      ; 0          ; -7.602 ; -7.602 ;
+;    Routing Element     ;        ; 15    ; 6.884       ; 86         ; 0.000  ; 2.771  ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+Note: Negative delays are omitted from totals when calculating percentages
+
++----------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Arrival Path                                                                                                                                  ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location                            ; Element                                                           ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+; 8.408    ; 8.408    ;    ;      ;        ;                                     ; launch edge time                                                  ;
+; 8.598    ; 0.190    ;    ;      ;        ;                                     ; clock path                                                        ;
+;   8.408  ;   0.000  ;    ;      ;        ;                                     ; source latency                                                    ;
+;   8.408  ;   0.000  ;    ;      ; 1      ; PIN_AJ16                            ; CLOCK_50                                                          ;
+;   8.408  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X57_Y0_N7                     ; CUDA_IO_PAD                                                       ;
+;   8.408  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|i                                                  ;
+;   9.051  ;   0.643  ; RR ; CELL ; 2      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|o                                                  ;
+;   9.051  ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X57_Y0_N8                    ; CUDA_IO_IBUF                                                      ;
+;   9.051  ;   0.000  ;    ; RE   ; 2      ; CLK_BUFFER_X57_Y0_N1_I0             ; CLK_BUFFER                                                        ;
+;   11.711 ;   2.660  ;    ; RE   ; 1      ; CLKPIN_TO_PLLCLKIN_MUX_X57_Y0_N0_I2 ; CLKPIN_TO_PLLCLKIN_MUX                                            ;
+;   11.711 ;   0.000  ;    ; RE   ; 1      ; PLL_CLKIN_X117_Y1_N0_I0             ; PLL_CLKIN                                                         ;
+;   11.711 ;   0.000  ; RR ; IC   ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|inclk[0]                       ;
+;   3.917  ;   -7.794 ; RR ; COMP ; 3      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|observablevcoout               ;
+;   3.917  ;   0.000  ; RR ; CELL ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|clk[1]                         ;
+;   3.917  ;   0.000  ;    ; RE   ; 5      ; PLL_3                               ; PLL                                                               ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; PLL_BUFFER_X117_Y1_N0_I0            ; PLLBUF                                                            ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; CLKBUF_IN_X117_Y1_N1_I0             ; CLKBUF_IN                                                         ;
+;   3.917  ;   0.000  ; RR ; IC   ; 1      ; CLKCTRL_PLL3E0                      ; u_pll|u_altpll|auto_generated|clk[1]~clkctrl_e_SSRAM_CLK|inclk[0] ;
+;   3.917  ;   0.000  ; RR ; CELL ; 1      ; CLKCTRL_PLL3E0                      ; u_pll|u_altpll|auto_generated|clk[1]~clkctrl_e_SSRAM_CLK|outclk   ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; CLKCTRL_PLL3E0                      ; CUDA_CLKBUF                                                       ;
+;   5.853  ;   1.936  ;    ; RE   ; 1      ; CLKBUF_OUT_X117_Y1_N1_I0            ; CLKBUF_OUT                                                        ;
+;   5.853  ;   0.000  ;    ; RE   ; 1      ; IO_RAW_DATAOUT_X115_Y0_N3_I0        ; IO_RAWDATAOUT                                                     ;
+;   5.853  ;   0.000  ; RR ; IC   ; 1      ; IOOBUF_X115_Y0_N23                  ; SSRAM_CLK~output|i                                                ;
+;   8.598  ;   2.745  ; RR ; CELL ; 1      ; IOOBUF_X115_Y0_N23                  ; SSRAM_CLK~output|o                                                ;
+;   8.598  ;   0.000  ; RR ; CELL ; 0      ; PIN_AF24                            ; SSRAM_CLK                                                         ;
+; 9.598    ; 1.000    ; R  ; iExt ; 1      ; PIN_AE20                            ; FS_DQ[5]                                                          ;
+; 10.733   ; 1.135    ;    ;      ;        ;                                     ; data path                                                         ;
+;   9.598  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X86_Y0_N7                     ; CUDA_IO_PAD                                                       ;
+;   9.598  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X86_Y0_N8                    ; FS_DQ[5]~input|i                                                  ;
+;   10.221 ;   0.623  ; RR ; CELL ; 1      ; IOIBUF_X86_Y0_N8                    ; FS_DQ[5]~input|o                                                  ;
+;   10.221 ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X86_Y0_N8                    ; CUDA_IO_IBUF                                                      ;
+;   10.221 ;   0.000  ; RR ; IC   ; 1      ; FF_X86_Y0_N10                       ; u_memory_phy|g_independent_rx.rx_pad_data[5]|d                    ;
+;   10.733 ;   0.512  ; RR ; CELL ; 1      ; FF_X86_Y0_N10                       ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[5]    ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Required Path                                                                                                                              ;
++----------+----------+----+------+--------+-------------------------------------+----------------------------------------------------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location                            ; Element                                                        ;
++----------+----------+----+------+--------+-------------------------------------+----------------------------------------------------------------+
+; 7.499    ; 7.499    ;    ;      ;        ;                                     ; latch edge time                                                ;
+; 7.566    ; 0.067    ;    ;      ;        ;                                     ; clock path                                                     ;
+;   7.499  ;   0.000  ;    ;      ;        ;                                     ; source latency                                                 ;
+;   7.499  ;   0.000  ;    ;      ; 1      ; PIN_AJ16                            ; CLOCK_50                                                       ;
+;   7.499  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X57_Y0_N7                     ; CUDA_IO_PAD                                                    ;
+;   7.499  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|i                                               ;
+;   8.142  ;   0.643  ; RR ; CELL ; 2      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|o                                               ;
+;   8.142  ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X57_Y0_N8                    ; CUDA_IO_IBUF                                                   ;
+;   8.142  ;   0.000  ;    ; RE   ; 2      ; CLK_BUFFER_X57_Y0_N1_I0             ; CLK_BUFFER                                                     ;
+;   10.913 ;   2.771  ;    ; RE   ; 1      ; CLKPIN_TO_PLLCLKIN_MUX_X57_Y0_N0_I2 ; CLKPIN_TO_PLLCLKIN_MUX                                         ;
+;   10.913 ;   0.000  ;    ; RE   ; 1      ; PLL_CLKIN_X117_Y1_N0_I0             ; PLL_CLKIN                                                      ;
+;   10.913 ;   0.000  ; RR ; IC   ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|inclk[0]                    ;
+;   3.311  ;   -7.602 ; RR ; COMP ; 3      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|observablevcoout            ;
+;   3.311  ;   0.000  ; RR ; CELL ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|clk[0]                      ;
+;   3.311  ;   0.000  ;    ; RE   ; 5      ; PLL_3                               ; PLL                                                            ;
+;   5.662  ;   2.351  ;    ; RE   ; 1      ; PLL_BUFFER_X117_Y1_N0_I2            ; PLLBUF                                                         ;
+;   5.662  ;   0.000  ;    ; RE   ; 1      ; CLKBUF_IN_X57_Y0_N28_I3             ; CLKBUF_IN                                                      ;
+;   5.662  ;   0.000  ; RR ; IC   ; 1      ; CLKCTRL_G24                         ; u_pll|u_altpll|auto_generated|clk[0]~clkctrl|inclk[0]          ;
+;   5.662  ;   0.000  ; RR ; CELL ; 32     ; CLKCTRL_G24                         ; u_pll|u_altpll|auto_generated|clk[0]~clkctrl|outclk            ;
+;   5.662  ;   0.000  ;    ; RE   ; 1      ; CLKCTRL_G24                         ; CUDA_CLKBUF                                                    ;
+;   5.669  ;   0.007  ;    ; RE   ; 1      ; CLKBUF_OUT_X57_Y0_N28_I0            ; CLKBUF_OUT                                                     ;
+;   6.218  ;   0.549  ;    ; RE   ; 2      ; GLOBAL_CLK_H_X0_Y45_N0_I24          ; GLOBAL_CLK_H                                                   ;
+;   6.670  ;   0.452  ;    ; RE   ; 1      ; GLOBAL_CLK_V_X87_Y0_N0_I24          ; GLOBAL_CLK_V                                                   ;
+;   6.866  ;   0.196  ;    ; RE   ; 1      ; SCLK_TO_ROWCLK_BUF_X87_Y0_N0_I49    ; SCLK_TO_ROWCLK_BUF                                             ;
+;   7.364  ;   0.498  ;    ; RE   ; 14     ; TB_IO_CLK_X59_Y0_N0_I4              ; TB_IO_CLK                                                      ;
+;   7.424  ;   0.060  ;    ; RE   ; 4      ; BLK_CLK_BUF_X86_Y0_N0_I4            ; BLK_CLK_BUF                                                    ;
+;   7.424  ;   0.000  ; RR ; IC   ; 1      ; FF_X86_Y0_N10                       ; u_memory_phy|g_independent_rx.rx_pad_data[5]|clk               ;
+;   7.869  ;   0.445  ; RR ; CELL ; 1      ; FF_X86_Y0_N10                       ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[5] ;
+;   7.566  ;   -0.303 ;    ;      ;        ;                                     ; clock pessimism removed                                        ;
+; 7.676    ; 0.110    ;    ;      ;        ;                                     ; clock uncertainty                                              ;
+; 7.735    ; 0.059    ;    ; uTh  ; 1      ; FF_X86_Y0_N10                       ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[5] ;
++----------+----------+----+------+--------+-------------------------------------+----------------------------------------------------------------+
+
+----------------------------
+; Extra Fitter Information ;
+----------------------------
+HTML report is unavailable in plain text report export.
+
+
+Path #8: Hold slack is 2.999 
+===============================================================================
++--------------------------------------------------------------------------------------+
+; Path Summary                                                                         ;
++--------------------+-----------------------------------------------------------------+
+; Property           ; Value                                                           ;
++--------------------+-----------------------------------------------------------------+
+; From Node          ; FS_DQ[23]                                                       ;
+; To Node            ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[23] ;
+; Launch Clock       ; SSRAM_CLK_PAD                                                   ;
+; Latch Clock        ; u_pll|u_altpll|auto_generated|pll1|clk[0]                       ;
+; Data Arrival Time  ; 10.763                                                          ;
+; Data Required Time ; 7.764                                                           ;
+; Slack              ; 2.999                                                           ;
++--------------------+-----------------------------------------------------------------+
+
++--------------------------------------------------------------------------------------+
+; Statistics                                                                           ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+; Property               ; Value  ; Count ; Total Delay ; % of Total ; Min    ; Max    ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+; Hold Relationship      ; -0.909 ;       ;             ;            ;        ;        ;
+; Clock Skew             ; -0.094 ;       ;             ;            ;        ;        ;
+; Data Delay             ; 1.165  ;       ;             ;            ;        ;        ;
+; Number of Logic Levels ;        ; 1     ;             ;            ;        ;        ;
+; Physical Delays        ;        ;       ;             ;            ;        ;        ;
+;  Arrival Path          ;        ;       ;             ;            ;        ;        ;
+;   Clock                ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 4     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;    Cell                ;        ; 5     ; 3.388       ; 42         ; 0.000  ; 2.745  ;
+;    PLL Compensation    ;        ; 1     ; -7.794      ; 0          ; -7.794 ; -7.794 ;
+;    Routing Element     ;        ; 11    ; 4.596       ; 58         ; 0.000  ; 2.660  ;
+;   Data                 ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 2     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;    Cell                ;        ; 2     ; 1.165       ; 100        ; 0.512  ; 0.653  ;
+;    Routing Element     ;        ; 2     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;  Required Path         ;        ;       ;             ;            ;        ;        ;
+;   Clock                ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 4     ; 0.001       ; 0          ; 0.000  ; 0.001  ;
+;    Cell                ;        ; 4     ; 1.088       ; 14         ; 0.000  ; 0.643  ;
+;    PLL Compensation    ;        ; 1     ; -7.602      ; 0          ; -7.602 ; -7.602 ;
+;    Routing Element     ;        ; 15    ; 6.912       ; 86         ; 0.000  ; 2.771  ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+Note: Negative delays are omitted from totals when calculating percentages
+
++----------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Arrival Path                                                                                                                                  ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location                            ; Element                                                           ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+; 8.408    ; 8.408    ;    ;      ;        ;                                     ; launch edge time                                                  ;
+; 8.598    ; 0.190    ;    ;      ;        ;                                     ; clock path                                                        ;
+;   8.408  ;   0.000  ;    ;      ;        ;                                     ; source latency                                                    ;
+;   8.408  ;   0.000  ;    ;      ; 1      ; PIN_AJ16                            ; CLOCK_50                                                          ;
+;   8.408  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X57_Y0_N7                     ; CUDA_IO_PAD                                                       ;
+;   8.408  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|i                                                  ;
+;   9.051  ;   0.643  ; RR ; CELL ; 2      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|o                                                  ;
+;   9.051  ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X57_Y0_N8                    ; CUDA_IO_IBUF                                                      ;
+;   9.051  ;   0.000  ;    ; RE   ; 2      ; CLK_BUFFER_X57_Y0_N1_I0             ; CLK_BUFFER                                                        ;
+;   11.711 ;   2.660  ;    ; RE   ; 1      ; CLKPIN_TO_PLLCLKIN_MUX_X57_Y0_N0_I2 ; CLKPIN_TO_PLLCLKIN_MUX                                            ;
+;   11.711 ;   0.000  ;    ; RE   ; 1      ; PLL_CLKIN_X117_Y1_N0_I0             ; PLL_CLKIN                                                         ;
+;   11.711 ;   0.000  ; RR ; IC   ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|inclk[0]                       ;
+;   3.917  ;   -7.794 ; RR ; COMP ; 3      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|observablevcoout               ;
+;   3.917  ;   0.000  ; RR ; CELL ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|clk[1]                         ;
+;   3.917  ;   0.000  ;    ; RE   ; 5      ; PLL_3                               ; PLL                                                               ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; PLL_BUFFER_X117_Y1_N0_I0            ; PLLBUF                                                            ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; CLKBUF_IN_X117_Y1_N1_I0             ; CLKBUF_IN                                                         ;
+;   3.917  ;   0.000  ; RR ; IC   ; 1      ; CLKCTRL_PLL3E0                      ; u_pll|u_altpll|auto_generated|clk[1]~clkctrl_e_SSRAM_CLK|inclk[0] ;
+;   3.917  ;   0.000  ; RR ; CELL ; 1      ; CLKCTRL_PLL3E0                      ; u_pll|u_altpll|auto_generated|clk[1]~clkctrl_e_SSRAM_CLK|outclk   ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; CLKCTRL_PLL3E0                      ; CUDA_CLKBUF                                                       ;
+;   5.853  ;   1.936  ;    ; RE   ; 1      ; CLKBUF_OUT_X117_Y1_N1_I0            ; CLKBUF_OUT                                                        ;
+;   5.853  ;   0.000  ;    ; RE   ; 1      ; IO_RAW_DATAOUT_X115_Y0_N3_I0        ; IO_RAWDATAOUT                                                     ;
+;   5.853  ;   0.000  ; RR ; IC   ; 1      ; IOOBUF_X115_Y0_N23                  ; SSRAM_CLK~output|i                                                ;
+;   8.598  ;   2.745  ; RR ; CELL ; 1      ; IOOBUF_X115_Y0_N23                  ; SSRAM_CLK~output|o                                                ;
+;   8.598  ;   0.000  ; RR ; CELL ; 0      ; PIN_AF24                            ; SSRAM_CLK                                                         ;
+; 9.598    ; 1.000    ; R  ; iExt ; 1      ; PIN_AH16                            ; FS_DQ[23]                                                         ;
+; 10.763   ; 1.165    ;    ;      ;        ;                                     ; data path                                                         ;
+;   9.598  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X53_Y0_N14                    ; CUDA_IO_PAD                                                       ;
+;   9.598  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X53_Y0_N15                   ; FS_DQ[23]~input|i                                                 ;
+;   10.251 ;   0.653  ; RR ; CELL ; 1      ; IOIBUF_X53_Y0_N15                   ; FS_DQ[23]~input|o                                                 ;
+;   10.251 ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X53_Y0_N15                   ; CUDA_IO_IBUF                                                      ;
+;   10.251 ;   0.000  ; RR ; IC   ; 1      ; FF_X53_Y0_N17                       ; u_memory_phy|g_independent_rx.rx_pad_data[23]|d                   ;
+;   10.763 ;   0.512  ; RR ; CELL ; 1      ; FF_X53_Y0_N17                       ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[23]   ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Required Path                                                                                                                               ;
++----------+----------+----+------+--------+-------------------------------------+-----------------------------------------------------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location                            ; Element                                                         ;
++----------+----------+----+------+--------+-------------------------------------+-----------------------------------------------------------------+
+; 7.499    ; 7.499    ;    ;      ;        ;                                     ; latch edge time                                                 ;
+; 7.595    ; 0.096    ;    ;      ;        ;                                     ; clock path                                                      ;
+;   7.499  ;   0.000  ;    ;      ;        ;                                     ; source latency                                                  ;
+;   7.499  ;   0.000  ;    ;      ; 1      ; PIN_AJ16                            ; CLOCK_50                                                        ;
+;   7.499  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X57_Y0_N7                     ; CUDA_IO_PAD                                                     ;
+;   7.499  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|i                                                ;
+;   8.142  ;   0.643  ; RR ; CELL ; 2      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|o                                                ;
+;   8.142  ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X57_Y0_N8                    ; CUDA_IO_IBUF                                                    ;
+;   8.142  ;   0.000  ;    ; RE   ; 2      ; CLK_BUFFER_X57_Y0_N1_I0             ; CLK_BUFFER                                                      ;
+;   10.913 ;   2.771  ;    ; RE   ; 1      ; CLKPIN_TO_PLLCLKIN_MUX_X57_Y0_N0_I2 ; CLKPIN_TO_PLLCLKIN_MUX                                          ;
+;   10.913 ;   0.000  ;    ; RE   ; 1      ; PLL_CLKIN_X117_Y1_N0_I0             ; PLL_CLKIN                                                       ;
+;   10.913 ;   0.000  ; RR ; IC   ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|inclk[0]                     ;
+;   3.311  ;   -7.602 ; RR ; COMP ; 3      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|observablevcoout             ;
+;   3.311  ;   0.000  ; RR ; CELL ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|clk[0]                       ;
+;   3.311  ;   0.000  ;    ; RE   ; 5      ; PLL_3                               ; PLL                                                             ;
+;   5.662  ;   2.351  ;    ; RE   ; 1      ; PLL_BUFFER_X117_Y1_N0_I2            ; PLLBUF                                                          ;
+;   5.662  ;   0.000  ;    ; RE   ; 1      ; CLKBUF_IN_X57_Y0_N28_I3             ; CLKBUF_IN                                                       ;
+;   5.662  ;   0.000  ; RR ; IC   ; 1      ; CLKCTRL_G24                         ; u_pll|u_altpll|auto_generated|clk[0]~clkctrl|inclk[0]           ;
+;   5.662  ;   0.000  ; RR ; CELL ; 32     ; CLKCTRL_G24                         ; u_pll|u_altpll|auto_generated|clk[0]~clkctrl|outclk             ;
+;   5.662  ;   0.000  ;    ; RE   ; 1      ; CLKCTRL_G24                         ; CUDA_CLKBUF                                                     ;
+;   5.669  ;   0.007  ;    ; RE   ; 1      ; CLKBUF_OUT_X57_Y0_N28_I0            ; CLKBUF_OUT                                                      ;
+;   6.218  ;   0.549  ;    ; RE   ; 2      ; GLOBAL_CLK_H_X0_Y45_N0_I24          ; GLOBAL_CLK_H                                                    ;
+;   6.670  ;   0.452  ;    ; RE   ; 1      ; GLOBAL_CLK_V_X29_Y0_N0_I24          ; GLOBAL_CLK_V                                                    ;
+;   6.866  ;   0.196  ;    ; RE   ; 1      ; SCLK_TO_ROWCLK_BUF_X29_Y0_N0_I49    ; SCLK_TO_ROWCLK_BUF                                              ;
+;   7.392  ;   0.526  ;    ; RE   ; 5      ; TB_IO_CLK_X1_Y0_N0_I4               ; TB_IO_CLK                                                       ;
+;   7.452  ;   0.060  ;    ; RE   ; 3      ; BLK_CLK_BUF_X53_Y0_N0_I4            ; BLK_CLK_BUF                                                     ;
+;   7.453  ;   0.001  ; RR ; IC   ; 1      ; FF_X53_Y0_N17                       ; u_memory_phy|g_independent_rx.rx_pad_data[23]|clk               ;
+;   7.898  ;   0.445  ; RR ; CELL ; 1      ; FF_X53_Y0_N17                       ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[23] ;
+;   7.595  ;   -0.303 ;    ;      ;        ;                                     ; clock pessimism removed                                         ;
+; 7.705    ; 0.110    ;    ;      ;        ;                                     ; clock uncertainty                                               ;
+; 7.764    ; 0.059    ;    ; uTh  ; 1      ; FF_X53_Y0_N17                       ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[23] ;
++----------+----------+----+------+--------+-------------------------------------+-----------------------------------------------------------------+
+
+----------------------------
+; Extra Fitter Information ;
+----------------------------
+HTML report is unavailable in plain text report export.
+
+
+Path #9: Hold slack is 3.003 
+===============================================================================
++--------------------------------------------------------------------------------------+
+; Path Summary                                                                         ;
++--------------------+-----------------------------------------------------------------+
+; Property           ; Value                                                           ;
++--------------------+-----------------------------------------------------------------+
+; From Node          ; FS_DQ[24]                                                       ;
+; To Node            ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[24] ;
+; Launch Clock       ; SSRAM_CLK_PAD                                                   ;
+; Latch Clock        ; u_pll|u_altpll|auto_generated|pll1|clk[0]                       ;
+; Data Arrival Time  ; 10.763                                                          ;
+; Data Required Time ; 7.760                                                           ;
+; Slack              ; 3.003                                                           ;
++--------------------+-----------------------------------------------------------------+
+
++--------------------------------------------------------------------------------------+
+; Statistics                                                                           ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+; Property               ; Value  ; Count ; Total Delay ; % of Total ; Min    ; Max    ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+; Hold Relationship      ; -0.909 ;       ;             ;            ;        ;        ;
+; Clock Skew             ; -0.098 ;       ;             ;            ;        ;        ;
+; Data Delay             ; 1.165  ;       ;             ;            ;        ;        ;
+; Number of Logic Levels ;        ; 1     ;             ;            ;        ;        ;
+; Physical Delays        ;        ;       ;             ;            ;        ;        ;
+;  Arrival Path          ;        ;       ;             ;            ;        ;        ;
+;   Clock                ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 4     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;    Cell                ;        ; 5     ; 3.388       ; 42         ; 0.000  ; 2.745  ;
+;    PLL Compensation    ;        ; 1     ; -7.794      ; 0          ; -7.794 ; -7.794 ;
+;    Routing Element     ;        ; 11    ; 4.596       ; 58         ; 0.000  ; 2.660  ;
+;   Data                 ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 2     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;    Cell                ;        ; 2     ; 1.165       ; 100        ; 0.512  ; 0.653  ;
+;    Routing Element     ;        ; 2     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;  Required Path         ;        ;       ;             ;            ;        ;        ;
+;   Clock                ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 4     ; 0.001       ; 0          ; 0.000  ; 0.001  ;
+;    Cell                ;        ; 4     ; 1.088       ; 14         ; 0.000  ; 0.643  ;
+;    PLL Compensation    ;        ; 1     ; -7.602      ; 0          ; -7.602 ; -7.602 ;
+;    Routing Element     ;        ; 15    ; 6.908       ; 86         ; 0.000  ; 2.771  ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+Note: Negative delays are omitted from totals when calculating percentages
+
++----------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Arrival Path                                                                                                                                  ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location                            ; Element                                                           ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+; 8.408    ; 8.408    ;    ;      ;        ;                                     ; launch edge time                                                  ;
+; 8.598    ; 0.190    ;    ;      ;        ;                                     ; clock path                                                        ;
+;   8.408  ;   0.000  ;    ;      ;        ;                                     ; source latency                                                    ;
+;   8.408  ;   0.000  ;    ;      ; 1      ; PIN_AJ16                            ; CLOCK_50                                                          ;
+;   8.408  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X57_Y0_N7                     ; CUDA_IO_PAD                                                       ;
+;   8.408  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|i                                                  ;
+;   9.051  ;   0.643  ; RR ; CELL ; 2      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|o                                                  ;
+;   9.051  ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X57_Y0_N8                    ; CUDA_IO_IBUF                                                      ;
+;   9.051  ;   0.000  ;    ; RE   ; 2      ; CLK_BUFFER_X57_Y0_N1_I0             ; CLK_BUFFER                                                        ;
+;   11.711 ;   2.660  ;    ; RE   ; 1      ; CLKPIN_TO_PLLCLKIN_MUX_X57_Y0_N0_I2 ; CLKPIN_TO_PLLCLKIN_MUX                                            ;
+;   11.711 ;   0.000  ;    ; RE   ; 1      ; PLL_CLKIN_X117_Y1_N0_I0             ; PLL_CLKIN                                                         ;
+;   11.711 ;   0.000  ; RR ; IC   ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|inclk[0]                       ;
+;   3.917  ;   -7.794 ; RR ; COMP ; 3      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|observablevcoout               ;
+;   3.917  ;   0.000  ; RR ; CELL ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|clk[1]                         ;
+;   3.917  ;   0.000  ;    ; RE   ; 5      ; PLL_3                               ; PLL                                                               ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; PLL_BUFFER_X117_Y1_N0_I0            ; PLLBUF                                                            ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; CLKBUF_IN_X117_Y1_N1_I0             ; CLKBUF_IN                                                         ;
+;   3.917  ;   0.000  ; RR ; IC   ; 1      ; CLKCTRL_PLL3E0                      ; u_pll|u_altpll|auto_generated|clk[1]~clkctrl_e_SSRAM_CLK|inclk[0] ;
+;   3.917  ;   0.000  ; RR ; CELL ; 1      ; CLKCTRL_PLL3E0                      ; u_pll|u_altpll|auto_generated|clk[1]~clkctrl_e_SSRAM_CLK|outclk   ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; CLKCTRL_PLL3E0                      ; CUDA_CLKBUF                                                       ;
+;   5.853  ;   1.936  ;    ; RE   ; 1      ; CLKBUF_OUT_X117_Y1_N1_I0            ; CLKBUF_OUT                                                        ;
+;   5.853  ;   0.000  ;    ; RE   ; 1      ; IO_RAW_DATAOUT_X115_Y0_N3_I0        ; IO_RAWDATAOUT                                                     ;
+;   5.853  ;   0.000  ; RR ; IC   ; 1      ; IOOBUF_X115_Y0_N23                  ; SSRAM_CLK~output|i                                                ;
+;   8.598  ;   2.745  ; RR ; CELL ; 1      ; IOOBUF_X115_Y0_N23                  ; SSRAM_CLK~output|o                                                ;
+;   8.598  ;   0.000  ; RR ; CELL ; 0      ; PIN_AF24                            ; SSRAM_CLK                                                         ;
+; 9.598    ; 1.000    ; R  ; iExt ; 1      ; PIN_AG16                            ; FS_DQ[24]                                                         ;
+; 10.763   ; 1.165    ;    ;      ;        ;                                     ; data path                                                         ;
+;   9.598  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X61_Y0_N0                     ; CUDA_IO_PAD                                                       ;
+;   9.598  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X61_Y0_N1                    ; FS_DQ[24]~input|i                                                 ;
+;   10.251 ;   0.653  ; RR ; CELL ; 1      ; IOIBUF_X61_Y0_N1                    ; FS_DQ[24]~input|o                                                 ;
+;   10.251 ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X61_Y0_N1                    ; CUDA_IO_IBUF                                                      ;
+;   10.251 ;   0.000  ; RR ; IC   ; 1      ; FF_X61_Y0_N3                        ; u_memory_phy|g_independent_rx.rx_pad_data[24]|d                   ;
+;   10.763 ;   0.512  ; RR ; CELL ; 1      ; FF_X61_Y0_N3                        ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[24]   ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Required Path                                                                                                                               ;
++----------+----------+----+------+--------+-------------------------------------+-----------------------------------------------------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location                            ; Element                                                         ;
++----------+----------+----+------+--------+-------------------------------------+-----------------------------------------------------------------+
+; 7.499    ; 7.499    ;    ;      ;        ;                                     ; latch edge time                                                 ;
+; 7.591    ; 0.092    ;    ;      ;        ;                                     ; clock path                                                      ;
+;   7.499  ;   0.000  ;    ;      ;        ;                                     ; source latency                                                  ;
+;   7.499  ;   0.000  ;    ;      ; 1      ; PIN_AJ16                            ; CLOCK_50                                                        ;
+;   7.499  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X57_Y0_N7                     ; CUDA_IO_PAD                                                     ;
+;   7.499  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|i                                                ;
+;   8.142  ;   0.643  ; RR ; CELL ; 2      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|o                                                ;
+;   8.142  ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X57_Y0_N8                    ; CUDA_IO_IBUF                                                    ;
+;   8.142  ;   0.000  ;    ; RE   ; 2      ; CLK_BUFFER_X57_Y0_N1_I0             ; CLK_BUFFER                                                      ;
+;   10.913 ;   2.771  ;    ; RE   ; 1      ; CLKPIN_TO_PLLCLKIN_MUX_X57_Y0_N0_I2 ; CLKPIN_TO_PLLCLKIN_MUX                                          ;
+;   10.913 ;   0.000  ;    ; RE   ; 1      ; PLL_CLKIN_X117_Y1_N0_I0             ; PLL_CLKIN                                                       ;
+;   10.913 ;   0.000  ; RR ; IC   ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|inclk[0]                     ;
+;   3.311  ;   -7.602 ; RR ; COMP ; 3      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|observablevcoout             ;
+;   3.311  ;   0.000  ; RR ; CELL ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|clk[0]                       ;
+;   3.311  ;   0.000  ;    ; RE   ; 5      ; PLL_3                               ; PLL                                                             ;
+;   5.662  ;   2.351  ;    ; RE   ; 1      ; PLL_BUFFER_X117_Y1_N0_I2            ; PLLBUF                                                          ;
+;   5.662  ;   0.000  ;    ; RE   ; 1      ; CLKBUF_IN_X57_Y0_N28_I3             ; CLKBUF_IN                                                       ;
+;   5.662  ;   0.000  ; RR ; IC   ; 1      ; CLKCTRL_G24                         ; u_pll|u_altpll|auto_generated|clk[0]~clkctrl|inclk[0]           ;
+;   5.662  ;   0.000  ; RR ; CELL ; 32     ; CLKCTRL_G24                         ; u_pll|u_altpll|auto_generated|clk[0]~clkctrl|outclk             ;
+;   5.662  ;   0.000  ;    ; RE   ; 1      ; CLKCTRL_G24                         ; CUDA_CLKBUF                                                     ;
+;   5.669  ;   0.007  ;    ; RE   ; 1      ; CLKBUF_OUT_X57_Y0_N28_I0            ; CLKBUF_OUT                                                      ;
+;   6.218  ;   0.549  ;    ; RE   ; 2      ; GLOBAL_CLK_H_X0_Y45_N0_I24          ; GLOBAL_CLK_H                                                    ;
+;   6.670  ;   0.452  ;    ; RE   ; 1      ; GLOBAL_CLK_V_X87_Y0_N0_I24          ; GLOBAL_CLK_V                                                    ;
+;   6.866  ;   0.196  ;    ; RE   ; 1      ; SCLK_TO_ROWCLK_BUF_X87_Y0_N0_I49    ; SCLK_TO_ROWCLK_BUF                                              ;
+;   7.388  ;   0.522  ;    ; RE   ; 14     ; TB_IO_CLK_X59_Y0_N0_I4              ; TB_IO_CLK                                                       ;
+;   7.448  ;   0.060  ;    ; RE   ; 2      ; BLK_CLK_BUF_X61_Y0_N0_I4            ; BLK_CLK_BUF                                                     ;
+;   7.449  ;   0.001  ; RR ; IC   ; 1      ; FF_X61_Y0_N3                        ; u_memory_phy|g_independent_rx.rx_pad_data[24]|clk               ;
+;   7.894  ;   0.445  ; RR ; CELL ; 1      ; FF_X61_Y0_N3                        ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[24] ;
+;   7.591  ;   -0.303 ;    ;      ;        ;                                     ; clock pessimism removed                                         ;
+; 7.701    ; 0.110    ;    ;      ;        ;                                     ; clock uncertainty                                               ;
+; 7.760    ; 0.059    ;    ; uTh  ; 1      ; FF_X61_Y0_N3                        ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[24] ;
++----------+----------+----+------+--------+-------------------------------------+-----------------------------------------------------------------+
+
+----------------------------
+; Extra Fitter Information ;
+----------------------------
+HTML report is unavailable in plain text report export.
+
+
+Path #10: Hold slack is 3.009 
+===============================================================================
++--------------------------------------------------------------------------------------+
+; Path Summary                                                                         ;
++--------------------+-----------------------------------------------------------------+
+; Property           ; Value                                                           ;
++--------------------+-----------------------------------------------------------------+
+; From Node          ; FS_DQ[27]                                                       ;
+; To Node            ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[27] ;
+; Launch Clock       ; SSRAM_CLK_PAD                                                   ;
+; Latch Clock        ; u_pll|u_altpll|auto_generated|pll1|clk[0]                       ;
+; Data Arrival Time  ; 10.773                                                          ;
+; Data Required Time ; 7.764                                                           ;
+; Slack              ; 3.009                                                           ;
++--------------------+-----------------------------------------------------------------+
+
++--------------------------------------------------------------------------------------+
+; Statistics                                                                           ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+; Property               ; Value  ; Count ; Total Delay ; % of Total ; Min    ; Max    ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+; Hold Relationship      ; -0.909 ;       ;             ;            ;        ;        ;
+; Clock Skew             ; -0.094 ;       ;             ;            ;        ;        ;
+; Data Delay             ; 1.175  ;       ;             ;            ;        ;        ;
+; Number of Logic Levels ;        ; 1     ;             ;            ;        ;        ;
+; Physical Delays        ;        ;       ;             ;            ;        ;        ;
+;  Arrival Path          ;        ;       ;             ;            ;        ;        ;
+;   Clock                ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 4     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;    Cell                ;        ; 5     ; 3.388       ; 42         ; 0.000  ; 2.745  ;
+;    PLL Compensation    ;        ; 1     ; -7.794      ; 0          ; -7.794 ; -7.794 ;
+;    Routing Element     ;        ; 11    ; 4.596       ; 58         ; 0.000  ; 2.660  ;
+;   Data                 ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 2     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;    Cell                ;        ; 2     ; 1.175       ; 100        ; 0.512  ; 0.663  ;
+;    Routing Element     ;        ; 2     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;  Required Path         ;        ;       ;             ;            ;        ;        ;
+;   Clock                ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 4     ; 0.001       ; 0          ; 0.000  ; 0.001  ;
+;    Cell                ;        ; 4     ; 1.088       ; 14         ; 0.000  ; 0.643  ;
+;    PLL Compensation    ;        ; 1     ; -7.602      ; 0          ; -7.602 ; -7.602 ;
+;    Routing Element     ;        ; 15    ; 6.912       ; 86         ; 0.000  ; 2.771  ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+Note: Negative delays are omitted from totals when calculating percentages
+
++----------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Arrival Path                                                                                                                                  ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location                            ; Element                                                           ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+; 8.408    ; 8.408    ;    ;      ;        ;                                     ; launch edge time                                                  ;
+; 8.598    ; 0.190    ;    ;      ;        ;                                     ; clock path                                                        ;
+;   8.408  ;   0.000  ;    ;      ;        ;                                     ; source latency                                                    ;
+;   8.408  ;   0.000  ;    ;      ; 1      ; PIN_AJ16                            ; CLOCK_50                                                          ;
+;   8.408  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X57_Y0_N7                     ; CUDA_IO_PAD                                                       ;
+;   8.408  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|i                                                  ;
+;   9.051  ;   0.643  ; RR ; CELL ; 2      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|o                                                  ;
+;   9.051  ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X57_Y0_N8                    ; CUDA_IO_IBUF                                                      ;
+;   9.051  ;   0.000  ;    ; RE   ; 2      ; CLK_BUFFER_X57_Y0_N1_I0             ; CLK_BUFFER                                                        ;
+;   11.711 ;   2.660  ;    ; RE   ; 1      ; CLKPIN_TO_PLLCLKIN_MUX_X57_Y0_N0_I2 ; CLKPIN_TO_PLLCLKIN_MUX                                            ;
+;   11.711 ;   0.000  ;    ; RE   ; 1      ; PLL_CLKIN_X117_Y1_N0_I0             ; PLL_CLKIN                                                         ;
+;   11.711 ;   0.000  ; RR ; IC   ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|inclk[0]                       ;
+;   3.917  ;   -7.794 ; RR ; COMP ; 3      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|observablevcoout               ;
+;   3.917  ;   0.000  ; RR ; CELL ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|clk[1]                         ;
+;   3.917  ;   0.000  ;    ; RE   ; 5      ; PLL_3                               ; PLL                                                               ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; PLL_BUFFER_X117_Y1_N0_I0            ; PLLBUF                                                            ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; CLKBUF_IN_X117_Y1_N1_I0             ; CLKBUF_IN                                                         ;
+;   3.917  ;   0.000  ; RR ; IC   ; 1      ; CLKCTRL_PLL3E0                      ; u_pll|u_altpll|auto_generated|clk[1]~clkctrl_e_SSRAM_CLK|inclk[0] ;
+;   3.917  ;   0.000  ; RR ; CELL ; 1      ; CLKCTRL_PLL3E0                      ; u_pll|u_altpll|auto_generated|clk[1]~clkctrl_e_SSRAM_CLK|outclk   ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; CLKCTRL_PLL3E0                      ; CUDA_CLKBUF                                                       ;
+;   5.853  ;   1.936  ;    ; RE   ; 1      ; CLKBUF_OUT_X117_Y1_N1_I0            ; CLKBUF_OUT                                                        ;
+;   5.853  ;   0.000  ;    ; RE   ; 1      ; IO_RAW_DATAOUT_X115_Y0_N3_I0        ; IO_RAWDATAOUT                                                     ;
+;   5.853  ;   0.000  ; RR ; IC   ; 1      ; IOOBUF_X115_Y0_N23                  ; SSRAM_CLK~output|i                                                ;
+;   8.598  ;   2.745  ; RR ; CELL ; 1      ; IOOBUF_X115_Y0_N23                  ; SSRAM_CLK~output|o                                                ;
+;   8.598  ;   0.000  ; RR ; CELL ; 0      ; PIN_AF24                            ; SSRAM_CLK                                                         ;
+; 9.598    ; 1.000    ; R  ; iExt ; 1      ; PIN_AK14                            ; FS_DQ[27]                                                         ;
+; 10.773   ; 1.175    ;    ;      ;        ;                                     ; data path                                                         ;
+;   9.598  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X53_Y0_N0                     ; CUDA_IO_PAD                                                       ;
+;   9.598  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X53_Y0_N1                    ; FS_DQ[27]~input|i                                                 ;
+;   10.261 ;   0.663  ; RR ; CELL ; 1      ; IOIBUF_X53_Y0_N1                    ; FS_DQ[27]~input|o                                                 ;
+;   10.261 ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X53_Y0_N1                    ; CUDA_IO_IBUF                                                      ;
+;   10.261 ;   0.000  ; RR ; IC   ; 1      ; FF_X53_Y0_N3                        ; u_memory_phy|g_independent_rx.rx_pad_data[27]|d                   ;
+;   10.773 ;   0.512  ; RR ; CELL ; 1      ; FF_X53_Y0_N3                        ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[27]   ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Required Path                                                                                                                               ;
++----------+----------+----+------+--------+-------------------------------------+-----------------------------------------------------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location                            ; Element                                                         ;
++----------+----------+----+------+--------+-------------------------------------+-----------------------------------------------------------------+
+; 7.499    ; 7.499    ;    ;      ;        ;                                     ; latch edge time                                                 ;
+; 7.595    ; 0.096    ;    ;      ;        ;                                     ; clock path                                                      ;
+;   7.499  ;   0.000  ;    ;      ;        ;                                     ; source latency                                                  ;
+;   7.499  ;   0.000  ;    ;      ; 1      ; PIN_AJ16                            ; CLOCK_50                                                        ;
+;   7.499  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X57_Y0_N7                     ; CUDA_IO_PAD                                                     ;
+;   7.499  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|i                                                ;
+;   8.142  ;   0.643  ; RR ; CELL ; 2      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|o                                                ;
+;   8.142  ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X57_Y0_N8                    ; CUDA_IO_IBUF                                                    ;
+;   8.142  ;   0.000  ;    ; RE   ; 2      ; CLK_BUFFER_X57_Y0_N1_I0             ; CLK_BUFFER                                                      ;
+;   10.913 ;   2.771  ;    ; RE   ; 1      ; CLKPIN_TO_PLLCLKIN_MUX_X57_Y0_N0_I2 ; CLKPIN_TO_PLLCLKIN_MUX                                          ;
+;   10.913 ;   0.000  ;    ; RE   ; 1      ; PLL_CLKIN_X117_Y1_N0_I0             ; PLL_CLKIN                                                       ;
+;   10.913 ;   0.000  ; RR ; IC   ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|inclk[0]                     ;
+;   3.311  ;   -7.602 ; RR ; COMP ; 3      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|observablevcoout             ;
+;   3.311  ;   0.000  ; RR ; CELL ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|clk[0]                       ;
+;   3.311  ;   0.000  ;    ; RE   ; 5      ; PLL_3                               ; PLL                                                             ;
+;   5.662  ;   2.351  ;    ; RE   ; 1      ; PLL_BUFFER_X117_Y1_N0_I2            ; PLLBUF                                                          ;
+;   5.662  ;   0.000  ;    ; RE   ; 1      ; CLKBUF_IN_X57_Y0_N28_I3             ; CLKBUF_IN                                                       ;
+;   5.662  ;   0.000  ; RR ; IC   ; 1      ; CLKCTRL_G24                         ; u_pll|u_altpll|auto_generated|clk[0]~clkctrl|inclk[0]           ;
+;   5.662  ;   0.000  ; RR ; CELL ; 32     ; CLKCTRL_G24                         ; u_pll|u_altpll|auto_generated|clk[0]~clkctrl|outclk             ;
+;   5.662  ;   0.000  ;    ; RE   ; 1      ; CLKCTRL_G24                         ; CUDA_CLKBUF                                                     ;
+;   5.669  ;   0.007  ;    ; RE   ; 1      ; CLKBUF_OUT_X57_Y0_N28_I0            ; CLKBUF_OUT                                                      ;
+;   6.218  ;   0.549  ;    ; RE   ; 2      ; GLOBAL_CLK_H_X0_Y45_N0_I24          ; GLOBAL_CLK_H                                                    ;
+;   6.670  ;   0.452  ;    ; RE   ; 1      ; GLOBAL_CLK_V_X29_Y0_N0_I24          ; GLOBAL_CLK_V                                                    ;
+;   6.866  ;   0.196  ;    ; RE   ; 1      ; SCLK_TO_ROWCLK_BUF_X29_Y0_N0_I49    ; SCLK_TO_ROWCLK_BUF                                              ;
+;   7.392  ;   0.526  ;    ; RE   ; 5      ; TB_IO_CLK_X1_Y0_N0_I4               ; TB_IO_CLK                                                       ;
+;   7.452  ;   0.060  ;    ; RE   ; 3      ; BLK_CLK_BUF_X53_Y0_N0_I4            ; BLK_CLK_BUF                                                     ;
+;   7.453  ;   0.001  ; RR ; IC   ; 1      ; FF_X53_Y0_N3                        ; u_memory_phy|g_independent_rx.rx_pad_data[27]|clk               ;
+;   7.898  ;   0.445  ; RR ; CELL ; 1      ; FF_X53_Y0_N3                        ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[27] ;
+;   7.595  ;   -0.303 ;    ;      ;        ;                                     ; clock pessimism removed                                         ;
+; 7.705    ; 0.110    ;    ;      ;        ;                                     ; clock uncertainty                                               ;
+; 7.764    ; 0.059    ;    ; uTh  ; 1      ; FF_X53_Y0_N3                        ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[27] ;
++----------+----------+----+------+--------+-------------------------------------+-----------------------------------------------------------------+
+
+----------------------------
+; Extra Fitter Information ;
+----------------------------
+HTML report is unavailable in plain text report export.
+
+
+Path #11: Hold slack is 3.009 
+===============================================================================
++--------------------------------------------------------------------------------------+
+; Path Summary                                                                         ;
++--------------------+-----------------------------------------------------------------+
+; Property           ; Value                                                           ;
++--------------------+-----------------------------------------------------------------+
+; From Node          ; FS_DQ[20]                                                       ;
+; To Node            ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[20] ;
+; Launch Clock       ; SSRAM_CLK_PAD                                                   ;
+; Latch Clock        ; u_pll|u_altpll|auto_generated|pll1|clk[0]                       ;
+; Data Arrival Time  ; 10.773                                                          ;
+; Data Required Time ; 7.764                                                           ;
+; Slack              ; 3.009                                                           ;
++--------------------+-----------------------------------------------------------------+
+
++--------------------------------------------------------------------------------------+
+; Statistics                                                                           ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+; Property               ; Value  ; Count ; Total Delay ; % of Total ; Min    ; Max    ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+; Hold Relationship      ; -0.909 ;       ;             ;            ;        ;        ;
+; Clock Skew             ; -0.094 ;       ;             ;            ;        ;        ;
+; Data Delay             ; 1.175  ;       ;             ;            ;        ;        ;
+; Number of Logic Levels ;        ; 1     ;             ;            ;        ;        ;
+; Physical Delays        ;        ;       ;             ;            ;        ;        ;
+;  Arrival Path          ;        ;       ;             ;            ;        ;        ;
+;   Clock                ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 4     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;    Cell                ;        ; 5     ; 3.388       ; 42         ; 0.000  ; 2.745  ;
+;    PLL Compensation    ;        ; 1     ; -7.794      ; 0          ; -7.794 ; -7.794 ;
+;    Routing Element     ;        ; 11    ; 4.596       ; 58         ; 0.000  ; 2.660  ;
+;   Data                 ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 2     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;    Cell                ;        ; 2     ; 1.175       ; 100        ; 0.512  ; 0.663  ;
+;    Routing Element     ;        ; 2     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;  Required Path         ;        ;       ;             ;            ;        ;        ;
+;   Clock                ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 4     ; 0.001       ; 0          ; 0.000  ; 0.001  ;
+;    Cell                ;        ; 4     ; 1.088       ; 14         ; 0.000  ; 0.643  ;
+;    PLL Compensation    ;        ; 1     ; -7.602      ; 0          ; -7.602 ; -7.602 ;
+;    Routing Element     ;        ; 15    ; 6.912       ; 86         ; 0.000  ; 2.771  ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+Note: Negative delays are omitted from totals when calculating percentages
+
++----------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Arrival Path                                                                                                                                  ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location                            ; Element                                                           ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+; 8.408    ; 8.408    ;    ;      ;        ;                                     ; launch edge time                                                  ;
+; 8.598    ; 0.190    ;    ;      ;        ;                                     ; clock path                                                        ;
+;   8.408  ;   0.000  ;    ;      ;        ;                                     ; source latency                                                    ;
+;   8.408  ;   0.000  ;    ;      ; 1      ; PIN_AJ16                            ; CLOCK_50                                                          ;
+;   8.408  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X57_Y0_N7                     ; CUDA_IO_PAD                                                       ;
+;   8.408  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|i                                                  ;
+;   9.051  ;   0.643  ; RR ; CELL ; 2      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|o                                                  ;
+;   9.051  ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X57_Y0_N8                    ; CUDA_IO_IBUF                                                      ;
+;   9.051  ;   0.000  ;    ; RE   ; 2      ; CLK_BUFFER_X57_Y0_N1_I0             ; CLK_BUFFER                                                        ;
+;   11.711 ;   2.660  ;    ; RE   ; 1      ; CLKPIN_TO_PLLCLKIN_MUX_X57_Y0_N0_I2 ; CLKPIN_TO_PLLCLKIN_MUX                                            ;
+;   11.711 ;   0.000  ;    ; RE   ; 1      ; PLL_CLKIN_X117_Y1_N0_I0             ; PLL_CLKIN                                                         ;
+;   11.711 ;   0.000  ; RR ; IC   ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|inclk[0]                       ;
+;   3.917  ;   -7.794 ; RR ; COMP ; 3      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|observablevcoout               ;
+;   3.917  ;   0.000  ; RR ; CELL ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|clk[1]                         ;
+;   3.917  ;   0.000  ;    ; RE   ; 5      ; PLL_3                               ; PLL                                                               ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; PLL_BUFFER_X117_Y1_N0_I0            ; PLLBUF                                                            ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; CLKBUF_IN_X117_Y1_N1_I0             ; CLKBUF_IN                                                         ;
+;   3.917  ;   0.000  ; RR ; IC   ; 1      ; CLKCTRL_PLL3E0                      ; u_pll|u_altpll|auto_generated|clk[1]~clkctrl_e_SSRAM_CLK|inclk[0] ;
+;   3.917  ;   0.000  ; RR ; CELL ; 1      ; CLKCTRL_PLL3E0                      ; u_pll|u_altpll|auto_generated|clk[1]~clkctrl_e_SSRAM_CLK|outclk   ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; CLKCTRL_PLL3E0                      ; CUDA_CLKBUF                                                       ;
+;   5.853  ;   1.936  ;    ; RE   ; 1      ; CLKBUF_OUT_X117_Y1_N1_I0            ; CLKBUF_OUT                                                        ;
+;   5.853  ;   0.000  ;    ; RE   ; 1      ; IO_RAW_DATAOUT_X115_Y0_N3_I0        ; IO_RAWDATAOUT                                                     ;
+;   5.853  ;   0.000  ; RR ; IC   ; 1      ; IOOBUF_X115_Y0_N23                  ; SSRAM_CLK~output|i                                                ;
+;   8.598  ;   2.745  ; RR ; CELL ; 1      ; IOOBUF_X115_Y0_N23                  ; SSRAM_CLK~output|o                                                ;
+;   8.598  ;   0.000  ; RR ; CELL ; 0      ; PIN_AF24                            ; SSRAM_CLK                                                         ;
+; 9.598    ; 1.000    ; R  ; iExt ; 1      ; PIN_AJ13                            ; FS_DQ[20]                                                         ;
+; 10.773   ; 1.175    ;    ;      ;        ;                                     ; data path                                                         ;
+;   9.598  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X53_Y0_N7                     ; CUDA_IO_PAD                                                       ;
+;   9.598  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X53_Y0_N8                    ; FS_DQ[20]~input|i                                                 ;
+;   10.261 ;   0.663  ; RR ; CELL ; 1      ; IOIBUF_X53_Y0_N8                    ; FS_DQ[20]~input|o                                                 ;
+;   10.261 ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X53_Y0_N8                    ; CUDA_IO_IBUF                                                      ;
+;   10.261 ;   0.000  ; RR ; IC   ; 1      ; FF_X53_Y0_N10                       ; u_memory_phy|g_independent_rx.rx_pad_data[20]|d                   ;
+;   10.773 ;   0.512  ; RR ; CELL ; 1      ; FF_X53_Y0_N10                       ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[20]   ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Required Path                                                                                                                               ;
++----------+----------+----+------+--------+-------------------------------------+-----------------------------------------------------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location                            ; Element                                                         ;
++----------+----------+----+------+--------+-------------------------------------+-----------------------------------------------------------------+
+; 7.499    ; 7.499    ;    ;      ;        ;                                     ; latch edge time                                                 ;
+; 7.595    ; 0.096    ;    ;      ;        ;                                     ; clock path                                                      ;
+;   7.499  ;   0.000  ;    ;      ;        ;                                     ; source latency                                                  ;
+;   7.499  ;   0.000  ;    ;      ; 1      ; PIN_AJ16                            ; CLOCK_50                                                        ;
+;   7.499  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X57_Y0_N7                     ; CUDA_IO_PAD                                                     ;
+;   7.499  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|i                                                ;
+;   8.142  ;   0.643  ; RR ; CELL ; 2      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|o                                                ;
+;   8.142  ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X57_Y0_N8                    ; CUDA_IO_IBUF                                                    ;
+;   8.142  ;   0.000  ;    ; RE   ; 2      ; CLK_BUFFER_X57_Y0_N1_I0             ; CLK_BUFFER                                                      ;
+;   10.913 ;   2.771  ;    ; RE   ; 1      ; CLKPIN_TO_PLLCLKIN_MUX_X57_Y0_N0_I2 ; CLKPIN_TO_PLLCLKIN_MUX                                          ;
+;   10.913 ;   0.000  ;    ; RE   ; 1      ; PLL_CLKIN_X117_Y1_N0_I0             ; PLL_CLKIN                                                       ;
+;   10.913 ;   0.000  ; RR ; IC   ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|inclk[0]                     ;
+;   3.311  ;   -7.602 ; RR ; COMP ; 3      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|observablevcoout             ;
+;   3.311  ;   0.000  ; RR ; CELL ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|clk[0]                       ;
+;   3.311  ;   0.000  ;    ; RE   ; 5      ; PLL_3                               ; PLL                                                             ;
+;   5.662  ;   2.351  ;    ; RE   ; 1      ; PLL_BUFFER_X117_Y1_N0_I2            ; PLLBUF                                                          ;
+;   5.662  ;   0.000  ;    ; RE   ; 1      ; CLKBUF_IN_X57_Y0_N28_I3             ; CLKBUF_IN                                                       ;
+;   5.662  ;   0.000  ; RR ; IC   ; 1      ; CLKCTRL_G24                         ; u_pll|u_altpll|auto_generated|clk[0]~clkctrl|inclk[0]           ;
+;   5.662  ;   0.000  ; RR ; CELL ; 32     ; CLKCTRL_G24                         ; u_pll|u_altpll|auto_generated|clk[0]~clkctrl|outclk             ;
+;   5.662  ;   0.000  ;    ; RE   ; 1      ; CLKCTRL_G24                         ; CUDA_CLKBUF                                                     ;
+;   5.669  ;   0.007  ;    ; RE   ; 1      ; CLKBUF_OUT_X57_Y0_N28_I0            ; CLKBUF_OUT                                                      ;
+;   6.218  ;   0.549  ;    ; RE   ; 2      ; GLOBAL_CLK_H_X0_Y45_N0_I24          ; GLOBAL_CLK_H                                                    ;
+;   6.670  ;   0.452  ;    ; RE   ; 1      ; GLOBAL_CLK_V_X29_Y0_N0_I24          ; GLOBAL_CLK_V                                                    ;
+;   6.866  ;   0.196  ;    ; RE   ; 1      ; SCLK_TO_ROWCLK_BUF_X29_Y0_N0_I49    ; SCLK_TO_ROWCLK_BUF                                              ;
+;   7.392  ;   0.526  ;    ; RE   ; 5      ; TB_IO_CLK_X1_Y0_N0_I4               ; TB_IO_CLK                                                       ;
+;   7.452  ;   0.060  ;    ; RE   ; 3      ; BLK_CLK_BUF_X53_Y0_N0_I4            ; BLK_CLK_BUF                                                     ;
+;   7.453  ;   0.001  ; RR ; IC   ; 1      ; FF_X53_Y0_N10                       ; u_memory_phy|g_independent_rx.rx_pad_data[20]|clk               ;
+;   7.898  ;   0.445  ; RR ; CELL ; 1      ; FF_X53_Y0_N10                       ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[20] ;
+;   7.595  ;   -0.303 ;    ;      ;        ;                                     ; clock pessimism removed                                         ;
+; 7.705    ; 0.110    ;    ;      ;        ;                                     ; clock uncertainty                                               ;
+; 7.764    ; 0.059    ;    ; uTh  ; 1      ; FF_X53_Y0_N10                       ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[20] ;
++----------+----------+----+------+--------+-------------------------------------+-----------------------------------------------------------------+
+
+----------------------------
+; Extra Fitter Information ;
+----------------------------
+HTML report is unavailable in plain text report export.
+
+
+Path #12: Hold slack is 3.011 
+===============================================================================
++-------------------------------------------------------------------------------------+
+; Path Summary                                                                        ;
++--------------------+----------------------------------------------------------------+
+; Property           ; Value                                                          ;
++--------------------+----------------------------------------------------------------+
+; From Node          ; FS_DQ[3]                                                       ;
+; To Node            ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[3] ;
+; Launch Clock       ; SSRAM_CLK_PAD                                                  ;
+; Latch Clock        ; u_pll|u_altpll|auto_generated|pll1|clk[0]                      ;
+; Data Arrival Time  ; 10.763                                                         ;
+; Data Required Time ; 7.752                                                          ;
+; Slack              ; 3.011                                                          ;
++--------------------+----------------------------------------------------------------+
+
++--------------------------------------------------------------------------------------+
+; Statistics                                                                           ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+; Property               ; Value  ; Count ; Total Delay ; % of Total ; Min    ; Max    ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+; Hold Relationship      ; -0.909 ;       ;             ;            ;        ;        ;
+; Clock Skew             ; -0.106 ;       ;             ;            ;        ;        ;
+; Data Delay             ; 1.165  ;       ;             ;            ;        ;        ;
+; Number of Logic Levels ;        ; 1     ;             ;            ;        ;        ;
+; Physical Delays        ;        ;       ;             ;            ;        ;        ;
+;  Arrival Path          ;        ;       ;             ;            ;        ;        ;
+;   Clock                ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 4     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;    Cell                ;        ; 5     ; 3.388       ; 42         ; 0.000  ; 2.745  ;
+;    PLL Compensation    ;        ; 1     ; -7.794      ; 0          ; -7.794 ; -7.794 ;
+;    Routing Element     ;        ; 11    ; 4.596       ; 58         ; 0.000  ; 2.660  ;
+;   Data                 ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 2     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;    Cell                ;        ; 2     ; 1.165       ; 100        ; 0.512  ; 0.653  ;
+;    Routing Element     ;        ; 2     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;  Required Path         ;        ;       ;             ;            ;        ;        ;
+;   Clock                ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 4     ; 0.000       ; 0          ; 0.000  ; 0.000  ;
+;    Cell                ;        ; 4     ; 1.088       ; 14         ; 0.000  ; 0.643  ;
+;    PLL Compensation    ;        ; 1     ; -7.602      ; 0          ; -7.602 ; -7.602 ;
+;    Routing Element     ;        ; 15    ; 6.901       ; 86         ; 0.000  ; 2.771  ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+Note: Negative delays are omitted from totals when calculating percentages
+
++----------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Arrival Path                                                                                                                                  ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location                            ; Element                                                           ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+; 8.408    ; 8.408    ;    ;      ;        ;                                     ; launch edge time                                                  ;
+; 8.598    ; 0.190    ;    ;      ;        ;                                     ; clock path                                                        ;
+;   8.408  ;   0.000  ;    ;      ;        ;                                     ; source latency                                                    ;
+;   8.408  ;   0.000  ;    ;      ; 1      ; PIN_AJ16                            ; CLOCK_50                                                          ;
+;   8.408  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X57_Y0_N7                     ; CUDA_IO_PAD                                                       ;
+;   8.408  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|i                                                  ;
+;   9.051  ;   0.643  ; RR ; CELL ; 2      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|o                                                  ;
+;   9.051  ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X57_Y0_N8                    ; CUDA_IO_IBUF                                                      ;
+;   9.051  ;   0.000  ;    ; RE   ; 2      ; CLK_BUFFER_X57_Y0_N1_I0             ; CLK_BUFFER                                                        ;
+;   11.711 ;   2.660  ;    ; RE   ; 1      ; CLKPIN_TO_PLLCLKIN_MUX_X57_Y0_N0_I2 ; CLKPIN_TO_PLLCLKIN_MUX                                            ;
+;   11.711 ;   0.000  ;    ; RE   ; 1      ; PLL_CLKIN_X117_Y1_N0_I0             ; PLL_CLKIN                                                         ;
+;   11.711 ;   0.000  ; RR ; IC   ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|inclk[0]                       ;
+;   3.917  ;   -7.794 ; RR ; COMP ; 3      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|observablevcoout               ;
+;   3.917  ;   0.000  ; RR ; CELL ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|clk[1]                         ;
+;   3.917  ;   0.000  ;    ; RE   ; 5      ; PLL_3                               ; PLL                                                               ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; PLL_BUFFER_X117_Y1_N0_I0            ; PLLBUF                                                            ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; CLKBUF_IN_X117_Y1_N1_I0             ; CLKBUF_IN                                                         ;
+;   3.917  ;   0.000  ; RR ; IC   ; 1      ; CLKCTRL_PLL3E0                      ; u_pll|u_altpll|auto_generated|clk[1]~clkctrl_e_SSRAM_CLK|inclk[0] ;
+;   3.917  ;   0.000  ; RR ; CELL ; 1      ; CLKCTRL_PLL3E0                      ; u_pll|u_altpll|auto_generated|clk[1]~clkctrl_e_SSRAM_CLK|outclk   ;
+;   3.917  ;   0.000  ;    ; RE   ; 1      ; CLKCTRL_PLL3E0                      ; CUDA_CLKBUF                                                       ;
+;   5.853  ;   1.936  ;    ; RE   ; 1      ; CLKBUF_OUT_X117_Y1_N1_I0            ; CLKBUF_OUT                                                        ;
+;   5.853  ;   0.000  ;    ; RE   ; 1      ; IO_RAW_DATAOUT_X115_Y0_N3_I0        ; IO_RAWDATAOUT                                                     ;
+;   5.853  ;   0.000  ; RR ; IC   ; 1      ; IOOBUF_X115_Y0_N23                  ; SSRAM_CLK~output|i                                                ;
+;   8.598  ;   2.745  ; RR ; CELL ; 1      ; IOOBUF_X115_Y0_N23                  ; SSRAM_CLK~output|o                                                ;
+;   8.598  ;   0.000  ; RR ; CELL ; 0      ; PIN_AF24                            ; SSRAM_CLK                                                         ;
+; 9.598    ; 1.000    ; R  ; iExt ; 1      ; PIN_AH23                            ; FS_DQ[3]                                                          ;
+; 10.763   ; 1.165    ;    ;      ;        ;                                     ; data path                                                         ;
+;   9.598  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X95_Y0_N7                     ; CUDA_IO_PAD                                                       ;
+;   9.598  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X95_Y0_N8                    ; FS_DQ[3]~input|i                                                  ;
+;   10.251 ;   0.653  ; RR ; CELL ; 1      ; IOIBUF_X95_Y0_N8                    ; FS_DQ[3]~input|o                                                  ;
+;   10.251 ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X95_Y0_N8                    ; CUDA_IO_IBUF                                                      ;
+;   10.251 ;   0.000  ; RR ; IC   ; 1      ; FF_X95_Y0_N10                       ; u_memory_phy|g_independent_rx.rx_pad_data[3]|d                    ;
+;   10.763 ;   0.512  ; RR ; CELL ; 1      ; FF_X95_Y0_N10                       ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[3]    ;
++----------+----------+----+------+--------+-------------------------------------+-------------------------------------------------------------------+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Required Path                                                                                                                              ;
++----------+----------+----+------+--------+-------------------------------------+----------------------------------------------------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location                            ; Element                                                        ;
++----------+----------+----+------+--------+-------------------------------------+----------------------------------------------------------------+
+; 7.499    ; 7.499    ;    ;      ;        ;                                     ; latch edge time                                                ;
+; 7.583    ; 0.084    ;    ;      ;        ;                                     ; clock path                                                     ;
+;   7.499  ;   0.000  ;    ;      ;        ;                                     ; source latency                                                 ;
+;   7.499  ;   0.000  ;    ;      ; 1      ; PIN_AJ16                            ; CLOCK_50                                                       ;
+;   7.499  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X57_Y0_N7                     ; CUDA_IO_PAD                                                    ;
+;   7.499  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|i                                               ;
+;   8.142  ;   0.643  ; RR ; CELL ; 2      ; IOIBUF_X57_Y0_N8                    ; CLOCK_50~input|o                                               ;
+;   8.142  ;   0.000  ;    ; RE   ; 1      ; IOIBUF_X57_Y0_N8                    ; CUDA_IO_IBUF                                                   ;
+;   8.142  ;   0.000  ;    ; RE   ; 2      ; CLK_BUFFER_X57_Y0_N1_I0             ; CLK_BUFFER                                                     ;
+;   10.913 ;   2.771  ;    ; RE   ; 1      ; CLKPIN_TO_PLLCLKIN_MUX_X57_Y0_N0_I2 ; CLKPIN_TO_PLLCLKIN_MUX                                         ;
+;   10.913 ;   0.000  ;    ; RE   ; 1      ; PLL_CLKIN_X117_Y1_N0_I0             ; PLL_CLKIN                                                      ;
+;   10.913 ;   0.000  ; RR ; IC   ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|inclk[0]                    ;
+;   3.311  ;   -7.602 ; RR ; COMP ; 3      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|observablevcoout            ;
+;   3.311  ;   0.000  ; RR ; CELL ; 1      ; PLL_3                               ; u_pll|u_altpll|auto_generated|pll1|clk[0]                      ;
+;   3.311  ;   0.000  ;    ; RE   ; 5      ; PLL_3                               ; PLL                                                            ;
+;   5.662  ;   2.351  ;    ; RE   ; 1      ; PLL_BUFFER_X117_Y1_N0_I2            ; PLLBUF                                                         ;
+;   5.662  ;   0.000  ;    ; RE   ; 1      ; CLKBUF_IN_X57_Y0_N28_I3             ; CLKBUF_IN                                                      ;
+;   5.662  ;   0.000  ; RR ; IC   ; 1      ; CLKCTRL_G24                         ; u_pll|u_altpll|auto_generated|clk[0]~clkctrl|inclk[0]          ;
+;   5.662  ;   0.000  ; RR ; CELL ; 32     ; CLKCTRL_G24                         ; u_pll|u_altpll|auto_generated|clk[0]~clkctrl|outclk            ;
+;   5.662  ;   0.000  ;    ; RE   ; 1      ; CLKCTRL_G24                         ; CUDA_CLKBUF                                                    ;
+;   5.669  ;   0.007  ;    ; RE   ; 1      ; CLKBUF_OUT_X57_Y0_N28_I0            ; CLKBUF_OUT                                                     ;
+;   6.218  ;   0.549  ;    ; RE   ; 2      ; GLOBAL_CLK_H_X0_Y45_N0_I24          ; GLOBAL_CLK_H                                                   ;
+;   6.670  ;   0.452  ;    ; RE   ; 1      ; GLOBAL_CLK_V_X87_Y0_N0_I24          ; GLOBAL_CLK_V                                                   ;
+;   6.866  ;   0.196  ;    ; RE   ; 1      ; SCLK_TO_ROWCLK_BUF_X87_Y0_N0_I49    ; SCLK_TO_ROWCLK_BUF                                             ;
+;   7.381  ;   0.515  ;    ; RE   ; 14     ; TB_IO_CLK_X59_Y0_N0_I4              ; TB_IO_CLK                                                      ;
+;   7.441  ;   0.060  ;    ; RE   ; 1      ; BLK_CLK_BUF_X95_Y0_N0_I4            ; BLK_CLK_BUF                                                    ;
+;   7.441  ;   0.000  ; RR ; IC   ; 1      ; FF_X95_Y0_N10                       ; u_memory_phy|g_independent_rx.rx_pad_data[3]|clk               ;
+;   7.886  ;   0.445  ; RR ; CELL ; 1      ; FF_X95_Y0_N10                       ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[3] ;
+;   7.583  ;   -0.303 ;    ;      ;        ;                                     ; clock pessimism removed                                        ;
+; 7.693    ; 0.110    ;    ;      ;        ;                                     ; clock uncertainty                                              ;
+; 7.752    ; 0.059    ;    ; uTh  ; 1      ; FF_X95_Y0_N10                       ; Shared_Memory_PHY:u_memory_phy|g_independent_rx.rx_pad_data[3] ;
++----------+----------+----+------+--------+-------------------------------------+----------------------------------------------------------------+
+
+----------------------------
+; Extra Fitter Information ;
+----------------------------
+HTML report is unavailable in plain text report export.
+
+

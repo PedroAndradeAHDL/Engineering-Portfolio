@@ -1,0 +1,22 @@
+Reading C:/intelFPGA_lite/18.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -onfinish stop -t 1ps -lib work_gpu -L altera_mf_ver Geometry_Model_Switch_TB -do "onerror {quit -code 1}; run -all; quit -f" 
+# Start time: 12:00:49 on Dec 04,2026
+# Loading sv_std.std
+# Loading work_gpu.Geometry_Model_Switch_TB
+# Loading work_gpu.Geometry_SSRAM_Stream
+# Loading work_gpu.Asset_Address_Map
+# Loading work_gpu.Model_Read_Arbiter_GPU
+# onerror {quit -code 1}
+#  Warning: onerror command for use within macro
+#  run -all
+# PASS_STREAM_MODEL_SWITCH old_pending=drained new_model=1 faces=2
+# ** Note: $stop    : C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Geometry_Model_Switch_TB.v(137)
+#    Time: 1750 ns  Iteration: 1  Instance: /Geometry_Model_Switch_TB
+# Break in Module Geometry_Model_Switch_TB at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Geometry_Model_Switch_TB.v line 137
+# Stopped at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Geometry_Model_Switch_TB.v line 137
+#  quit -f
+# End time: 12:00:50 on Dec 04,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0

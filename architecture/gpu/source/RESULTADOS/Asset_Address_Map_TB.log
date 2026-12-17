@@ -1,0 +1,20 @@
+Reading C:/intelFPGA_lite/18.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -onfinish stop -t 1ps -lib work_gpu -L altera_mf_ver Asset_Address_Map_TB -do "onerror {quit -code 1}; run -all; quit -f" 
+# Start time: 12:01:08 on Dec 04,2026
+# Loading sv_std.std
+# Loading work_gpu.Asset_Address_Map_TB
+# Loading work_gpu.Asset_Address_Map
+# onerror {quit -code 1}
+#  Warning: onerror command for use within macro
+#  run -all
+# PASS_ASSET_MAP boundary=OK no_framebuffer_alias=OK
+# ** Note: $stop    : C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Asset_Address_Map_TB.v(39)
+#    Time: 768283 ns  Iteration: 0  Instance: /Asset_Address_Map_TB
+# Break in Module Asset_Address_Map_TB at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Asset_Address_Map_TB.v line 39
+# Stopped at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Asset_Address_Map_TB.v line 39
+#  quit -f
+# End time: 12:01:09 on Dec 04,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0

@@ -1,0 +1,24 @@
+DE2i-150 | GPU V5.17.0 | CANDIDATA A VALIDACAO FISICA
+SOF: GPU_V517_BENCHMARK_CANDIDATA.sof | SHA256 504cea8648574d92dacfc78cd2feab9764b2df0b3a24904b89b549f62979d0b3
+NAO use a SOF V516 como candidata V517. Preserve a V516 aprovada para rollback.
+Programacao manual Flash NOR de assets (Terasic Control Panel, modo x16), NAO EPCS64.
+Opcao A (recomendada se a ferramenta apaga toda a Flash de assets):
+  GPU_DUAL_ASSETS_FLASH_0x100000.bin
+  Address (hex x16): 00080000
+  Length (hex x16):  002EC538
+  6130288 bytes; SHA256 1cf0d08afa88d9db243d530860622a56accb93b792262c44b70cf3956954ced2
+  Contem BIN original, padding FF, BIN benchmark. Nenhum byte antes de 0x100000 no arquivo.
+Opcao B (somente se confirmada a gravacao/apagamento por setores, sem apagar o catalogo anterior):
+  GPU_BENCHMARK_FLASH_0x400000.bin
+  Address (hex x16): 00200000
+  Length (hex x16):  0016C538
+  2984560 bytes; SHA256 dad9e36af19be82343834c23662d2f6e24f8f571b39ab24157d66a222b9f3d94
+  Use apenas se BIN original ja estiver instalada e conferida.
+ATENCAO: faca backup do conteudo Flash que deseja preservar, inclusive area reservada anterior a 0x100000.
+Confirme comportamento de apagamento do Control Panel e releia ambas as regioes apos gravacao.
+Nao grave a BIN combinada no endereco 0; os enderecos acima sao em palavras x16, nao bytes.
+Depois programe a SOF V517 por JTAG. SW16=0: apresentacao; SW16=1: benchmark.
+Posicione SW16 ANTES de soltar reset (KEY3 longo); alteracoes durante a execucao sao ignoradas.
+SW17 continua HUD expandido. KEY2 navega, SW0 inverte, SW1 seleciona zoom/velocidade, KEY3 curto alterna X/Y.
+Teste apresentacao, benchmark, troca de volta, modo latched, 10 modelos, rotação e repouso.
+Nenhum BAT programa automaticamente a placa.
