@@ -12,12 +12,17 @@ Character mapping and library for displaying text on a JHD162A LCD with inverted
 
 Existing C sources and character mapping tables are available. Original notes describe adaptation to the assembly fan controller.
 
+## Browse the implementation
+
+- [C implementation](DataStructList.c)
+- [Header](DataStructList.h)
+
 ## Project materials
 
 - [_ReadMe.txt](_ReadMe.txt)
 - [JHD162A_ETC.pdf](JHD162A_ETC.pdf)
 
-Original project-relative layout is preserved. Archived source may require Git LFS. See [source import notes](../../SOURCE_IMPORT.md) for the extracted-source supplement.
+Original project-relative layout is preserved. Archived source may require Git LFS. See [source import verification](../../SOURCE_IMPORT.md) for import provenance and limitations.
 
 ## Validation and attribution
 

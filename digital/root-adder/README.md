@@ -12,6 +12,10 @@ Exploratory arithmetic project investigating carry-free addition and signed-digi
 
 The fully carry-free objective was not achieved. Final experimental revision includes parameterized carry-save logic and testbenches.
 
+## Browse the implementation
+
+- [Experimental RTL](source/v03)
+
 ## Project materials
 
 - [_ReadMe.txt](_ReadMe.txt)
@@ -19,7 +23,7 @@ The fully carry-free objective was not achieved. Final experimental revision inc
 - [_SumTestv02.rar](_SumTestv02.rar)
 - [_SumTestv03.rar](_SumTestv03.rar)
 
-Original project-relative layout is preserved. Archived source may require Git LFS. See [source import notes](../../SOURCE_IMPORT.md) for the extracted-source supplement.
+Original project-relative layout is preserved. Archived source may require Git LFS. See [source import verification](../../SOURCE_IMPORT.md) for import provenance and limitations.
 
 ## Validation and attribution
 

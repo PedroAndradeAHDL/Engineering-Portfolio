@@ -12,6 +12,10 @@ Signal generation, transmission, reception, modulation and decoding using FPGA l
 
 Existing RTL includes BASK/4ASK PWM modulation, data sampling, lookup tables and testbenches.
 
+## Browse the implementation
+
+- [SDR project and RTL](_PBLE)
+
 ## Project materials
 
 - [Readme.txt](_PBLE/Readme.txt)
@@ -23,7 +27,7 @@ Existing RTL includes BASK/4ASK PWM modulation, data sampling, lookup tables and
 - [MCP3002.pdf](_PBLE/_Documentos/MCP3002.pdf)
 - [_Modulador_FPGA.qpf](_PBLE/_Modulador_FPGA/_Modulador_FPGA.qpf)
 
-Original project-relative layout is preserved. Archived source may require Git LFS. See [source import notes](../../SOURCE_IMPORT.md) for the extracted-source supplement.
+Original project-relative layout is preserved. Archived source may require Git LFS. See [source import verification](../../SOURCE_IMPORT.md) for import provenance and limitations.
 
 ## Validation and attribution
 

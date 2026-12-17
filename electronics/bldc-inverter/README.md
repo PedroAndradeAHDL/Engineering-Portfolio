@@ -12,6 +12,10 @@ PCB design and validation for a BLDC motor inverter controller.
 
 Existing schematic, calculation report and KiCad files are available. No additional power-stage qualification is claimed.
 
+## Browse the implementation
+
+- [KiCad project](_Projeto)
+
 ## Project materials
 
 - [_ReadMe.txt](_ReadMe.txt)
@@ -21,7 +25,7 @@ Existing schematic, calculation report and KiCad files are available. No additio
 - [_Memorial_Calculo.pdf](_Memorial_Calculo.pdf)
 - [_PBLE05.kicad_pro](_Projeto/_PBLE05/_PBLE05.kicad_pro)
 
-Original project-relative layout is preserved. Archived source may require Git LFS. See [source import notes](../../SOURCE_IMPORT.md) for the extracted-source supplement.
+Original project-relative layout is preserved. Archived source may require Git LFS. See [source import verification](../../SOURCE_IMPORT.md) for import provenance and limitations.
 
 ## Validation and attribution
 

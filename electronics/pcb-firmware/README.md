@@ -12,6 +12,10 @@ Board assembly, bring-up, peripheral validation and embedded firmware developmen
 
 Supplied firmware includes keypad, LCD, ADC, PWM, timers, serial, I2C and DS1307 modules.
 
+## Browse the implementation
+
+- [Editable source projects](source)
+
 ## Project materials
 
 - [Readme.txt](Readme.txt)
@@ -19,7 +23,7 @@ Supplied firmware includes keypad, LCD, ADC, PWM, timers, serial, I2C and DS1307
 - [_KiCad.rar](_KiCad.rar)
 - [_Projeto_MPLAB.rar](_Projeto_MPLAB.rar)
 
-Original project-relative layout is preserved. Archived source may require Git LFS. See [source import notes](../../SOURCE_IMPORT.md) for the extracted-source supplement.
+Original project-relative layout is preserved. Archived source may require Git LFS. See [source import verification](../../SOURCE_IMPORT.md) for import provenance and limitations.
 
 ## Validation and attribution
 

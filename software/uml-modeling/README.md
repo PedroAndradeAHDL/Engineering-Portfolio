@@ -12,6 +12,11 @@ Academic modeling project inspired by Edo-period Japan and the Tokugawa shogunat
 
 Original notes describe UML and Java as assignment requirements; accessible files contain diagrams, but a runnable Java implementation was not verified.
 
+## Browse the implementation
+
+- [Edo-period modeling](_Momento_Historico)
+- [Other diagrams](_Military)
+
 ## Project materials
 
 - [Readme.txt](Readme.txt)
@@ -22,7 +27,7 @@ Original notes describe UML and Java as assignment requirements; accessible file
 - [__Xogunato_Tokugawa.rar](_Momento_Historico/__Xogunato_Tokugawa.rar)
 - [EletronicEngineer.rar](_Profiss%C3%A3o/EletronicEngineer.rar)
 
-Original project-relative layout is preserved. Archived source may require Git LFS. See [source import notes](../../SOURCE_IMPORT.md) for the extracted-source supplement.
+Original project-relative layout is preserved. Archived source may require Git LFS. See [source import verification](../../SOURCE_IMPORT.md) for import provenance and limitations.
 
 ## Validation and attribution
 

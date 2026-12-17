@@ -12,6 +12,10 @@ General-purpose microcontroller board designed as an electronic product co-desig
 
 Supplied editable KiCad project contains schematic, board layout and component libraries.
 
+## Browse the implementation
+
+- [Editable KiCad project](source)
+
 ## Project materials
 
 - [Readme.txt](Readme.txt)
@@ -19,7 +23,7 @@ Supplied editable KiCad project contains schematic, board layout and component l
 - [_Documentação_Projeto_PBLE01.pdf](_Documenta%C3%A7%C3%A3o/_Documenta%C3%A7%C3%A3o_Projeto_PBLE01.pdf)
 - [_Projeto_PCI_Final.rar](_Projeto_PCI_Final.rar)
 
-Original project-relative layout is preserved. Archived source may require Git LFS. See [source import notes](../../SOURCE_IMPORT.md) for the extracted-source supplement.
+Original project-relative layout is preserved. Archived source may require Git LFS. See [source import verification](../../SOURCE_IMPORT.md) for import provenance and limitations.
 
 ## Validation and attribution
 

@@ -12,6 +12,10 @@ Digital fan RPM measurement and control using PWM.
 
 Supplied source includes RPM measurement, PWM management, timing and division modules.
 
+## Browse the implementation
+
+- [RTL and Quartus project](source)
+
 ## Project materials
 
 - [Readme.txt](Readme.txt)
@@ -19,7 +23,7 @@ Supplied source includes RPM measurement, PWM management, timing and division mo
 - [Controlador_de_Fan.rar](Controlador_de_Fan.rar)
 - [_ELTD12_2023.rar](_ELTD12_2023.rar)
 
-Original project-relative layout is preserved. Archived source may require Git LFS. See [source import notes](../../SOURCE_IMPORT.md) for the extracted-source supplement.
+Original project-relative layout is preserved. Archived source may require Git LFS. See [source import verification](../../SOURCE_IMPORT.md) for import provenance and limitations.
 
 ## Validation and attribution
 

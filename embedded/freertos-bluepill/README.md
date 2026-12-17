@@ -12,6 +12,10 @@ Embedded RTOS project for peripheral management on a BluePill test platform.
 
 Original notes report fulfillment of academic requirements and additional functionality.
 
+## Browse the implementation
+
+- [Embedded project](_Projeto_Final)
+
 ## Project materials
 
 - [Readme.txt](Readme.txt)
@@ -20,7 +24,7 @@ Original notes report fulfillment of academic requirements and additional functi
 - [JHD162A_ETC.pdf](JHD162A_ETC.pdf)
 - [RedPill_esquemático_v2.pdf](RedPill_esquem%C3%A1tico_v2.pdf)
 
-Original project-relative layout is preserved. Archived source may require Git LFS. See [source import notes](../../SOURCE_IMPORT.md) for the extracted-source supplement.
+Original project-relative layout is preserved. Archived source may require Git LFS. See [source import verification](../../SOURCE_IMPORT.md) for import provenance and limitations.
 
 ## Validation and attribution
 

@@ -12,6 +12,13 @@ Conversation export system designed to preserve ChatGPT text, mathematics and vi
 
 Version 1.0.1 includes a browser extension, capture pipeline, Python processing/rendering, batch export and tests. Capture may depend on website behavior.
 
+## Browse the implementation
+
+- [Version 1.0.1 source](ChatVault_V1.0.1)
+- [Installation and usage](ChatVault_V1.0.1/LEIA_ME.md)
+- [Browser extension](ChatVault_V1.0.1/extensao)
+- [Tests](ChatVault_V1.0.1/tests)
+
 ## Project materials
 
 - [LEIA_ME.md](ChatVault_V1.0.1/LEIA_ME.md)
@@ -19,7 +26,7 @@ Version 1.0.1 includes a browser extension, capture pipeline, Python processing/
 - [ARQUITETURA.md](ChatVault_V1.0.1/documentacao/ARQUITETURA.md)
 - [SEGURANCA.md](ChatVault_V1.0.1/documentacao/SEGURANCA.md)
 
-Original project-relative layout is preserved. Archived source may require Git LFS. See [source import notes](../../SOURCE_IMPORT.md) for the extracted-source supplement.
+Original project-relative layout is preserved. Archived source may require Git LFS. See [source import verification](../../SOURCE_IMPORT.md) for import provenance and limitations.
 
 ## Validation and attribution
 

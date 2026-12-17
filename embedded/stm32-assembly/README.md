@@ -12,6 +12,10 @@ Configurable fan control system implemented in assembly with analog circuitry an
 
 Supplied source includes PWM, ADC, SysTick, interrupts, display and event modules. Original notes describe digital/analog isolation.
 
+## Browse the implementation
+
+- [Assembly source](source)
+
 ## Project materials
 
 - [Readme.txt](Readme.txt)
@@ -24,7 +28,7 @@ Supplied source includes PWM, ADC, SysTick, interrupts, display and event module
 - [_Esquemático_Geral.kicad_pro](_Esquem%C3%A1ticos_e_Fluxogramas/_Esquem%C3%A1tico_Geral/_Esquem%C3%A1tico_Geral/_Esquem%C3%A1tico_Geral.kicad_pro)
 - [_Final_Project.rar](_Relat%C3%B3rio/_Final_Project.rar)
 
-Original project-relative layout is preserved. Archived source may require Git LFS. See [source import notes](../../SOURCE_IMPORT.md) for the extracted-source supplement.
+Original project-relative layout is preserved. Archived source may require Git LFS. See [source import verification](../../SOURCE_IMPORT.md) for import provenance and limitations.
 
 ## Validation and attribution
 

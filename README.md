@@ -93,6 +93,6 @@ Conversation export system designed to preserve ChatGPT text, mathematics and vi
 
 ## Repository notes
 
-Academic, experimental and independent projects. Original materials may contain Portuguese documentation. Source archives are retained where relevant; extracted-source publication is tracked in [SOURCE_IMPORT.md](SOURCE_IMPORT.md). Consult original reports for collaborative authorship and third-party rights. No blanket open-source license or new verification result is asserted.
+Academic, experimental and independent projects. Original materials may contain Portuguese documentation. Source archives are retained where relevant. Extracted code and editable projects are now browsable directly; see [source import verification](SOURCE_IMPORT.md). Consult original reports for collaborative authorship and third-party rights. No blanket open-source license or new verification result is asserted.
 
 [GitHub profile](https://github.com/PedroAndradeAHDL)

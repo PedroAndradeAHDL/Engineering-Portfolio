@@ -12,6 +12,10 @@ Industrial current-loop transceiver with microcontroller-assisted self-calibrati
 
 Supplied material includes ADC/PWM firmware and separate hardware and simulation KiCad variants.
 
+## Browse the implementation
+
+- [Firmware and hardware sources](source)
+
 ## Project materials
 
 - [Readme.txt](Readme.txt)
@@ -20,7 +24,7 @@ Supplied material includes ADC/PWM firmware and separate hardware and simulation
 - [_Esquema_Projeto_KiCad.rar](_Esquema_Projeto_KiCad.rar)
 - [_Esquema_Projeto_KiCad_Simulação.rar](_Esquema_Projeto_KiCad_Simula%C3%A7%C3%A3o.rar)
 
-Original project-relative layout is preserved. Archived source may require Git LFS. See [source import notes](../../SOURCE_IMPORT.md) for the extracted-source supplement.
+Original project-relative layout is preserved. Archived source may require Git LFS. See [source import verification](../../SOURCE_IMPORT.md) for import provenance and limitations.
 
 ## Validation and attribution
 

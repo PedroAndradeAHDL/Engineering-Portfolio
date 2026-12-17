@@ -12,6 +12,10 @@ Single-cycle CPU with arithmetic logic, control, instruction and data paths.
 
 Individual RTL modules and testbenches are directly available in CPU/.
 
+## Browse the implementation
+
+- [CPU source and testbenches](CPU)
+
 ## Project materials
 
 - [Relatório_RISCV.pdf](Relat%C3%B3rio_RISCV.pdf)
@@ -20,7 +24,7 @@ Individual RTL modules and testbenches are directly available in CPU/.
 - [cpu.v](CPU/cpu.v)
 - [cpu_tb.v](CPU/cpu_tb.v)
 
-Original project-relative layout is preserved. Archived source may require Git LFS. See [source import notes](../../SOURCE_IMPORT.md) for the extracted-source supplement.
+Original project-relative layout is preserved. Archived source may require Git LFS. See [source import verification](../../SOURCE_IMPORT.md) for import provenance and limitations.
 
 ## Validation and attribution
 
