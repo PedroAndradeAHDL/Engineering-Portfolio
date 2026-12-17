@@ -1,0 +1,3 @@
+# Reorganization notes
+
+The redesign categorizes 17 projects in six domains, retains original project-relative layout, and adds English project documentation. The original main branch remains untouched. Existing source archives and LFS pointers are preserved. No RTL, firmware or application logic was edited. Obvious caches, backups, a grading PDF, an externally sourced commercial textbook and the bundled Terasic tool distribution are candidates for removal from the redesigned tree; removal from a branch does not erase previously published content from Git history. Review redistribution rights and collaborator permissions before merging.
