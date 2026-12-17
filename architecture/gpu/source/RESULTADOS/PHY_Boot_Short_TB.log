@@ -1,0 +1,37 @@
+Reading C:/intelFPGA_lite/18.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -onfinish stop -t 1ps -lib work_gpu -L altera_mf_ver PHY_Boot_Short_TB -do "onerror {quit -code 1}; run -all; quit -f" 
+# Start time: 12:01:06 on Dec 04,2026
+# Loading sv_std.std
+# Loading work_gpu.PHY_Boot_Short_TB
+# Loading work_gpu.PHY_Boot_Harness
+# Loading work_gpu.Memory_PHY_Test_Core
+# Loading work_gpu.Memory_Request_CDC
+# Loading work_gpu.Async_FIFO
+# Loading work_gpu.Flash_Controller
+# Loading work_gpu.Asset_Bootloader
+# Loading work_gpu.Asset_Address_Map
+# Loading work_gpu.SSRAM_Controller
+# Loading work_gpu.Shared_Memory_PHY
+# Loading work_gpu.SSRAM_ISSI_Model
+# ** Warning: (vsim-3017) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/models/PHY_Boot_Harness.v(28): [TFMPC] - Too few port connections. Expected 32, found 31.
+#    Time: 0 ps  Iteration: 0  Instance: /PHY_Boot_Short_TB/t/dut File: C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/models/Memory_PHY_Test_Core.v
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/models/PHY_Boot_Harness.v(28): [TFMPC] - Missing connection for port 'fifo_reset_n'.
+# ** Warning: (vsim-3017) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/models/Memory_PHY_Test_Core.v(135): [TFMPC] - Too few port connections. Expected 32, found 30.
+#    Time: 0 ps  Iteration: 0  Instance: /PHY_Boot_Short_TB/t/dut/u_ssram_controller File: C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/memory/interface/SSRAM_Controller.v
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/models/Memory_PHY_Test_Core.v(135): [TFMPC] - Missing connection for port 'req_native'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/models/Memory_PHY_Test_Core.v(135): [TFMPC] - Missing connection for port 'req_extra'.
+# onerror {quit -code 1}
+#  Warning: onerror command for use within macro
+#  run -all
+# METRIC_PHY full=          0 boot_words=        128 tests=      4064 physical_wr=       1982 physical_rd=       1952
+# PASS_PHY_SHORT boot_and_patterns
+# ** Note: $stop    : C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/PHY_Boot_Short_TB.v(5)
+#    Time: 778758480 ps  Iteration: 2  Instance: /PHY_Boot_Short_TB
+# Break in Module PHY_Boot_Short_TB at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/PHY_Boot_Short_TB.v line 5
+# Stopped at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/PHY_Boot_Short_TB.v line 5
+#  quit -f
+# End time: 12:01:07 on Dec 04,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 5

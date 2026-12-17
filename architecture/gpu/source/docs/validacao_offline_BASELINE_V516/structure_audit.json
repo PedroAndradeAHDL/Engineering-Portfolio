@@ -1,0 +1,14 @@
+{
+  "status": "PASS_STATIC",
+  "rtl_modules": 65,
+  "rtl_files": 65,
+  "reachable_modules": 65,
+  "static_rtl_instance_sites": 94,
+  "static_sim_instance_sites": 215,
+  "testbench_roots": 39,
+  "verification_support_files": 3,
+  "board_assignments": 547,
+  "board_assignments_sha256": "be5890381046ee092b1b016721cbcc9ee7c2c26bbc671c882bcb11f46b307d8f",
+  "rtl_simulation": "PENDING",
+  "quartus": "PENDING"
+}

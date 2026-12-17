@@ -1,0 +1,70 @@
+Reading C:/intelFPGA_lite/18.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -onfinish stop -t 1ps -lib work_gpu -L altera_mf_ver PHY_Assets_TB -do "onerror {quit -code 1}; run -all; quit -f" 
+# Start time: 11:57:41 on Dec 04,2026
+# Loading sv_std.std
+# Loading work_gpu.PHY_Assets_TB
+# Loading work_gpu.Model_Read_Bridge
+# Loading work_gpu.Async_FIFO
+# Loading work_gpu.SSRAM_Framebuffer_System
+# Loading work_gpu.Boot_Engine_Gate
+# Loading work_gpu.Framebuffer_Write_Port
+# Loading work_gpu.Framebuffer_Command_Serializer
+# Loading work_gpu.SSRAM_Framebuffer_Engine
+# Loading work_gpu.VGA_FIFO_Controller
+# Loading work_gpu.SSRAM_Controller
+# Loading work_gpu.Shared_Memory_PHY
+# Loading work_gpu.SSRAM_ISSI_Model
+# Loading work_gpu.Model_DMA
+# Loading work_gpu.Model_Catalog
+# Loading work_gpu.Asset_Address_Map
+# Loading work_gpu.Geometry_SSRAM_Stream
+# Loading work_gpu.Model_Read_Arbiter_GPU
+# Loading work_gpu.SSRAM_Access_Arbiter
+# Loading work_gpu.SSRAM_Fence_Ready_Gate
+# ** Warning: (vsim-3017) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/PHY_Assets_TB.v(52): [TFMPC] - Too few port connections. Expected 16, found 15.
+#    Time: 0 ps  Iteration: 0  Instance: /PHY_Assets_TB/bridge File: C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/assets/stream/Model_Read_Bridge.v
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/PHY_Assets_TB.v(52): [TFMPC] - Missing connection for port 'fifo_reset_n'.
+# ** Warning: (vsim-3017) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/PHY_Assets_TB.v(61): [TFMPC] - Too few port connections. Expected 62, found 60.
+#    Time: 0 ps  Iteration: 0  Instance: /PHY_Assets_TB/fb File: C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/memory/framebuffer/SSRAM_Framebuffer_System.v
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/PHY_Assets_TB.v(61): [TFMPC] - Missing connection for port 'profile_mem_events'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/PHY_Assets_TB.v(61): [TFMPC] - Missing connection for port 'fifo_reset_n'.
+# onerror {quit -code 1}
+#  Warning: onerror command for use within macro
+#  run -all
+# PASS_MODEL model=0 faces=6 geom_reads=42 texture_words=4096
+# PASS_MODEL model=1 faces=56 geom_reads=392 texture_words=4096
+# PASS_MODEL model=2 faces=92 geom_reads=644 texture_words=4096
+# PASS_MODEL model=3 faces=2980 geom_reads=20860 texture_words=4096
+# PASS_MODEL model=4 faces=528 geom_reads=3696 texture_words=4096
+# PASS_MODEL model=5 faces=960 geom_reads=6720 texture_words=4096
+# PASS_MODEL model=6 faces=2208 geom_reads=15456 texture_words=4096
+# PASS_MODEL model=7 faces=3968 geom_reads=27776 texture_words=4096
+# PASS_MODEL model=8 faces=9024 geom_reads=63168 texture_words=4096
+# PASS_MODEL model=9 faces=2240 geom_reads=15680 texture_words=4096
+# PASS_MODEL model=10 faces=5438 geom_reads=38066 texture_words=4096
+# PASS_MODEL model=11 faces=5138 geom_reads=35966 texture_words=4096
+# PASS_MODEL model=12 faces=7684 geom_reads=53788 texture_words=4096
+# PASS_MODEL model=13 faces=4478 geom_reads=31346 texture_words=4096
+# PASS_MODEL model=14 faces=6552 geom_reads=45864 texture_words=4096
+# PASS_MODEL model=15 faces=5242 geom_reads=36694 texture_words=4096
+# PASS_MODEL model=16 faces=296 geom_reads=2072 texture_words=4096
+# PASS_MODEL model=17 faces=3346 geom_reads=23422 texture_words=4096
+# PASS_MODEL model=18 faces=1172 geom_reads=8204 texture_words=4096
+# PASS_MODEL model=19 faces=7464 geom_reads=52248 texture_words=4096
+# PASS_MODEL model=20 faces=7464 geom_reads=52248 texture_words=4096
+# PASS_MODEL model=21 faces=3668 geom_reads=25676 texture_words=4096
+# PASS_MODEL model=22 faces=4916 geom_reads=34412 texture_words=4096
+# PASS_MODEL model=23 faces=3514 geom_reads=24598 texture_words=4096
+# PASS_MODEL model=24 faces=2156 geom_reads=15092 texture_words=4096
+# METRIC_ASSETS logical=736630 physical=184198 advances=552594
+# PASS_PHY_ASSETS models=25 faces=90590 textures=102400 words_exact=OK
+# ** Note: $stop    : C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/PHY_Assets_TB.v(288)
+#    Time: 92182220 ns  Iteration: 1  Instance: /PHY_Assets_TB
+# Break in Module PHY_Assets_TB at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/PHY_Assets_TB.v line 288
+# Stopped at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/PHY_Assets_TB.v line 288
+#  quit -f
+# End time: 12:00:40 on Dec 04,2026, Elapsed time: 0:02:59
+# Errors: 0, Warnings: 5

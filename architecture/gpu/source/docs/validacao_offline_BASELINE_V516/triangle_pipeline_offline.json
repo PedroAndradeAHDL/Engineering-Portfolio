@@ -1,0 +1,24 @@
+{
+  "status": "PASS_SOFTWARE_MODEL",
+  "scenarios": 400,
+  "faces": 30782,
+  "cycles": 1535296,
+  "overlap_cycles": 1505763,
+  "three_or_more_inflight_cycles": 1458228,
+  "four_inflight_cycles": 960747,
+  "ratio_cases": 10000,
+  "prefetch": {
+    "cases": 120,
+    "faces_checked": 11888,
+    "peak_outstanding": 8,
+    "asset_faces": 90590,
+    "animation_groups": {
+      "21": 2588,
+      "22": 3256,
+      "23": 1820,
+      "24": 324
+    }
+  },
+  "rtl_simulation": "PENDING",
+  "quartus": "PENDING"
+}

@@ -1,0 +1,4712 @@
+[
+  {
+    "path": "architecture/gpu/source/.gitignore",
+    "sha256": "40c916155d351dbf1a48d91f5f3d514bf62c859c2db792d41719a3ba83dc24be",
+    "bytes": 141
+  },
+  {
+    "path": "architecture/gpu/source/00_AUDITAR_PACOTE.bat",
+    "sha256": "2528002d16c955320ae8497fd6842315bd57eac967211109ce4d1229b15e07cf",
+    "bytes": 696
+  },
+  {
+    "path": "architecture/gpu/source/01_VALIDAR_MODELSIM.bat",
+    "sha256": "dc1d88fa1181fea1e42c1ad439d43f3b4fac3083cc87f8f6c1018215e47a5bc7",
+    "bytes": 399
+  },
+  {
+    "path": "architecture/gpu/source/02_COMPILAR_QUARTUS.bat",
+    "sha256": "a6c77ab87136463f610fba577f10977e20c331dd4330066637b6edfe28e69250",
+    "bytes": 148
+  },
+  {
+    "path": "architecture/gpu/source/03_PREPARAR_FLASH.bat",
+    "sha256": "c1b1a5d2b60f907b76ccd68e9cda3f1e68d9f7ede0650d069cea804897be718b",
+    "bytes": 355
+  },
+  {
+    "path": "architecture/gpu/source/04_EMPACOTAR_RESULTADOS.bat",
+    "sha256": "2769e83b959b69d258353284ce7641a0969154199a729f881ed290e6ab10d14d",
+    "bytes": 375
+  },
+  {
+    "path": "architecture/gpu/source/05_EXECUTAR_TUDO.bat",
+    "sha256": "721d25c900a2fdae7f7b96d19d10fcee14088169ec1d79b0b4722de0f6289b60",
+    "bytes": 1208
+  },
+  {
+    "path": "architecture/gpu/source/12_VALIDAR_BOOT_INTEGRAL.bat",
+    "sha256": "4ffd26364f035cb32a1f290045a50d232e1eccd787a19f9a9020783d4596d0c8",
+    "bytes": 227
+  },
+  {
+    "path": "architecture/gpu/source/18_VALIDAR_ANIMACAO.bat",
+    "sha256": "2586feade06a6204a707e1834361992c861ce0187c6297b1c0d891fcfdb5bfe9",
+    "bytes": 523
+  },
+  {
+    "path": "architecture/gpu/source/20_VALIDAR_CONTROLES.bat",
+    "sha256": "0398117a44fe20fe6a53d7e80d3bf1ba5ec2197d2b9bd349b0b50d20d45865de",
+    "bytes": 116
+  },
+  {
+    "path": "architecture/gpu/source/21_VALIDAR_16_LANES.bat",
+    "sha256": "551158ede9c665db8d249dd8200ca136e44bd2d6075ecefaa31b336b8ed73b0f",
+    "bytes": 274
+  },
+  {
+    "path": "architecture/gpu/source/22_RECOMPILAR_SEED.bat",
+    "sha256": "15bb9a8b95d5d74756953aded22de4c1ead0a21fe94554506c433cf8106454a9",
+    "bytes": 134
+  },
+  {
+    "path": "architecture/gpu/source/23_VALIDAR_TUDO_MODELSIM.bat",
+    "sha256": "7762d0798f7ca2253fbde75b7c1ab96d1a8a2db54e6bcaeba29550be07653384",
+    "bytes": 111
+  },
+  {
+    "path": "architecture/gpu/source/GRAVACAO_FPGA/GPU_DUAL_ASSETS_FLASH_0x100000.bin",
+    "sha256": "1cf0d08afa88d9db243d530860622a56accb93b792262c44b70cf3956954ced2",
+    "bytes": 6130288
+  },
+  {
+    "path": "architecture/gpu/source/GRAVACAO_FPGA/GPU_V517_BENCHMARK_CANDIDATA.sof",
+    "sha256": "504cea8648574d92dacfc78cd2feab9764b2df0b3a24904b89b549f62979d0b3",
+    "bytes": 4884624
+  },
+  {
+    "path": "architecture/gpu/source/GRAVACAO_FPGA/INSTRUCOES_GRAVACAO.txt",
+    "sha256": "666084dabce7667bc207cb63c82594dce4ed27c14f61e284ab8081ac78779938",
+    "bytes": 1765
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/AUDITORIA_STATUS.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Adaptive_Raster_TB.log",
+    "sha256": "c5803b5945a4895cfbe26ab3406c02b04581d655cf572e2db34e48aca1d81ee1",
+    "bytes": 1256
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Adaptive_Raster_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Animation_TB.log",
+    "sha256": "4256d8e261b8e39cd8144e43b29c76f5be9fc941a48ca3a3f02865c35975e8d0",
+    "bytes": 1186
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Animation_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Asset_Address_Map_TB.log",
+    "sha256": "b380243c88baac3b50307ab5f59b9ca8b44ae69dd414e41f5d72c56fe909ae21",
+    "bytes": 1047
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Asset_Address_Map_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Asset_Bootloader_TB.log",
+    "sha256": "c948f0fb0b0efa7d37cb93c21366219404c0cf5697db102a88d329d4a0dae117",
+    "bytes": 1089
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Asset_Bootloader_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Attribute_Overlap_TB.log",
+    "sha256": "5556c85e508886dbbe5929c940495a920b778c542d998e33c1e84e031978ec49",
+    "bytes": 1192
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Attribute_Overlap_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Attribute_Step_Divider_TB.log",
+    "sha256": "1c72dae11783e724016b44539f9e2f64218d88c5b29367aa71ef3c67bdc4a0f7",
+    "bytes": 1141
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Attribute_Step_Divider_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Benchmark_Boot_CDC_TB.log",
+    "sha256": "83cc28b9791b1acebe4eeca6408260ff7c63acea1d9f8119f57c9fcbe0eebf9a",
+    "bytes": 2382
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Benchmark_Boot_CDC_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Benchmark_DMA_Stream_TB.log",
+    "sha256": "c28e43a4141664dbdd08fb80c9b6fb024b57c4bc777b9d8b19c8983e9aefb730",
+    "bytes": 1340
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Benchmark_DMA_Stream_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Benchmark_Scene_TB.log",
+    "sha256": "d81001e6ad4d8b4dfce10f17ef7da1288e7bf7745bd6364d02f92a080b187e2a",
+    "bytes": 1039
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Benchmark_Scene_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Boot_CDC_TB.log",
+    "sha256": "0d3ef72aa077cd3390556b1f746168039f84736f7d3a8126673635ef0e9bb5df",
+    "bytes": 2219
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Boot_CDC_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Boot_Engine_Gate_TB.log",
+    "sha256": "b7d793c3fbae96adfa12a79c66368717571ff976493161d92029cf58b2c93746",
+    "bytes": 2152
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Boot_Engine_Gate_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Button_ShortLong_TB.log",
+    "sha256": "c2aa6ad7c8eba12114586caf387dc94305c6c899cdc924fb5e14912fb287436a",
+    "bytes": 1090
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Button_ShortLong_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Framebuffer_16Lane_TB.log",
+    "sha256": "c57a814c6577dc67303322cee18df99fd72c13c24226305645a8429e6b1e80f7",
+    "bytes": 1225
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Framebuffer_16Lane_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Framebuffer_Fence_TB.log",
+    "sha256": "4778549af09af857ba97695af9ac1c9817f07426345cb6a924e280467a5b0b00",
+    "bytes": 4522
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Framebuffer_Fence_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/GPU_16Lane_TB.log",
+    "sha256": "fe99e165b20b81a99539f8559a20f48a548cd6482624845736b5c46141c9e1c0",
+    "bytes": 347284
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/GPU_16Lane_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/GPU_8Lane_TB.log",
+    "sha256": "178493a6b50abe53246be5b9ecb6666cd74f107bdbaf9f977cd48be1d3a9cc7d",
+    "bytes": 14065
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/GPU_8Lane_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/GPU_Triangle_Pipeline_TB.log",
+    "sha256": "c51c6872a464519e6ce0b447f1d94be1d99b74b8859b9131b561d89e57ecc2e0",
+    "bytes": 288065
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/GPU_Triangle_Pipeline_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Geometry_Model_Switch_TB.log",
+    "sha256": "2e655e448d7e1f25361b32807d768c3364782c067689097732a00092750cda4d",
+    "bytes": 1177
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Geometry_Model_Switch_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Geometry_Prefetch_TB.log",
+    "sha256": "4abc2202edb95660de7a566d7fbb73914d6d59258591dc31229f992662750711",
+    "bytes": 1238
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Geometry_Prefetch_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Geometry_Streaming_TB.log",
+    "sha256": "0fb3abb6d1aa36743cae4f6cb47d49e247affc0aa79c36e021067aef4a96b7e2",
+    "bytes": 2972
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Geometry_Streaming_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/High_Frequency_TB.log",
+    "sha256": "e338f10adc13e093dd220ec8be9ddc1221464da0a28d7236138da443a434a1bf",
+    "bytes": 1180
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/High_Frequency_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Memory_Request_CDC_TB.log",
+    "sha256": "2e35c79efa24b311368b63668c24fa469d9005b38a3d1dbc64cc0ff8aa206b7d",
+    "bytes": 1614
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Memory_Request_CDC_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Model_DMA_Bridge_TB.log",
+    "sha256": "191edf98c61deb0edada92cb882d2f8455e02b1a5050e07ddd7fb59ad61f00d7",
+    "bytes": 1934
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Model_DMA_Bridge_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Model_Light_Direction_TB.log",
+    "sha256": "a6020b84d141b36d267a3fbf80b9c44db11fd5dc070c306dc301e7a4af86ee9d",
+    "bytes": 1096
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Model_Light_Direction_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Model_Light_Fill_TB.log",
+    "sha256": "f77332a9f77011dd244e02c8e91e0a9494be9d7f09a534bcc07bfeb63275f493",
+    "bytes": 1108
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Model_Light_Fill_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Model_Read_Arbiter_TB.log",
+    "sha256": "5b69f6aa1935d747410ad118197c821219c46f57f360c3bec62306c910e02cf7",
+    "bytes": 1065
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Model_Read_Arbiter_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_Assets_TB.log",
+    "sha256": "f1eb148b639597b32a4ae33e9c380ca2b2e06fcb402948874b0f1bbe311a08f7",
+    "bytes": 4709
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_Assets_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_Boot_Full_TB.log",
+    "sha256": "4b13fa62e531471d98841f42adf59131ac73de3556d743a407d2629dc281e24b",
+    "bytes": 2727
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_Boot_Full_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_Boot_Short_TB.log",
+    "sha256": "695bc2383c5a76be764bd3bd1a048bc06b461fd767d0925c7e2073ce80a5d0e4",
+    "bytes": 2721
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_Boot_Short_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_Framebuffer_TB.log",
+    "sha256": "acafa2a800b12cfb38b2700e897e7b5e6a82d03376f9c17a4a1cdc83edd0457f",
+    "bytes": 2330
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_Framebuffer_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/STATUS.txt",
+    "sha256": "a38979896c2fa850b4a97c41a3a435a61378e3e541992eb703ee854a6aa48044",
+    "bytes": 25
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/_GPU.asm.rpt",
+    "sha256": "c294d5758656245a2de5519211bfbcb589ba7058dd17829fe05912073e9f6437",
+    "bytes": 4486
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/_GPU.fit.rpt",
+    "sha256": "8108ba6bf520316739d3abdd26c9469879d732c18a8a6103b98f3417d551e8a1",
+    "bytes": 5744151
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/_GPU.fit.summary",
+    "sha256": "13d50adb6c06425cab3f0e48fede5b6bd8f4cdd80394d429e83a1731fb78b6f5",
+    "bytes": 850
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/_GPU.flow.rpt",
+    "sha256": "20c39201d29e2b21b2e100ec43193dc1cde454bfc4bd8538c9ccca55ff07e8b4",
+    "bytes": 9950
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/_GPU.map.rpt",
+    "sha256": "40ea544aca43886f94e55be9e149015ca970fd8a910ec4775c83bfe5e48652e7",
+    "bytes": 11240412
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/_GPU.map.summary",
+    "sha256": "179b87bfdac0c09328f536c1fd5832cbb44f598d349c6aafebaa3fc582d0de41",
+    "bytes": 647
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/_GPU.pin",
+    "sha256": "5b6c91255ce8d2529a999d3dfcc27876988cde811600ae7a5181dc6f297c9f4c",
+    "bytes": 105400
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/_GPU.sta.rpt",
+    "sha256": "e45278efa7f935574ba1071d0ab013db09d6980f305e2e9fdf63db8ce0c99601",
+    "bytes": 2593982
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/_GPU.sta.summary",
+    "sha256": "5bd66d2fb2df66ddaecda528ec0f11720562405cf84c17ad4b4db7526017213c",
+    "bytes": 7975
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/candidate.json",
+    "sha256": "ee935d350f0574575ce8a43c17be381ffd670375280c057cadb970e962dec6b1",
+    "bytes": 726
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/io_packing.csv",
+    "sha256": "79f182bad80c81f6f06c6e852f55632f66e8cbc15b4d006fdffab5bb5a6fbbdc",
+    "bytes": 4120
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/io_packing.log",
+    "sha256": "32124fe8be6a4e6360a9b234a22e68a4b9b5f8fe23d656837a0f609ecfc281bc",
+    "bytes": 45
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/lane16_fit.json",
+    "sha256": "0213116fde61fb4d0f3087eae3059525bbfdb1e4c51fccf7f0340ff97f503653",
+    "bytes": 77694
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/lane16_fit.log",
+    "sha256": "0213116fde61fb4d0f3087eae3059525bbfdb1e4c51fccf7f0340ff97f503653",
+    "bytes": 77694
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/quartus_compile.log",
+    "sha256": "3a0d5b026cfea591354edfc0f8e0bb2ec6c47826a5f35a1e12949955dcabd0c9",
+    "bytes": 420125
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timequest.log",
+    "sha256": "1043b1da79c53116a3bfa14bcbc52c73c639c2a71e2964d34e62a241809a55c2",
+    "bytes": 69782
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/ALL_hold.rpt",
+    "sha256": "1d803299b25b086cd58cb6c92d8b6aecb4be3ba5bcd4309430d2799f22e72b02",
+    "bytes": 343265
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/ALL_setup.rpt",
+    "sha256": "69ead216e91c0351381c9b8bc412c37b5c8317bacca40258039c55935ca040d0",
+    "bytes": 188989
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/CDC_BOOT_hold.rpt",
+    "sha256": "b2e83cef8665a744831a7e17ec2ec28062858d5f4ae4626371b54a5ad81d7cc0",
+    "bytes": 14945
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/CDC_BOOT_setup.rpt",
+    "sha256": "956427cc75b06889fc7c085a0b3e134356dd8b0014230bc223de46181bcf5b7a",
+    "bytes": 14951
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/CDC_SW16_hold.rpt",
+    "sha256": "22fe9926868ed737cefaa0de0882a7255e6ffe4739b2cf67ac4fb87d50d38325",
+    "bytes": 11755
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/CDC_SW16_setup.rpt",
+    "sha256": "4918848660e0960162bdc30fb7020352b4085a282cdcda82af95e37fd24fef7b",
+    "bytes": 11795
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/CDC_SW17_hold.rpt",
+    "sha256": "416c8ec72438d8c277e44b5613ade9451e1fdee125274dd75d93c9860abff0c6",
+    "bytes": 11315
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/CDC_SW17_setup.rpt",
+    "sha256": "9d17f712900b13b4fa1291b244b8e8161afc7e7595bbd86c2ce4abaeee97d4a5",
+    "bytes": 11355
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/CDC_SWAP_hold.rpt",
+    "sha256": "9cc3c3ec09144feafa8ed6c5c3b2467c613f5619f0e8c48524e51549092a0655",
+    "bytes": 17725
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/CDC_SWAP_setup.rpt",
+    "sha256": "9993e4ebdc86a4e9414973eb77cb59e3d59804b1b802cf28d9355ad19a4d7d45",
+    "bytes": 17765
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/INTERNAL_MEM_hold.rpt",
+    "sha256": "0766a96a4ae0f0bfb06439ad1e9583585d1e874c755ca530fe20bb0d051de287",
+    "bytes": 359025
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/INTERNAL_MEM_setup.rpt",
+    "sha256": "b740a0cc950ec3aed7fb388af261da299c05cd30dea2982b90f7d0ceb3bc65df",
+    "bytes": 287822
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/RESET_ALL_recovery.rpt",
+    "sha256": "13f693b5a444116a8df7cbf8948cfb90764f95afb2ff4095be6f2025ad8fc21c",
+    "bytes": 404174
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/RESET_ALL_removal.rpt",
+    "sha256": "68efdc1fb568e65e2c467d3a74089c51606f5c8f16419cbfc9318dbecae33388",
+    "bytes": 343119
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/RX_DQ_hold.rpt",
+    "sha256": "2e6c4e9d863215acc359be6bb26a08665507533657447bd479f950726e7d0c46",
+    "bytes": 189320
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/RX_DQ_setup.rpt",
+    "sha256": "a427803cc2319cfc3ad6fbe086162465fe6137f85a937c11c6ded2f7afef9e60",
+    "bytes": 189931
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/RX_TRANSFER_hold.rpt",
+    "sha256": "865d00c15d65976835450094bede6e910088fedeabfe4a0cc9266ccabb6a8aa9",
+    "bytes": 205274
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/RX_TRANSFER_setup.rpt",
+    "sha256": "52f4504d48bf9fb39fbf025014c221dcc29eb3af2bfd04f0adacacf38f27dc59",
+    "bytes": 208435
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/SLOW_LOGIC_hold.rpt",
+    "sha256": "2415b20ade5d4322da547172c0e973afc7087b49dbbde1531f64e096c740fab0",
+    "bytes": 347038
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/SLOW_LOGIC_setup.rpt",
+    "sha256": "4a35f923cbca6e21e7ec44ccf50cb708874c028928f16e48ded5c5c7f1b17aa2",
+    "bytes": 1220175
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/TX_ADDR_hold.rpt",
+    "sha256": "e5f24f38a9f7cc1ffc1f72b96b974f2b85257ebf6dfd51dbf539d1c25625c408",
+    "bytes": 180406
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/TX_ADDR_setup.rpt",
+    "sha256": "2f78736779ab0819cf78e605561ff958d018b0cd2fc4a3e58b0bda3838251266",
+    "bytes": 180035
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/TX_CTRL_hold.rpt",
+    "sha256": "4d7f7b1857a32584f6555c802b5bbffb8a35d83f589bba0a8ef64e51c6062ede",
+    "bytes": 150527
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/TX_CTRL_setup.rpt",
+    "sha256": "c2d16f23bcaae04ccd7cfe4c27d27e3f4386fe3fabcf94b98ab815f351fa4bd8",
+    "bytes": 150262
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/TX_DQ_hold.rpt",
+    "sha256": "7e661cb18f92cb925ae02744f294655a7f845c46eb07d9a9b278eabda1b9f8a6",
+    "bytes": 182512
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/TX_DQ_setup.rpt",
+    "sha256": "ce0e6bb482527549240c92c7b838c997ab904e9fc57cd9f3e0e9b0f574eed46e",
+    "bytes": 180305
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/applied_sdc.rpt",
+    "sha256": "9a9cae20d8d692e55578f3bef70fda0a916deec5cc79e788d9cacde6708df062",
+    "bytes": 122794
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/clock_transfers.rpt",
+    "sha256": "95a9a02df947b6c08c0a8b449a7913dbb4733ff328eb85e77999b6d724031938",
+    "bytes": 8654
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/clocks.rpt",
+    "sha256": "afe8be3fd0fd9a0fac905e62ccbbff24fa96e02a3b7732d99e249cce26b4efc3",
+    "bytes": 4648
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/fmax.rpt",
+    "sha256": "38f1a4a2bae65922a35541ff44b987b1c8c28c238f307d93ef93c849641495ed",
+    "bytes": 1358
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/unconstrained.rpt",
+    "sha256": "e4ea3f31f95e672dad58f1b6f2c576170ddbf82c4dddc6d68a0ac2a7f1daf46d",
+    "bytes": 864948
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/ALL_hold.rpt",
+    "sha256": "2a80931da52c4a459eb521fee1347c21c5884cfa57fb238f39bc4790018fe603",
+    "bytes": 346728
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/ALL_setup.rpt",
+    "sha256": "e3ceafb2d25c4967884042df838c607d90beafeb7909c9ced80b4cf46c4860a1",
+    "bytes": 188989
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/CDC_BOOT_hold.rpt",
+    "sha256": "fb32a039a1050c9c16d2873c989ad87f44bb403d042df147490a0f4dbb0389eb",
+    "bytes": 14945
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/CDC_BOOT_setup.rpt",
+    "sha256": "2ff23b873cff2e2abd534e8445e40a48f9e0894742d77344dfd00f452b557b2d",
+    "bytes": 14951
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/CDC_SW16_hold.rpt",
+    "sha256": "b710b4d457c425dffe2ace5d26136514a893eac9d5686a8349fd991a66c64a3f",
+    "bytes": 11755
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/CDC_SW16_setup.rpt",
+    "sha256": "7d15dc8d7e059063ebae2811fc275cf53535c8049bc33fd359b242fc314d8482",
+    "bytes": 11795
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/CDC_SW17_hold.rpt",
+    "sha256": "3f6d5b5bba8031a57497a1e86a3c47d11c93c0779881fcd02e0963e27fd799fa",
+    "bytes": 11315
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/CDC_SW17_setup.rpt",
+    "sha256": "dbe748b08391f2c29d09a7826f1dfdfda97640d99507477db4fd3d2f4bd22913",
+    "bytes": 11355
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/CDC_SWAP_hold.rpt",
+    "sha256": "d2f640d0f1169215169d6ffbcf460a8b490e0cf12fb2e24e076fd0d7d2cff9b1",
+    "bytes": 17725
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/CDC_SWAP_setup.rpt",
+    "sha256": "867e584f847a6b0dd4e37d112e75ebf6a0f68b348cd195de9403c0bff795bad0",
+    "bytes": 17765
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/INTERNAL_MEM_hold.rpt",
+    "sha256": "932fe05df2343601b32c3621fb3c0411d44b9dc96c3cb47753b19a8428699aa8",
+    "bytes": 316338
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/INTERNAL_MEM_setup.rpt",
+    "sha256": "a25874c2a9b903e6ce72a9b4049a862f6b010bcd48be5a947e307fa676edd741",
+    "bytes": 424010
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/RESET_ALL_recovery.rpt",
+    "sha256": "6d36d69ebee1809ce955e948517c0e109b6d3c5ddaf786648fdf8c7995583e3f",
+    "bytes": 404284
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/RESET_ALL_removal.rpt",
+    "sha256": "9ad0e502aea11186756938b60e924ecd1e38cf2eac96823231a09d9a4bd7b5d6",
+    "bytes": 356697
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/RX_DQ_hold.rpt",
+    "sha256": "69dde88415a6672717e8c04bdba9be22a68d9412332191c43f164c68d17c4568",
+    "bytes": 189764
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/RX_DQ_setup.rpt",
+    "sha256": "3477e4254e464dcabed389cecaf315d9f943abaef277148254199abc7c2339a9",
+    "bytes": 189931
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/RX_TRANSFER_hold.rpt",
+    "sha256": "bc94c74c21fa0fa8d515e70afbeaf74d7d0ed18b84f2f136d4320dfabbce72de",
+    "bytes": 206177
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/RX_TRANSFER_setup.rpt",
+    "sha256": "bbdb94ebb66f04586f5af7da9f0e92154d159ffe63e93cf8def3f207ee3d0fef",
+    "bytes": 208822
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/SLOW_LOGIC_hold.rpt",
+    "sha256": "3e8e747fdd6274e1f958a669c061d79241e384e490fac50166757ab8966936f1",
+    "bytes": 347038
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/SLOW_LOGIC_setup.rpt",
+    "sha256": "ca2d1c52062a29b82ec8430cc1071905b6764da2cf44a64aed84997b6b601448",
+    "bytes": 1147449
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/TX_ADDR_hold.rpt",
+    "sha256": "737b7b02b583be6f90895caa7c5593253031c27c3ff853c1732310e71944538e",
+    "bytes": 180406
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/TX_ADDR_setup.rpt",
+    "sha256": "e61b2ba3047d20bd318176d40df951c05609f89910b27ce3d373cdb2c7d2f401",
+    "bytes": 180091
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/TX_CTRL_hold.rpt",
+    "sha256": "195497d2bedee2797826d1cb392543e726fa9347957a53a29abc4742a1c6ef50",
+    "bytes": 150527
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/TX_CTRL_setup.rpt",
+    "sha256": "1bf3add08f0f8c4029aaab2a91032e7eb7ed761116686de0571442176ac493ed",
+    "bytes": 150290
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/TX_DQ_hold.rpt",
+    "sha256": "8a443e37b81c434cebd98adb757d7179951023b5f98c04b3cc205d5410f0f380",
+    "bytes": 182512
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/TX_DQ_setup.rpt",
+    "sha256": "7d8021ddf57d54b83a73b8b308bed7b48e3fe1d52b8c298c95bf8bc8861c72f4",
+    "bytes": 180501
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/applied_sdc.rpt",
+    "sha256": "9a9cae20d8d692e55578f3bef70fda0a916deec5cc79e788d9cacde6708df062",
+    "bytes": 122794
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/clock_transfers.rpt",
+    "sha256": "95a9a02df947b6c08c0a8b449a7913dbb4733ff328eb85e77999b6d724031938",
+    "bytes": 8654
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/clocks.rpt",
+    "sha256": "afe8be3fd0fd9a0fac905e62ccbbff24fa96e02a3b7732d99e249cce26b4efc3",
+    "bytes": 4648
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/fmax.rpt",
+    "sha256": "1ac7e6d639c896baefaee901710957af90a3901ee06a6ed2a6d4ef4cab8b7970",
+    "bytes": 1358
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/unconstrained.rpt",
+    "sha256": "e4ea3f31f95e672dad58f1b6f2c576170ddbf82c4dddc6d68a0ac2a7f1daf46d",
+    "bytes": 864948
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/ALL_hold.rpt",
+    "sha256": "d4bab3bd9a2ac477dad45ddaf62d879eb91f4655c5e859730537141b41f2b347",
+    "bytes": 343268
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/ALL_setup.rpt",
+    "sha256": "525adc8296f1da7da7e2bebf21a43a525a6ec6b8924a071cd11817f52fbdae62",
+    "bytes": 1210969
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/CDC_BOOT_hold.rpt",
+    "sha256": "f86cc7ea958b63f6b609a9bbce5cf2a8c00da55609e51eaaa5565dae9c3a1a53",
+    "bytes": 14948
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/CDC_BOOT_setup.rpt",
+    "sha256": "caf0039971523877e5a410b0970100fff98adea5c3e4a89f9a874f0e988504b5",
+    "bytes": 14954
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/CDC_SW16_hold.rpt",
+    "sha256": "39d90da37dee135f012c3c4a9848e29db47a05bc914857a241d8deb721595c0e",
+    "bytes": 11758
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/CDC_SW16_setup.rpt",
+    "sha256": "9f353b656c389b0f220a1d96c8b027048dba60022dab6e2a1b9641d4bf405247",
+    "bytes": 11798
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/CDC_SW17_hold.rpt",
+    "sha256": "c5163517b111f751628c30796c4e5f7b3893f151e8891f56fcfa70ab478b55a6",
+    "bytes": 11318
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/CDC_SW17_setup.rpt",
+    "sha256": "c0c38b747b7ac689ec5df131026bf054cd05d4774602b9e00fc9deaca537668b",
+    "bytes": 11358
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/CDC_SWAP_hold.rpt",
+    "sha256": "598633cc0b6618adca724e20b9efbfa583d0a739b3c4115afda855f5f8a65f35",
+    "bytes": 17728
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/CDC_SWAP_setup.rpt",
+    "sha256": "2bcc41c3f2350f82c0f1671356a9cb759dea67d40bb3ce2096e721d09ca23dd4",
+    "bytes": 17768
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/INTERNAL_MEM_hold.rpt",
+    "sha256": "6d71d2463acf4eb13c702eb54820af5fba1ededb0fc2158506e00baccf79a66f",
+    "bytes": 359028
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/INTERNAL_MEM_setup.rpt",
+    "sha256": "48dac2e7a386cc05f5f142498777f0badc7c7e62cd45d2bb38a146b281ef44e8",
+    "bytes": 424013
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/RESET_ALL_recovery.rpt",
+    "sha256": "653fc646f62b63be180fe9aa9bc17266a92fe90d50e72ab73417cf11f9750bc2",
+    "bytes": 404177
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/RESET_ALL_removal.rpt",
+    "sha256": "b2d6586f2ec56ae47b8292d1c9800cf6c3bc27b74fd722369926dccfeb941e1e",
+    "bytes": 343122
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/RX_DQ_hold.rpt",
+    "sha256": "95487a16b658d01c7961dec06efa34a5d1ddb61901a1ed2af6ace7f2bf9a43ea",
+    "bytes": 189767
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/RX_DQ_setup.rpt",
+    "sha256": "4bb3a0a2a7c1554dffee7c5b2916d3c953de115c43f7cb3451910ab037b38fa3",
+    "bytes": 189934
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/RX_TRANSFER_hold.rpt",
+    "sha256": "bf26b2c1e53683fda53e9caef41a8decb82cb0ca39594b4829b7f66bb3a40c24",
+    "bytes": 205880
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/RX_TRANSFER_setup.rpt",
+    "sha256": "80e337a47e9a7cf5ecb436121b90cba097b25bb32ff0bf4291a58c7c31d8317b",
+    "bytes": 208675
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/SLOW_LOGIC_hold.rpt",
+    "sha256": "bbb5cd3bc97dab7e0240197bcdf2895cfaeb1bdc68e70180931698b3e14d86a9",
+    "bytes": 347391
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/SLOW_LOGIC_setup.rpt",
+    "sha256": "ceb10f5d58cac61adb1f40757da44f546952d022934bc0a0faae339228a998b1",
+    "bytes": 1211279
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/TX_ADDR_hold.rpt",
+    "sha256": "7d65bfcca26f9cc123de87bb8a4a8be63dd526e2e9496f19567d0c487c42c93f",
+    "bytes": 180409
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/TX_ADDR_setup.rpt",
+    "sha256": "c920656021ec3a297f0b1204f214b3a37113c9be26f08cdb79db838f4baa4012",
+    "bytes": 180234
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/TX_CTRL_hold.rpt",
+    "sha256": "149a49aadad187c56c2e8cff83f8d301cdd41a9ba83fa054a51f00d41b439440",
+    "bytes": 150530
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/TX_CTRL_setup.rpt",
+    "sha256": "02803102ced2741505416c3eb1b564861665075f9025dd7bc643bba301948228",
+    "bytes": 150321
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/TX_DQ_hold.rpt",
+    "sha256": "22b918026f233b91b3a13b208104150753436bc79ec1dcc6026766661e6e2508",
+    "bytes": 182515
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/TX_DQ_setup.rpt",
+    "sha256": "719a717f7418eaaed497ba1e6403ea212a80123f9ab5c99746ad3554e4d9e454",
+    "bytes": 180644
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/applied_sdc.rpt",
+    "sha256": "9a9cae20d8d692e55578f3bef70fda0a916deec5cc79e788d9cacde6708df062",
+    "bytes": 122794
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/clock_transfers.rpt",
+    "sha256": "95a9a02df947b6c08c0a8b449a7913dbb4733ff328eb85e77999b6d724031938",
+    "bytes": 8654
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/clocks.rpt",
+    "sha256": "afe8be3fd0fd9a0fac905e62ccbbff24fa96e02a3b7732d99e249cce26b4efc3",
+    "bytes": 4648
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/fmax.rpt",
+    "sha256": "c64781308ea07be8a0766c2696f25b14ea752d0687409ad9e0bb1f04c4e71a0e",
+    "bytes": 1358
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_85/unconstrained.rpt",
+    "sha256": "e4ea3f31f95e672dad58f1b6f2c576170ddbf82c4dddc6d68a0ac2a7f1daf46d",
+    "bytes": 864948
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/STATUS_TCL.txt",
+    "sha256": "1a804d2c6f66c98653e88056f4dd83d7770326f2fb8341e12bf498d1c5c9748d",
+    "bytes": 86
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/caminhos.csv",
+    "sha256": "711b33ce8afa041af5b8a90b48b97e75139054e19353b7ed904945916b8880db",
+    "bytes": 75236
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/PHY_GPU_110MHZ/timing/cdc_second_stage.csv",
+    "sha256": "41f265b1e17ebb0e3df86c803dc6f6d7948069455d16b3aaf6aaa5b64ccbd040",
+    "bytes": 391
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Performance_Profiler_TB.log",
+    "sha256": "6a64e4b8ff5c7441bb7385585d39e82f0a1e4a34d5c9d3ac692f3d655f739f13",
+    "bytes": 1155
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Performance_Profiler_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Projection_Fast_TB.log",
+    "sha256": "b7f3d25f72ceedbdc12ce29e37ba87c78be3164ec738edb8dae91e4b7b67ce44",
+    "bytes": 1249
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Projection_Fast_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/QUARTUS_STATUS.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Raster_Pipeline_TB.log",
+    "sha256": "5207879335a65b6d94b5287b409510dda91e290109d6e70033dfb99edbf03cb0",
+    "bytes": 296093
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Raster_Pipeline_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/SIM_ANIMATION_ONLY_STATUS.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/SIM_STATUS.txt",
+    "sha256": "1cc9b5f40641d9570b6fbf96e9660fee7863f7a4964199d1f335f6939579713a",
+    "bytes": 7
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/SSRAM_Burst_TB.log",
+    "sha256": "cf6dca1cfe1d9518cb7d75b5920638d4e591105e89ed38efd1d0ec591a89bf28",
+    "bytes": 1463
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/SSRAM_Burst_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Scene_Axis_TB.log",
+    "sha256": "d5164922fade5434aa4f34352e7b759e7f3a40b7d4ab15d8f09b992fd71b5261",
+    "bytes": 1707
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Scene_Axis_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Scene_Controls_TB.log",
+    "sha256": "f837d2d9ae5a7fe4aef9c58d882fa68c0dc50294572f268a837232420cc5e6a9",
+    "bytes": 1630
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Scene_Controls_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Scene_Max_Faces_TB.log",
+    "sha256": "1abc5166770b789fcb749335016cee40c5084d5443e3a34decdeb4e03c947e00",
+    "bytes": 1537
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Scene_Max_Faces_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Scene_Model_Selection_TB.log",
+    "sha256": "02e889e017958cd0cb74e371b626cf7c03fd336eebad99c1267841297ab5de5e",
+    "bytes": 1580
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Scene_Model_Selection_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Scene_Stall_TB.log",
+    "sha256": "f0294ae489582292bc408a6695c7d44fdbad2dbc6f920733004d93aed0628296",
+    "bytes": 1499
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Scene_Stall_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Scene_Z_TB.log",
+    "sha256": "c77d422a149fa8f1ccc0b155f04932e94db7c13614397aeccc5da60a550dfa54",
+    "bytes": 1657
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Scene_Z_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/TIMING_STATUS.txt",
+    "sha256": "cf52f04bb0df224e52d9c9d629f35851ac82eeb94661c0993788f21542fda478",
+    "bytes": 59
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Texture_Cache_TB.log",
+    "sha256": "cc143e8154aae0c031471072f2658b7ab1390aa00547fb9e576f82737d020454",
+    "bytes": 20924
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Texture_Cache_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Triangle_Scheduler_TB.log",
+    "sha256": "28e83bf0b6a556456ab744e898112d760f2a3b9a7b40854ec2107b14a7918b88",
+    "bytes": 1142
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/Triangle_Scheduler_TB_status.txt",
+    "sha256": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "bytes": 6
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/benchmark_audit.json",
+    "sha256": "78175f9aa92d1ce34aa318fd2c7163d6438d30a28b64f2fee8743efd8bca1875",
+    "bytes": 2364
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/benchmark_audit.log",
+    "sha256": "2433cf837bc0e444cee4c960150e7485d36ff041d1c90778d591ab9be217bc61",
+    "bytes": 2388
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_Adaptive_Raster_TB.log",
+    "sha256": "b54aa30fc0bd4d362219211e9f71defa80e52858b4737436fb204cf04b5bf5c4",
+    "bytes": 564
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_Animation_TB.log",
+    "sha256": "63fd3bf69be5dc7d12f0e5ab07cd0ffdbfcd5a86e549aeffc975c8b5fdafed40",
+    "bytes": 578
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_Asset_Address_Map_TB.log",
+    "sha256": "d3f1c9d0cb09d95def6af60e7684aa95733608b8606af2a04d2411ef550e6733",
+    "bytes": 425
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_Asset_Bootloader_TB.log",
+    "sha256": "13396e16af26b6108c6041d3ea52b0d8fc56356fe9ab65a099872f9d945fdb26",
+    "bytes": 461
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_Attribute_Overlap_TB.log",
+    "sha256": "cd5462178a2568b3863de4ebffbb2a67be78784ba59fa7ebda90cc95a3c72e95",
+    "bytes": 531
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_Attribute_Step_Divider_TB.log",
+    "sha256": "9225e2ecafd7f5f567464bd3479e8e679e0793dcc30c433bcb6554e95592fd05",
+    "bytes": 440
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_Benchmark_Boot_CDC_TB.log",
+    "sha256": "5a51fd971c7d7d7b62a57b470a8c220244fca4c6cfd51d673a16823be17dff94",
+    "bytes": 1735
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_Benchmark_DMA_Stream_TB.log",
+    "sha256": "13fd228c98059b265cbe82dc0cb7f05834677c350ec77b7982f6533c78f42e0a",
+    "bytes": 664
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_Benchmark_Scene_TB.log",
+    "sha256": "86999ff247696de031a4aebc1be8cc7783dd7138326b3475375b67455b9f66a9",
+    "bytes": 420
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_Boot_CDC_TB.log",
+    "sha256": "9a2d1e2001d910679a919284276a08db7d7a49adb292ef0f5d6f0df5129c3033",
+    "bytes": 1637
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_Boot_Engine_Gate_TB.log",
+    "sha256": "952534cb872c424763f5d2b67ac84b7b095bd0f881f22aa10d10e9e7ebb78c50",
+    "bytes": 1520
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_Button_ShortLong_TB.log",
+    "sha256": "e0fbe9bca90be90404e8bb8875c634fc350c09dd177138add1484e5d3f27780e",
+    "bytes": 462
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_Framebuffer_16Lane_TB.log",
+    "sha256": "807692093417f4dc59557874f2032368f9216dfca4f2f511d609c5d41cd35503",
+    "bytes": 516
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_Framebuffer_Fence_TB.log",
+    "sha256": "85cc581a93ca4aa790a7d03019576be605361f4cae6b56a65a8e410ddc9a6de3",
+    "bytes": 3714
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_GPU_16Lane_TB.log",
+    "sha256": "10e385bcff62b7ec081c99254e61370fdaf15e50499f35ffb453458363f903e0",
+    "bytes": 308149
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_GPU_8Lane_TB.log",
+    "sha256": "c2b47d3aad438f7e0873668a75163d9620e839c89d8413b4f7e56649f287f5fc",
+    "bytes": 11699
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_GPU_Triangle_Pipeline_TB.log",
+    "sha256": "682e844564f84499f170ac10d5b11321f557d02f261bdffbee547645477175eb",
+    "bytes": 253253
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_Geometry_Model_Switch_TB.log",
+    "sha256": "11c0d2f8918fef1dcd8faa4547fafacc42fd1f3ae0d31582e9eba34beb7819f2",
+    "bytes": 520
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_Geometry_Prefetch_TB.log",
+    "sha256": "e2d67a0d8e8139deb5f99305a9b5c676ff00534a5ef2ea95e1ff72085cde12b1",
+    "bytes": 583
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_Geometry_Streaming_TB.log",
+    "sha256": "feaf9425086e4a97bff70c02200387ae89e9d019571bf387ceeac9470fb1ea36",
+    "bytes": 580
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_High_Frequency_TB.log",
+    "sha256": "5cdffe6f5c7b9c9dc4073f29d801f860ca343c2fb36f4bb43f64eb800c82b605",
+    "bytes": 550
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_Memory_Request_CDC_TB.log",
+    "sha256": "a5fb00edd82d561c669662c36a66856fb1ac06b950c55d7944aa7482b7515173",
+    "bytes": 984
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_Model_DMA_Bridge_TB.log",
+    "sha256": "acecf4fc2af218ab248196a4f44222332da6c53d0dc454a88d7beae7b84e5339",
+    "bytes": 1117
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_Model_Light_Direction_TB.log",
+    "sha256": "e2e91dbe0359a6e2124d44c479bfb99007428ad8e8c17e115d7667746d434ecb",
+    "bytes": 437
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_Model_Light_Fill_TB.log",
+    "sha256": "d35d1374ed412f66ea39317bdbd4a2834d2ca511f07d65cc2fc991ab1017b547",
+    "bytes": 496
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_Model_Read_Arbiter_TB.log",
+    "sha256": "3b512f5abe31f699511ccef80f765d248715a0e0b3b4a2e4fa0931129a70bb1e",
+    "bytes": 432
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_PHY_Assets_TB.log",
+    "sha256": "bb84bde3a8da099aeeb3086818506ba31de9d6ecaf6d8ff6cca9d8a58807b6e7",
+    "bytes": 2290
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_PHY_Boot_Full_TB.log",
+    "sha256": "61ce88c2104172f93b66e23bf24976e1fcd0a9168ab13c8ad59e34256af38aea",
+    "bytes": 2008
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_PHY_Boot_Short_TB.log",
+    "sha256": "a9865cabefbab9155e4ece749b09d87397e2fc589f96568fa5586e186140a5b4",
+    "bytes": 2012
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_PHY_Framebuffer_TB.log",
+    "sha256": "066319724079a8cf7f5223cc11f25e30f1068726ba00e31c88706b971daca0c2",
+    "bytes": 1454
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_Performance_Profiler_TB.log",
+    "sha256": "7a33e7bda809886560a0516d6791f820448662ede78a3c20d323b630ca924e91",
+    "bytes": 498
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_Projection_Fast_TB.log",
+    "sha256": "731078363dc18bb22ec9e2cbdf6003a6400deefd778addd242a4d775e4f98650",
+    "bytes": 626
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_Raster_Pipeline_TB.log",
+    "sha256": "14a5deff43d2ebc954bcccaefd525e113e3255dee9a053ad288f2568a8c1132c",
+    "bytes": 263652
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_SSRAM_Burst_TB.log",
+    "sha256": "cf458d9123c6597385a6f225a20555ae3d8f0ff2ae4547d82a5007a7bb9a7588",
+    "bytes": 530
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_Scene_Axis_TB.log",
+    "sha256": "7a93a1175b6239a2232c2e246fc3a49925afa3227efa426e313900deb2b58c4d",
+    "bytes": 1117
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_Scene_Controls_TB.log",
+    "sha256": "2d7ac33ea5f2e28f12291146e10ff272017e2fde08a3b049f83b845ba826fa8c",
+    "bytes": 1003
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_Scene_Max_Faces_TB.log",
+    "sha256": "68d368c833208df9815947eaaf9b8b41c0f1418e76870aeb4615784c964922a5",
+    "bytes": 933
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_Scene_Model_Selection_TB.log",
+    "sha256": "09871f599160cea947af3f949606139cbcee0d5d5f2cd5b2599a0968f40b7e7f",
+    "bytes": 963
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_Scene_Stall_TB.log",
+    "sha256": "1dde18d88f67321e02c2426436a9c4aeeed12e1499c1f98d3cb0cfe2924f95e3",
+    "bytes": 913
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_Scene_Z_TB.log",
+    "sha256": "ae49ea31981580e4acc19b75b1b9a1eda360c18d67f06edf48c9dae45ad81e9d",
+    "bytes": 1061
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_Texture_Cache_TB.log",
+    "sha256": "ea5740f75dcefa287bd63076f727f7168ff355f58e811849c8ef62bd51b65fc0",
+    "bytes": 17304
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/elab_Triangle_Scheduler_TB.log",
+    "sha256": "1d6751eb79a5b9536f9145bf785b5e5072ab6ad0ac3393a15fce472262399f61",
+    "bytes": 470
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/preparar_flash.log",
+    "sha256": "5d5a41de5e7ad0d141374c637bc9edafd9ff179827137875e8efcfec26a4282b",
+    "bytes": 56
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/quartus_runner_stdout.txt",
+    "sha256": "6b5f41534c659e7b3b954cb02860f9810f3687c8e0711d01c7dd1d5b67c1afb5",
+    "bytes": 136
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/sim_compile.log",
+    "sha256": "35f0603bef3069ed587ef3219b79c4b3634108c7796b727b04003a76e5acde3e",
+    "bytes": 3212
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/sim_profile_SIM_ANIMATION_ONLY_STATUS.txt.json",
+    "sha256": "3bf9f3b178b9b03120376fe34a826e9431c35a82f295cbc82142d6b2454d3d38",
+    "bytes": 1488
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/sim_profile_SIM_STATUS.txt.json",
+    "sha256": "487302701a4a9236f4a7630397c04eb750ac65a90ed8fc83da97a88a4c9547fe",
+    "bytes": 1479
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/sim_runner_stdout.txt",
+    "sha256": "e9ce363177a3f90460fd47fb1a86eaf47140e6b5310275f04ea7df8838675a4c",
+    "bytes": 712
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/sim_worker_timings.json",
+    "sha256": "1cf74399a042670845ab19d8d5a3b069b5f391955fccd4590e9493d322874867",
+    "bytes": 3684
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/structure_audit.json",
+    "sha256": "1e612e1a56f174e8776c4e7527f275a33ad7b3b2753ef9cd862fbcf8e1f69adc",
+    "bytes": 748
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/structure_audit.log",
+    "sha256": "80fe94444edaa5a1b11702ad263c0e1537d75093a97147e0081b477c85dfcf92",
+    "bytes": 764
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/v517_seed.json",
+    "sha256": "211df2c11b5d6ef9fa4cd23d7fb138fd4c22b77663f8597256597bf6919ae14b",
+    "bytes": 222
+  },
+  {
+    "path": "architecture/gpu/source/RESULTADOS/vlib.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "architecture/gpu/source/_GPU.qpf",
+    "sha256": "6eaa1c8253609a0535e2d746d09637220274b15ad699bae4302216514b98e120",
+    "bytes": 51
+  },
+  {
+    "path": "architecture/gpu/source/_GPU.qsf",
+    "sha256": "9a57dcd8e12b51bcf71b7c1531b079f08b6ec3a9e6cac254bb2a3a487b7daeb4",
+    "bytes": 39411
+  },
+  {
+    "path": "architecture/gpu/source/assets/GPU_ASSETS_FLASH_0x100000.bin",
+    "sha256": "5a17aa242facc82357b4594dbe8536d46b0f5d6c445ea568d8a18a73b446386b",
+    "bytes": 3073128
+  },
+  {
+    "path": "architecture/gpu/source/assets/GPU_BENCHMARK_FLASH_0x400000.bin",
+    "sha256": "dad9e36af19be82343834c23662d2f6e24f8f571b39ab24157d66a222b9f3d94",
+    "bytes": 2984560
+  },
+  {
+    "path": "architecture/gpu/source/assets/GPU_DUAL_ASSETS_FLASH_0x100000.bin",
+    "sha256": "1cf0d08afa88d9db243d530860622a56accb93b792262c44b70cf3956954ced2",
+    "bytes": 6130288
+  },
+  {
+    "path": "architecture/gpu/source/assets/manifesto_assets.json",
+    "sha256": "cadfe20058c6f2d60af0fed113125728981c5f53246f428e7aa65c0f4087542d",
+    "bytes": 41875
+  },
+  {
+    "path": "architecture/gpu/source/assets/manifesto_benchmark.json",
+    "sha256": "99ff2fbd3fb28d9cf79de6cd96184939eef669668f47c021d7352bb74f7ab07c",
+    "bytes": 13337
+  },
+  {
+    "path": "architecture/gpu/source/benchmark/GPU_Benchmark_Mode_V1_Python.zip",
+    "sha256": "11e73e53ec31075fb75b34193a0c25511f1ffff354fa16f7db2e51e25b4bc0b6",
+    "bytes": 13150647
+  },
+  {
+    "path": "architecture/gpu/source/constraints/GPU.sdc",
+    "sha256": "5fb880f54be4ae0173c776e6928d0b6e550b874bae0c81605c1603362e15ba74",
+    "bytes": 6146
+  },
+  {
+    "path": "architecture/gpu/source/docs/ALTERACOES_V516.txt",
+    "sha256": "b883d6abba4a923b8935f87dd9ca2db15d3bd6412effa8e891c433bd426b236f",
+    "bytes": 1511
+  },
+  {
+    "path": "architecture/gpu/source/docs/ALTERACOES_V517.md",
+    "sha256": "d39679a33e6bce59114c15e2258463a0c1565f5dc986982f098b71682a3e2539",
+    "bytes": 3922
+  },
+  {
+    "path": "architecture/gpu/source/docs/architecture_manifest.json",
+    "sha256": "f3474638db32f2543ef4f504a86d61c4d105699843bc12f517950b9866e4cd43",
+    "bytes": 9210
+  },
+  {
+    "path": "architecture/gpu/source/docs/baseline_rtl_sha256.json",
+    "sha256": "be871b2bee926ebf8ed471ac1d79993da3839d778b08cc73cb7fb7a6fa3b18aa",
+    "bytes": 7316
+  },
+  {
+    "path": "architecture/gpu/source/docs/congelamento/INSTRUCOES_GRAVACAO_HISTORICO.txt",
+    "sha256": "666084dabce7667bc207cb63c82594dce4ed27c14f61e284ab8081ac78779938",
+    "bytes": 1765
+  },
+  {
+    "path": "architecture/gpu/source/docs/congelamento/RELATORIO_CONGELAMENTO.txt",
+    "sha256": "15013542112a32aa08e06a670de00f9e7f4215bd912b2c023964784647e42367",
+    "bytes": 4641
+  },
+  {
+    "path": "architecture/gpu/source/docs/congelamento/SHA256SUMS_HISTORICO.txt",
+    "sha256": "9d04dc5829a52f56f6cf55b9a45e1b496c3ea92bec199b6770684348076b3f2f",
+    "bytes": 24837
+  },
+  {
+    "path": "architecture/gpu/source/docs/congelamento/arquivos_removidos.json",
+    "sha256": "aa3448c08c034004833623316967a6fb46e46e6140152c5941c889a9da87c916",
+    "bytes": 9676
+  },
+  {
+    "path": "architecture/gpu/source/docs/congelamento/assets_audit.json",
+    "sha256": "3e1bb03864c2d33bf79556931ba7fbfe80bca35795ddc51ae770be02c8d76e58",
+    "bytes": 438
+  },
+  {
+    "path": "architecture/gpu/source/docs/congelamento/audit_assets.log",
+    "sha256": "ffa26dedae1fdb8ff32ef555a7267b1049fb012de1e09dce426485c59b0020e5",
+    "bytes": 457
+  },
+  {
+    "path": "architecture/gpu/source/docs/congelamento/audit_benchmark.log",
+    "sha256": "7e505ec50c710ff3496e3761cb54d2bb711e41f58cfa9556a954a3fb2c0ec952",
+    "bytes": 2289
+  },
+  {
+    "path": "architecture/gpu/source/docs/congelamento/audit_structure.log",
+    "sha256": "d538da5499e83d95a633c84e154bfb1f1697269997455e61faddd361d9264b53",
+    "bytes": 743
+  },
+  {
+    "path": "architecture/gpu/source/docs/congelamento/benchmark_audit.json",
+    "sha256": "8a8fe2cbe45958cc8d4d7f9b9ba2235a627be896e82bd17f9883181fd2b2c850",
+    "bytes": 2266
+  },
+  {
+    "path": "architecture/gpu/source/docs/congelamento/build_benchmark_assets.log",
+    "sha256": "70c7b5a8f884c1389d7bdde2a3c1d8b701664533d914f481a4411d4cd0049dcf",
+    "bytes": 193
+  },
+  {
+    "path": "architecture/gpu/source/docs/congelamento/divergencias_manifesto_historico.json",
+    "sha256": "21bf66c17868310c7114949d6aa043d235b7cbfd8342c67e5188c2f29e0d2f8a",
+    "bytes": 8315
+  },
+  {
+    "path": "architecture/gpu/source/docs/congelamento/resumo_testbenches.json",
+    "sha256": "ea44c2cddd5fe612965a391231f8e3ae37dee69e8e4610abba67781b23129893",
+    "bytes": 1955
+  },
+  {
+    "path": "architecture/gpu/source/docs/congelamento/structure_audit.json",
+    "sha256": "e2036f03a252137d5195a3a629a350abbc0e3b9daf2feb5da452ea35538c65a8",
+    "bytes": 728
+  },
+  {
+    "path": "architecture/gpu/source/docs/validacao_offline_BASELINE_V516/adaptive_raster_offline.json",
+    "sha256": "46a63ad8750da43004f3279938b2cbfee2456c1881ea439038e15de9e846b356",
+    "bytes": 243
+  },
+  {
+    "path": "architecture/gpu/source/docs/validacao_offline_BASELINE_V516/assets_audit.json",
+    "sha256": "3e1bb03864c2d33bf79556931ba7fbfe80bca35795ddc51ae770be02c8d76e58",
+    "bytes": 438
+  },
+  {
+    "path": "architecture/gpu/source/docs/validacao_offline_BASELINE_V516/audit_adaptive_raster.log",
+    "sha256": "089e44c0eaac306a696b873ea7529a0393d38272f617a73711d9596520c25d22",
+    "bytes": 279
+  },
+  {
+    "path": "architecture/gpu/source/docs/validacao_offline_BASELINE_V516/audit_arithmetic.log",
+    "sha256": "023f39e6679e83c61f0497a99d19979c578f460e60e92ff0765ec04f380dbda4",
+    "bytes": 102
+  },
+  {
+    "path": "architecture/gpu/source/docs/validacao_offline_BASELINE_V516/audit_assets.log",
+    "sha256": "ffa26dedae1fdb8ff32ef555a7267b1049fb012de1e09dce426485c59b0020e5",
+    "bytes": 457
+  },
+  {
+    "path": "architecture/gpu/source/docs/validacao_offline_BASELINE_V516/audit_controls.log",
+    "sha256": "e291f0a1f4275c9a7e68b140add3b7591c624438328e4a859016e605b2294f90",
+    "bytes": 999
+  },
+  {
+    "path": "architecture/gpu/source/docs/validacao_offline_BASELINE_V516/audit_fast_attribute.log",
+    "sha256": "286aeec44a23968ebe494f88033f0e469ad8e462e44672ac064fc6d4746bafde",
+    "bytes": 521
+  },
+  {
+    "path": "architecture/gpu/source/docs/validacao_offline_BASELINE_V516/audit_high_frequency.log",
+    "sha256": "cfd6e18742cdfa6fe675b83de063eedca8af806e0d6716a4b6343c94f73ce6a4",
+    "bytes": 366
+  },
+  {
+    "path": "architecture/gpu/source/docs/validacao_offline_BASELINE_V516/audit_lane16.log",
+    "sha256": "d96189a8c75f514e87076abbc17aaf4824304e597259b0423aa209be264c9c2a",
+    "bytes": 327
+  },
+  {
+    "path": "architecture/gpu/source/docs/validacao_offline_BASELINE_V516/audit_native_burst.log",
+    "sha256": "11683fbfec099184ff9d919aba6c1540247540d1689bcd8fe8e5b757ce54ddd4",
+    "bytes": 283
+  },
+  {
+    "path": "architecture/gpu/source/docs/validacao_offline_BASELINE_V516/audit_structure.log",
+    "sha256": "f19d39dfbf134fcb02c36a7d44227d3dd8f36f2c1ad89eb5246b4ddbbe5d8f53",
+    "bytes": 424
+  },
+  {
+    "path": "architecture/gpu/source/docs/validacao_offline_BASELINE_V516/audit_timing_optimization.log",
+    "sha256": "e73d2d2da5f0593d4f396761c5ab887f029f8100aa6aa283df01e3537f471334",
+    "bytes": 350
+  },
+  {
+    "path": "architecture/gpu/source/docs/validacao_offline_BASELINE_V516/audit_triangle_pipeline.log",
+    "sha256": "40fed2bdc6058b377fb95b8c41cf0d77f2ff7904153d515fcfd7404f6efdb0d8",
+    "bytes": 555
+  },
+  {
+    "path": "architecture/gpu/source/docs/validacao_offline_BASELINE_V516/audit_z_pipeline.log",
+    "sha256": "588cd78bb51cfe7dd1caa84ea52ad66b5313d0657c231b0dc971bdfca56842ca",
+    "bytes": 280
+  },
+  {
+    "path": "architecture/gpu/source/docs/validacao_offline_BASELINE_V516/controls_audit.json",
+    "sha256": "bcbc126b285ec3857bba7f4c242a52a705e2499c33f88b24d61c725b37e3eba2",
+    "bytes": 520
+  },
+  {
+    "path": "architecture/gpu/source/docs/validacao_offline_BASELINE_V516/fast_attribute_offline.json",
+    "sha256": "48377483adb9282e16152101502241420d4c8dc33e606643a46866069ba2dc9d",
+    "bytes": 486
+  },
+  {
+    "path": "architecture/gpu/source/docs/validacao_offline_BASELINE_V516/high_frequency_offline.json",
+    "sha256": "c5b30d814c715bd24b796f6a9a7387120614164498e588121637897e67343920",
+    "bytes": 338
+  },
+  {
+    "path": "architecture/gpu/source/docs/validacao_offline_BASELINE_V516/lane16_offline.json",
+    "sha256": "599e91cdc80b3583840d0108a9482c10f1e1a298511383b11081eaef7dfaa043",
+    "bytes": 279
+  },
+  {
+    "path": "architecture/gpu/source/docs/validacao_offline_BASELINE_V516/native_burst_offline.json",
+    "sha256": "11683fbfec099184ff9d919aba6c1540247540d1689bcd8fe8e5b757ce54ddd4",
+    "bytes": 283
+  },
+  {
+    "path": "architecture/gpu/source/docs/validacao_offline_BASELINE_V516/structure_audit.json",
+    "sha256": "1f073ec1aa4c32679a2e34f4cb05544d22dbe4bd9c74877475a8a4c06393c5ee",
+    "bytes": 409
+  },
+  {
+    "path": "architecture/gpu/source/docs/validacao_offline_BASELINE_V516/timing_optimization_offline.json",
+    "sha256": "571da57cc6b796d722a3970d3aac6bec79ee20e3a44fd2c7dd6aaa2146a71e97",
+    "bytes": 310
+  },
+  {
+    "path": "architecture/gpu/source/docs/validacao_offline_BASELINE_V516/triangle_pipeline_offline.json",
+    "sha256": "0389e39abf879f9dacfad18db9fe6c929b2acbc56270e9d0ca0dc070d73ab8ad",
+    "bytes": 505
+  },
+  {
+    "path": "architecture/gpu/source/docs/validacao_offline_BASELINE_V516/v516_io_packing.csv",
+    "sha256": "89db89260373fbfa5109ae34b8a5754a72ae6517980c085a2d22134ba094d4e9",
+    "bytes": 3992
+  },
+  {
+    "path": "architecture/gpu/source/docs/validacao_offline_BASELINE_V516/v516_lane16_fit.json",
+    "sha256": "fb9f3beaf63c5884bcf83a3c839dc25ec0a28fe784d197bf42c9363f40c07d72",
+    "bytes": 75302
+  },
+  {
+    "path": "architecture/gpu/source/docs/validacao_offline_BASELINE_V516/validacao_original_patch.json",
+    "sha256": "3b6e114e9d23c8e2db04a31698574f0969d8d06f29b325f16e56bfbb8a9e4103",
+    "bytes": 1295
+  },
+  {
+    "path": "architecture/gpu/source/docs/validacao_offline_BASELINE_V516/z_pipeline_offline.json",
+    "sha256": "588cd78bb51cfe7dd1caa84ea52ad66b5313d0657c231b0dc971bdfca56842ca",
+    "bytes": 280
+  },
+  {
+    "path": "architecture/gpu/source/requirements.txt",
+    "sha256": "a83a2a4ed7ab2e022b9b8a83cfa2b8cf52cc243006c597e8b96f90a8365590ac",
+    "bytes": 12
+  },
+  {
+    "path": "architecture/gpu/source/rtl/assets/animation/Animation_Face_Adapter.v",
+    "sha256": "aa408137a4e3e91349cc4c3944a9f866a51fef71984a0dae4834bb77c85f6a7a",
+    "bytes": 5275
+  },
+  {
+    "path": "architecture/gpu/source/rtl/assets/animation/Animation_Timer.v",
+    "sha256": "7efd658ae42a0286c49dbc4a5ef29e2838e55e83edc8a132dd24807f030774d2",
+    "bytes": 1304
+  },
+  {
+    "path": "architecture/gpu/source/rtl/assets/animation/Animation_Track_Address.v",
+    "sha256": "f1836071a024b461c2b1ae2270434b916b1c22834b3d13fc7c23ddff6fe741f8",
+    "bytes": 20431
+  },
+  {
+    "path": "architecture/gpu/source/rtl/assets/boot/Asset_Address_Map.v",
+    "sha256": "be6d08a98f2b0082c68f4efbf68b5986dc66f32048c0d6086abb663202fb9ebc",
+    "bytes": 790
+  },
+  {
+    "path": "architecture/gpu/source/rtl/assets/boot/Asset_Bootloader.v",
+    "sha256": "783daa3eda731574eababadcdb9850583e198d6965b17d94623ff0270c0f27bc",
+    "bytes": 9540
+  },
+  {
+    "path": "architecture/gpu/source/rtl/assets/boot/Asset_System.v",
+    "sha256": "694183ed986f18ba60977cbc24927a8222f869f52b7f95ef896bd9bbcab1564a",
+    "bytes": 12521
+  },
+  {
+    "path": "architecture/gpu/source/rtl/assets/boot/Flash_Controller.v",
+    "sha256": "4c45e03aa43c2c9bd36f2300bec9192328b8546b5fce59b29c4e74dd5d34a475",
+    "bytes": 3886
+  },
+  {
+    "path": "architecture/gpu/source/rtl/assets/boot/Model_Catalog.v",
+    "sha256": "8f6904e93cbc20439a016dc5f8f47cf3f56bf2bb46a3523c1dd03d0e312e026d",
+    "bytes": 694
+  },
+  {
+    "path": "architecture/gpu/source/rtl/assets/boot/Model_DMA.v",
+    "sha256": "4a2866e88e639b1ad9269fb90ab1070f4a9202ba19d4dd5bc4c6bf4c34950029",
+    "bytes": 7594
+  },
+  {
+    "path": "architecture/gpu/source/rtl/assets/boot/Model_Manager.v",
+    "sha256": "4de19d6475299924bc0c18d7bebfbdf6313f52b772d78599953f68dcffd4e336",
+    "bytes": 2829
+  },
+  {
+    "path": "architecture/gpu/source/rtl/assets/stream/Geometry_SSRAM_Stream.v",
+    "sha256": "7c91a55a8dfd83a2649e5a0c70857018ecc2db211956b9b1895cb9753f393c39",
+    "bytes": 16083
+  },
+  {
+    "path": "architecture/gpu/source/rtl/assets/stream/Geometry_Word_Decoder.v",
+    "sha256": "ad6f219381a5121114a2556f0ba305682aeca5b0548441d46712f9e39cc70794",
+    "bytes": 2010
+  },
+  {
+    "path": "architecture/gpu/source/rtl/assets/stream/Memory_Request_CDC.v",
+    "sha256": "af323b129fb1c343d7aa17245baf5e8d837dd5413068aed41c5d1d67ebb156ca",
+    "bytes": 2094
+  },
+  {
+    "path": "architecture/gpu/source/rtl/assets/stream/Model_Read_Arbiter_GPU.v",
+    "sha256": "d5582a0487ebd49d46732ad34643b63f801a271971dbfb24da84b3feb7fb24f4",
+    "bytes": 2191
+  },
+  {
+    "path": "architecture/gpu/source/rtl/assets/stream/Model_Read_Bridge.v",
+    "sha256": "6fcb65bf2775914146a0195622256ac1fed4c43e79e76c3cba9dadb43576bb02",
+    "bytes": 1245
+  },
+  {
+    "path": "architecture/gpu/source/rtl/common/arithmetic/div_q_fixed_parallel.v",
+    "sha256": "4504b10cd362a47cf97632b896f405ebc00ee1786540a9ff342080ab6df7c95a",
+    "bytes": 5269
+  },
+  {
+    "path": "architecture/gpu/source/rtl/common/arithmetic/fixed_point_division.v",
+    "sha256": "c8e3fe20db82b52f595b8f3cc7e737c8272795fe1310dc13e428cdead4dc77c1",
+    "bytes": 2169
+  },
+  {
+    "path": "architecture/gpu/source/rtl/common/arithmetic/fixed_point_product.v",
+    "sha256": "56c117de98a8edfff2c2a8e215dbb8e1bf660d8a4039714cf02c183ea3ea30dd",
+    "bytes": 1703
+  },
+  {
+    "path": "architecture/gpu/source/rtl/common/arithmetic/mul_full_parallel.v",
+    "sha256": "2977fad7c361fb8d4f042def34711aad19393f3ead12ae86914567dffb2dc03a",
+    "bytes": 2426
+  },
+  {
+    "path": "architecture/gpu/source/rtl/common/arithmetic/mul_q_fixed_parallel.v",
+    "sha256": "165d4c4800627f058f23b66865a85e192fbe1821f1c568f78a3ecf5c5ebbd806",
+    "bytes": 1054
+  },
+  {
+    "path": "architecture/gpu/source/rtl/common/cdc/Async_FIFO.v",
+    "sha256": "436485f536d0b6d20878329ad4ed877af395ccaa9eca7b8338b03549f1f24979",
+    "bytes": 3919
+  },
+  {
+    "path": "architecture/gpu/source/rtl/graphics/core/GPU.v",
+    "sha256": "260ff26e160fd884514e13fc3cb5ba0f5a7f4d3ca18d1976a9455c39e6ab2aa3",
+    "bytes": 29958
+  },
+  {
+    "path": "architecture/gpu/source/rtl/graphics/core/GPU_Command_Controller.v",
+    "sha256": "4347dfac8953020f8c39076fbf24e5b845e1a36fd7b615d81ec31626add5f30f",
+    "bytes": 7241
+  },
+  {
+    "path": "architecture/gpu/source/rtl/graphics/core/GPU_Stage_Registers.v",
+    "sha256": "8bb01610bd581705497642c34d1dc1644e2cd8e0ff2cd019c31c77c812d715f8",
+    "bytes": 13668
+  },
+  {
+    "path": "architecture/gpu/source/rtl/graphics/core/GPU_Triangle_Area.v",
+    "sha256": "aae44365dc64d25dae86d91361435df16d665df0d147609d2a11b83b1c093cfc",
+    "bytes": 446
+  },
+  {
+    "path": "architecture/gpu/source/rtl/graphics/depth/Z_Buffer_BRAM.v",
+    "sha256": "238d49950453315242ccac76ae33e101b7c38fb4ab9b96347ec288f0ec72f1d1",
+    "bytes": 7858
+  },
+  {
+    "path": "architecture/gpu/source/rtl/graphics/depth/Z_Buffer_Banked.v",
+    "sha256": "bb4974113f0ac3a90d38a2ddf753403c41a81ba1ce2ba9b3beb80a3d5e28decb",
+    "bytes": 1643
+  },
+  {
+    "path": "architecture/gpu/source/rtl/graphics/pixel/Pixel_Shader_Pipeline.v",
+    "sha256": "77884c7bd622b275e80af3f14ce27b980d0c2195f1ada7d1fc21d1bca977c136",
+    "bytes": 3416
+  },
+  {
+    "path": "architecture/gpu/source/rtl/graphics/pixel/Texture_Cache.v",
+    "sha256": "af5340d58443c9f6e189189f3f5e55941436ad35eac68b1867b77dc121eeaddf",
+    "bytes": 4152
+  },
+  {
+    "path": "architecture/gpu/source/rtl/graphics/raster/Attribute_Step_Divider.v",
+    "sha256": "efbb5448b655ee81b7448ee16cc7ef2d5457be648a0709f60b7cb31b695b4e08",
+    "bytes": 7655
+  },
+  {
+    "path": "architecture/gpu/source/rtl/graphics/raster/Incremental_Interpolator_Pipeline.v",
+    "sha256": "473ced1026cceb81f53d7cc570174112714e122782d4a301d8dcbb218550a220",
+    "bytes": 26120
+  },
+  {
+    "path": "architecture/gpu/source/rtl/graphics/raster/Raster_Pipeline.v",
+    "sha256": "a3153217902f33ef338f4c340700b89d542622ca17213584294550512f8dbb60",
+    "bytes": 16074
+  },
+  {
+    "path": "architecture/gpu/source/rtl/graphics/raster/Triangle_Attribute_Setup.v",
+    "sha256": "dfa1a4ff4b53c5c81997c23d29e7ba45dcb749424717612f9f658265174c2b92",
+    "bytes": 5875
+  },
+  {
+    "path": "architecture/gpu/source/rtl/graphics/triangle/Face_Lighting.v",
+    "sha256": "485cfaa5e114e03cc44166ea326cf65feb4842634de484db4e37b914f379c424",
+    "bytes": 4634
+  },
+  {
+    "path": "architecture/gpu/source/rtl/graphics/triangle/Model_Light_Fill.v",
+    "sha256": "db09d612d4038b19276c2e6ec1d9a55c59332cdd80a8b9370abcf659be0b9893",
+    "bytes": 829
+  },
+  {
+    "path": "architecture/gpu/source/rtl/graphics/triangle/Triangle_Setup.v",
+    "sha256": "e586079bc656cf36911cac9244725e660146d55e9de310b874070696acc65f16",
+    "bytes": 21003
+  },
+  {
+    "path": "architecture/gpu/source/rtl/graphics/vertex/Rotation_Axis.v",
+    "sha256": "1f0ca998f15e1deb6d3407bdbfcd8b8000c6add587bdefbda205b72b754acb7b",
+    "bytes": 5487
+  },
+  {
+    "path": "architecture/gpu/source/rtl/graphics/vertex/Rotation_X.v",
+    "sha256": "282545f59605bc3ae9d3901757db21b250decf26e90120f0f0259f6aac1f9dd6",
+    "bytes": 6912
+  },
+  {
+    "path": "architecture/gpu/source/rtl/graphics/vertex/SinCos_LUT.v",
+    "sha256": "83732016b32f73474bf960fc4e8084ce7a1d3df4db493c7246b5f77b016933c9",
+    "bytes": 14159
+  },
+  {
+    "path": "architecture/gpu/source/rtl/graphics/vertex/Vertex_Projector.v",
+    "sha256": "941c7c41947cde42f9a103ef8e7976583191242a60c12400dd9cc8365488faa2",
+    "bytes": 12855
+  },
+  {
+    "path": "architecture/gpu/source/rtl/graphics/vertex/Vertex_Shader.v",
+    "sha256": "a2ac18cb639d5368ebc9312dae75e92aac4f2da746f7e86bdb9df4d01d61895a",
+    "bytes": 11820
+  },
+  {
+    "path": "architecture/gpu/source/rtl/memory/arbiter/Boot_Engine_Gate.v",
+    "sha256": "ee94885c7a03cdd1202a4275563d038b9603664d170fab6f3a656687d6e3a663",
+    "bytes": 924
+  },
+  {
+    "path": "architecture/gpu/source/rtl/memory/arbiter/SSRAM_Access_Arbiter.v",
+    "sha256": "8828f9cfbf32478dd88354b9f10f26c3bf5065f92a38334247a877719f6f2ae3",
+    "bytes": 3082
+  },
+  {
+    "path": "architecture/gpu/source/rtl/memory/arbiter/SSRAM_Fence_Ready_Gate.v",
+    "sha256": "956611e3c45c62a88335fa8333603061809b43163d7a604dd75f2c1accbcd6df",
+    "bytes": 888
+  },
+  {
+    "path": "architecture/gpu/source/rtl/memory/framebuffer/Framebuffer_Command_Serializer.v",
+    "sha256": "c1f35fcd7a15ea7271b3be045f897173b2f319dcb725ed0855b36757338a0c92",
+    "bytes": 5695
+  },
+  {
+    "path": "architecture/gpu/source/rtl/memory/framebuffer/Framebuffer_Write_Port.v",
+    "sha256": "72462a4c945e33aa37d621780d537f98c3030886e03201a412a0a66a78907021",
+    "bytes": 4829
+  },
+  {
+    "path": "architecture/gpu/source/rtl/memory/framebuffer/SSRAM_Framebuffer_Engine.v",
+    "sha256": "79f48da4f24309846183f8429f3abeb952cb1e5673b3262b2efea042991e9b22",
+    "bytes": 5868
+  },
+  {
+    "path": "architecture/gpu/source/rtl/memory/framebuffer/SSRAM_Framebuffer_System.v",
+    "sha256": "1ef90b69006dba4c62e97634a7c1cc6f6e166d796f7c4a0230e38734387821e4",
+    "bytes": 12586
+  },
+  {
+    "path": "architecture/gpu/source/rtl/memory/interface/SSRAM_Controller.v",
+    "sha256": "a8a83bab67a354d2ed89ee17f119fe3bc8970dff1b0e02c61f19484a479b3c4c",
+    "bytes": 11888
+  },
+  {
+    "path": "architecture/gpu/source/rtl/memory/interface/Shared_Memory_PHY.v",
+    "sha256": "8e0dd6028629a9a1b141298ebcef09c82fff5bdf067c44a5cece579b150310ad",
+    "bytes": 4601
+  },
+  {
+    "path": "architecture/gpu/source/rtl/memory/video/VGA_FIFO_Controller.v",
+    "sha256": "fd15c77783325bd2e53d5164089deaa201834c7a9541a42b381752f8cb23bdf4",
+    "bytes": 3196
+  },
+  {
+    "path": "architecture/gpu/source/rtl/platform/DE2i150_GPU_Top.v",
+    "sha256": "fb2333a2b8baf3464978de3df1285c606c703afa6b4bb9f04c77efd81bfcc311",
+    "bytes": 18539
+  },
+  {
+    "path": "architecture/gpu/source/rtl/platform/clock_reset/GPU_Clock_Generator.v",
+    "sha256": "8f1ce290e8ea17a910707187cf1787cdaf95321c9afb073605452003571de8a1",
+    "bytes": 4472
+  },
+  {
+    "path": "architecture/gpu/source/rtl/platform/clock_reset/Reset_Synchronizer.v",
+    "sha256": "89a60acefdd453dc7bf12f8d7cbe207ebe59ac7103b82c8b9c2682dbb0d7a0bd",
+    "bytes": 622
+  },
+  {
+    "path": "architecture/gpu/source/rtl/platform/clock_reset/Scene_Start_Stretch.v",
+    "sha256": "5ef53fdb6702367706ebf03ff1e7f051b258ab65a5816f0b41ed702f3b99f8d7",
+    "bytes": 923
+  },
+  {
+    "path": "architecture/gpu/source/rtl/platform/display/GPU_Performance_Counter.v",
+    "sha256": "a9e915b19a10c50b5eba88ecd04ccfa30a197da85a134176bf71b189a4a5e95a",
+    "bytes": 12839
+  },
+  {
+    "path": "architecture/gpu/source/rtl/platform/display/Hex7Seg.v",
+    "sha256": "202d140f5be2da30a1802ed4786c1110ea9c5f3630ed7a202757317e84d9d231",
+    "bytes": 698
+  },
+  {
+    "path": "architecture/gpu/source/rtl/platform/display/VGA_HUD.v",
+    "sha256": "eb8602f680274a846e168710094df0f55434e404ee6a41f808cb33d8956d202c",
+    "bytes": 11980
+  },
+  {
+    "path": "architecture/gpu/source/rtl/platform/display/VGA_RGB332_Adapter.v",
+    "sha256": "c5b475252b273d181baefaa87a6cd386dc999e477f2b27bb7a0bbc6ea4c13395",
+    "bytes": 1118
+  },
+  {
+    "path": "architecture/gpu/source/rtl/platform/input/Boot_Mode_Select.v",
+    "sha256": "768c7f29c285f6534c1f277663bfe75f7c5c5a33e69e9bc192c1c542026d2341",
+    "bytes": 946
+  },
+  {
+    "path": "architecture/gpu/source/rtl/platform/input/Button_Pulse.v",
+    "sha256": "505a10208e9484d0a42d3fafe519c26226d1d9bd9a3ab91bef2abf099c1f4bdf",
+    "bytes": 2310
+  },
+  {
+    "path": "architecture/gpu/source/rtl/platform/input/Button_ShortLong.v",
+    "sha256": "1ee32cadd9a97a94837f23c32ed472e8cf0341695e41c57b32cdd347f3f2122b",
+    "bytes": 2064
+  },
+  {
+    "path": "architecture/gpu/source/rtl/platform/input/Control_Switch_Sync.v",
+    "sha256": "71cb7bfd05618ee5d6b507f05643b5bbb6a9e2e433f30119ffbf2eeb23414f62",
+    "bytes": 1729
+  },
+  {
+    "path": "architecture/gpu/source/rtl/scene/Model_Light_Direction.v",
+    "sha256": "a11a1923409040fee27bdd8f79158f9081fd70a5f9fa6bb01126eb2034ca8498",
+    "bytes": 2563
+  },
+  {
+    "path": "architecture/gpu/source/rtl/scene/Scene_Controller.v",
+    "sha256": "f501d86015e5a7d1f1a6a2e08493a0c3846b0579a6f07fd5f0bdefd109d7d47a",
+    "bytes": 24664
+  },
+  {
+    "path": "architecture/gpu/source/rtl/scene/Scene_Render_System.v",
+    "sha256": "9f8ab9081665295dee2115a7bea89a15eff8df3d65df62007ea72a643125d037",
+    "bytes": 20487
+  },
+  {
+    "path": "architecture/gpu/source/scripts/audit_adaptive_raster.py",
+    "sha256": "00503d9209f8034cfd5d548bfcb9ce7bd2c706400867d098767b464933ddb683",
+    "bytes": 3853
+  },
+  {
+    "path": "architecture/gpu/source/scripts/audit_arithmetic.py",
+    "sha256": "ed188e397493a9c828f1f1144b1ccbb1380f2bd9818a82996f624fbd1a5b66be",
+    "bytes": 2298
+  },
+  {
+    "path": "architecture/gpu/source/scripts/audit_assets.py",
+    "sha256": "d02e39d0ecd445840aa9dc92d4be18d11fbae3e1d6666eeda055beb9edf14b3e",
+    "bytes": 6563
+  },
+  {
+    "path": "architecture/gpu/source/scripts/audit_benchmark.py",
+    "sha256": "7dcb4264875da908c52f11bc86b44e9e8aa0e4c99402aaf73f5f620e08ae5d2f",
+    "bytes": 6456
+  },
+  {
+    "path": "architecture/gpu/source/scripts/audit_controls.py",
+    "sha256": "107f07a36d41e53af06244023c0d55bf99e438842a63f025458dd901253690f5",
+    "bytes": 2359
+  },
+  {
+    "path": "architecture/gpu/source/scripts/audit_fast_attribute.py",
+    "sha256": "dd6df351d5c5406a4e27669b11abd6fd491a68e3a540e3b290f0c4ae2e44ecaa",
+    "bytes": 3938
+  },
+  {
+    "path": "architecture/gpu/source/scripts/audit_high_frequency.py",
+    "sha256": "c8d42f8d98417146daf61cfc563c7975393ce1c698ecab87ac31a8bc62d4b674",
+    "bytes": 4175
+  },
+  {
+    "path": "architecture/gpu/source/scripts/audit_lane16.py",
+    "sha256": "8e8598785631431ad668500b6a597d1af334fcc7b00601e4c37aea57713c32ad",
+    "bytes": 3270
+  },
+  {
+    "path": "architecture/gpu/source/scripts/audit_native_burst.py",
+    "sha256": "e15d9a823bb2b4cb3d16d714567a0c21151653785c0f4a74f96c0530f0046b07",
+    "bytes": 2117
+  },
+  {
+    "path": "architecture/gpu/source/scripts/audit_structure.py",
+    "sha256": "8892dbb77e72d0e9c9f80b38ce1073cdf1906afd817b5accacdaf2367fec55bb",
+    "bytes": 7191
+  },
+  {
+    "path": "architecture/gpu/source/scripts/audit_timing_optimization.py",
+    "sha256": "a0be3811792f4f6e1f95b247db9eb15d7148a96256921486d82f59680bafbd35",
+    "bytes": 3308
+  },
+  {
+    "path": "architecture/gpu/source/scripts/audit_triangle_pipeline.py",
+    "sha256": "438e3d67c2599d8cd40d3ccc7f4d81559ce01343ac6df8080fcc1594b6fad175",
+    "bytes": 8929
+  },
+  {
+    "path": "architecture/gpu/source/scripts/audit_z_pipeline.py",
+    "sha256": "ef0a556cf5a1695910836e918c438982ca6fc2851b368fccde9e9b195dcfcfd0",
+    "bytes": 3312
+  },
+  {
+    "path": "architecture/gpu/source/scripts/build_benchmark_assets.py",
+    "sha256": "c4f86b99062dd45951358e7a029ad5641c9ed4527f78a120ecc41c0cb8a0ce89",
+    "bytes": 3814
+  },
+  {
+    "path": "architecture/gpu/source/scripts/check_io_packing.py",
+    "sha256": "53634e4714f46062419e59786465885c7f6268853202eae424bdc38e85803e9f",
+    "bytes": 1555
+  },
+  {
+    "path": "architecture/gpu/source/scripts/check_lane16_fit.py",
+    "sha256": "820526ba9fd03ed29bdc3d9e48e7f4f3971419580b9f096e557452b560a4c5d4",
+    "bytes": 5058
+  },
+  {
+    "path": "architecture/gpu/source/scripts/pipeline_fingerprint.py",
+    "sha256": "c6134ef821f20efca9d7fca4915e266643ae9bce985f6427e9ba86d637bce663",
+    "bytes": 1383
+  },
+  {
+    "path": "architecture/gpu/source/scripts/prepare_programming.py",
+    "sha256": "c1a7fb370c4414ad16a6f22229b84d70107e46573d0a01af938150f62df6b1d4",
+    "bytes": 3503
+  },
+  {
+    "path": "architecture/gpu/source/scripts/recompile_seed.py",
+    "sha256": "9a84e81e29d5b35256d8a7d08ba933e3542bb3345e05b9bcab77c5def1120e00",
+    "bytes": 3739
+  },
+  {
+    "path": "architecture/gpu/source/scripts/run_modelsim.py",
+    "sha256": "38c4cde6f7b1fec6f55f045af05207d1c53efc4b7e29b13a65a0931b5aca88ca",
+    "bytes": 25917
+  },
+  {
+    "path": "architecture/gpu/source/scripts/run_quartus.py",
+    "sha256": "f8af83d547f4ea9d9c7527ea571359f6c3ec6205b5f0863d77290e728172dda5",
+    "bytes": 8036
+  },
+  {
+    "path": "architecture/gpu/source/scripts/run_sta.tcl",
+    "sha256": "e27cb26d998a44333d3f5cf4b883e5f99311bb6575053e2d92809038788db9d2",
+    "bytes": 12532
+  },
+  {
+    "path": "architecture/gpu/source/verificar_congelamento.py",
+    "sha256": "f47497fed6854c99c77f737f80c937c8810e6e019a41786d4a3e0b539af129ea",
+    "bytes": 570
+  },
+  {
+    "path": "architecture/gpu/source/verification/data/GPU_ASSETS_SSRAM_WORDS.hex",
+    "sha256": "e859931d58c43923aa40fdde9a481fb6a1221b47ef430d2383d391799120e0ea",
+    "bytes": 6914538
+  },
+  {
+    "path": "architecture/gpu/source/verification/data/GPU_BENCHMARK_SSRAM_WORDS.hex",
+    "sha256": "db78d8439b24c34065de88cf575775fa7c27c199da7c7edf7da3ecd81de31a40",
+    "bytes": 6715260
+  },
+  {
+    "path": "architecture/gpu/source/verification/data/animation_track_cases.vh",
+    "sha256": "4e9b442753fe9551e0483f72b08680f4eb290e40a0b739cb344336561c562c7d",
+    "bytes": 17792
+  },
+  {
+    "path": "architecture/gpu/source/verification/data/animation_vectors.hex",
+    "sha256": "b8484f56972178b0a18d6068432b091fc25964bd42fa9923bf9682d941ccf2e6",
+    "bytes": 345234
+  },
+  {
+    "path": "architecture/gpu/source/verification/models/Memory_PHY_Test_Core.v",
+    "sha256": "8bb1bb904ba9296170a8b7eea59820bd9478ece5e0644ac330cfd79b26855d17",
+    "bytes": 11340
+  },
+  {
+    "path": "architecture/gpu/source/verification/models/PHY_Boot_Harness.v",
+    "sha256": "ad61c7975284c3a0a88df6b58d6a676a5493f7c50907380d6caa65d51085742b",
+    "bytes": 3793
+  },
+  {
+    "path": "architecture/gpu/source/verification/models/SSRAM_ISSI_Model.v",
+    "sha256": "cf0618a633e9ac2d0385dd26f0975ff9925c1d45e62cffd1b7de8f5d0b8ffaf8",
+    "bytes": 5013
+  },
+  {
+    "path": "architecture/gpu/source/verification/rtl.f",
+    "sha256": "3ad3ccbb9398680ecf90b959430a3153d0cf737c58829859f6a6c8474f60b248",
+    "bytes": 2727
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/Adaptive_Raster_TB.v",
+    "sha256": "cb0b7880133692b37ee1ce15e2debbcb041de3d5cec45861dfed6a9080f7be39",
+    "bytes": 6110
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/Animation_TB.v",
+    "sha256": "edad5f69eb09eafc1c2da2a268dda7196227ed11e3a37549257f781b80b2beb7",
+    "bytes": 7347
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/Asset_Address_Map_TB.v",
+    "sha256": "d16b5f368e42d890750b7496bac35f0395501db50a53c100bc3dec0c1a344bf6",
+    "bytes": 1620
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/Asset_Bootloader_TB.v",
+    "sha256": "8325796571a2fa6643fbeaacda078261fb45c8bf73a2b48e9558b825210e4df4",
+    "bytes": 5815
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/Attribute_Overlap_TB.v",
+    "sha256": "8cb007d5f67ccee51b97bca0a0077ec24312d1ceeba1914b6b28a888ef8cd464",
+    "bytes": 5325
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/Attribute_Step_Divider_TB.v",
+    "sha256": "9ff77119eed670797ff5f5e8d8cccc3dbba1a0d375072431217c8c03aaad2640",
+    "bytes": 4707
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/Benchmark_Boot_CDC_TB.v",
+    "sha256": "f9e44239710f59f428b0e432652ffca44e10cfaee4d264a4cae6615d1ae1427c",
+    "bytes": 7124
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/Benchmark_DMA_Stream_TB.v",
+    "sha256": "11d364a1c8a8abd5720cef051d6737695ef47f59594c60d6c5bb826f9ce85a9f",
+    "bytes": 6253
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/Benchmark_Scene_TB.v",
+    "sha256": "079f0ad5d03905ccea949dccced11e743d494a38eb6247dbf7d7f46e756dd788",
+    "bytes": 4059
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/Boot_CDC_TB.v",
+    "sha256": "db5597cae0d65e19e9a5d37088e66c049124ee9a9217eb5948a9ffe45b8de866",
+    "bytes": 5614
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/Boot_Engine_Gate_TB.v",
+    "sha256": "a45d25cd30ded87fcad144c19fe5aaa65a11b63fec7215ef559cc2291c4df032",
+    "bytes": 4765
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/Button_ShortLong_TB.v",
+    "sha256": "178651926eb07e02824a7c2c0c0e2bf0c8aedede2d2e5367b0858fb7eb4102fd",
+    "bytes": 4358
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/Framebuffer_16Lane_TB.v",
+    "sha256": "fc3eeaa837e964126aefbe6d5875324722bf166730379cfe9d9ceea2131b93ce",
+    "bytes": 6434
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/Framebuffer_Fence_TB.v",
+    "sha256": "7bef1d0106dff16c1f2221fd607c16b26f03f6ef331778b137d788161e23beb0",
+    "bytes": 9246
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/GPU_16Lane_TB.v",
+    "sha256": "0983963c086edab7f25e0e40ffb4516fec03d2abc6ce6728e259fb9829281cab",
+    "bytes": 9083
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/GPU_8Lane_TB.v",
+    "sha256": "c0e07dd419d4d59bc0970f793d2d4801fed4ffe19109109cc86c01cc2c2a1e54",
+    "bytes": 5550
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/GPU_Triangle_Pipeline_TB.v",
+    "sha256": "611da09939a8a97c42b0a620967e03bde75502854edbbba09a1f9431fb1c5c34",
+    "bytes": 8439
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/Geometry_Model_Switch_TB.v",
+    "sha256": "cb6b7845035716a00f8601dd8e8c4304433727ecce2884568af8639da8517c4c",
+    "bytes": 4927
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/Geometry_Prefetch_TB.v",
+    "sha256": "058d0619fe603f364c39cda3077a960c7d80b0217b422f415f89638721543b0f",
+    "bytes": 5628
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/Geometry_Streaming_TB.v",
+    "sha256": "1d4931f7628d4dbf351dfad17046cf0b5e9afa95ec63b7f7a38cb810914cd42c",
+    "bytes": 9343
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/High_Frequency_TB.v",
+    "sha256": "b5c11d7c130356fcdf46fbc0a7640c4e26ff8b0cc52fcec25548c522cbc3b1ac",
+    "bytes": 5219
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/Memory_Request_CDC_TB.v",
+    "sha256": "c54dbe83329ec98f077d34f5e4ddcea4a275583daae8e1fd20b6610b326ffab2",
+    "bytes": 3561
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/Model_DMA_Bridge_TB.v",
+    "sha256": "48ced20f50a92c01d254c08a34b4070335c490ffedb0dddcf53158c1e1fa3bf5",
+    "bytes": 10164
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/Model_Light_Direction_TB.v",
+    "sha256": "b17094696c6114d915b4c877ccc55d39e84679f71e9c5925ae009297fdab8782",
+    "bytes": 1607
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/Model_Light_Fill_TB.v",
+    "sha256": "ec7930bd581f15ea0e62426436cc228843ee54ca42d4d384bed6cf6eece2deed",
+    "bytes": 1909
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/Model_Read_Arbiter_TB.v",
+    "sha256": "9f4518d85d18434d3ec732db0f5676f6dbe2105b7ce95829933197dbdbce8d09",
+    "bytes": 1742
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/PHY_Assets_TB.v",
+    "sha256": "40473851421e5b908158275c3de32663fb5d390faa422e05d35c943419daac96",
+    "bytes": 12101
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/PHY_Boot_Full_TB.v",
+    "sha256": "71e0877aa973507e49a96bc324c23714199ac9cfd4ec7dd7a6dcf5ca389e2720",
+    "bytes": 225
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/PHY_Boot_Short_TB.v",
+    "sha256": "f271df1cffd590a461bf94de2a27c4c88fb7e15c7ce3d70610f047a6bc4091ff",
+    "bytes": 214
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/PHY_Framebuffer_TB.v",
+    "sha256": "3b2500cfd47f378da7723b612b413d20b587f53b6b29be77a9d0bb50cbe11db9",
+    "bytes": 12448
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/Performance_Profiler_TB.v",
+    "sha256": "4fe973fe3aa04590d4836fee340fe2e43288b8f3039ec1e3c9bff253dd5e521d",
+    "bytes": 4319
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/Projection_Fast_TB.v",
+    "sha256": "d29933e5bf81b8f81426fa85a411fda783d85a88d2cae55c13b7e8aaf2157bdb",
+    "bytes": 5580
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/Raster_Pipeline_TB.v",
+    "sha256": "b88a801084e1b9f72b6ac3a324b6247decbbd2cc476d9ae6793c0cfe8c04bcf6",
+    "bytes": 10813
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/SSRAM_Burst_TB.v",
+    "sha256": "f9deb7271c01a741ac246269825613642723e5eac977f917d0ad029494df5187",
+    "bytes": 10217
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/Scene_Axis_TB.v",
+    "sha256": "96d2339ccdd61fcca357426501f9b2e7b6faef91b85570cb862c7411eab0e40e",
+    "bytes": 2946
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/Scene_Controls_TB.v",
+    "sha256": "13c5b0c48624a43e5b4496ed472943e1600d19bf8e983f7404609bd495916890",
+    "bytes": 7255
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/Scene_Max_Faces_TB.v",
+    "sha256": "0f7e7113608d81a8143a3180ec01be16b46aba634b93e2fcfa63fa243f392d01",
+    "bytes": 2411
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/Scene_Model_Selection_TB.v",
+    "sha256": "fce2e529be8b02e33c4d5f912ec14e296ce4842983b85d40ac02b10797b0b12b",
+    "bytes": 2168
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/Scene_Stall_TB.v",
+    "sha256": "31b95552c39846662e5fe1c5a881fd0853e61c7ba1fdb6c1544313cee007d835",
+    "bytes": 2226
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/Scene_Z_TB.v",
+    "sha256": "57b4675d9bd718b17c313043e81027d2c95102446ce224a043dbc7f008ea40d7",
+    "bytes": 4371
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/Texture_Cache_TB.v",
+    "sha256": "30064286ccd3a2c1836940fae21a86f0a8b49cf8d716f9f3ebfd6bad6db23686",
+    "bytes": 2287
+  },
+  {
+    "path": "architecture/gpu/source/verification/tb/Triangle_Scheduler_TB.v",
+    "sha256": "b069e42c48f847dc94c306b199972a9c32f2c637332579273d583f97edf0dc8e",
+    "bytes": 9776
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Assembler.txt",
+    "sha256": "2be3092e9d1a9ba499eb670830454e3b2deaf8c5dcd02f4abe18b95c30637d45",
+    "bytes": 775
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/_Run.txt",
+    "sha256": "1063c5b931afcfa80ad52b52df7e1d64eac0359a68e1f538a70b0d0f25c59b6d",
+    "bytes": 39
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/_UVM_Report.txt",
+    "sha256": "3286a97e4e173f82a617fc4c0af07adbe932b25b06cfa68db43bec1ac6fa25de",
+    "bytes": 39861
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/files.f",
+    "sha256": "0228a0795463be99f48f27752ada8636f70e5521f9eecead98122f488976ab70",
+    "bytes": 77
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/rtl/FPU.v",
+    "sha256": "0c7817df86046cc7ff546a8205a019ffaffe893edf99824bc976dca026211feb",
+    "bytes": 2541
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/rtl/FPUadder.v",
+    "sha256": "e54bde700657cc6f918a56a9d314131b91a7850619b4043150752d8bed673e1d",
+    "bytes": 3217
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/rtl/General_PC.v",
+    "sha256": "750767ab89b483ea260fa78f83ff215fe00a50a9e95dee28bcba3b801d693118",
+    "bytes": 824
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/rtl/adder.v",
+    "sha256": "ce4fa5f79b738ef3f56b8afa956d8fb03f934ec971e59e6bf6475c849176eb26",
+    "bytes": 175
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/rtl/alu.v",
+    "sha256": "f56440e82826f6af7d55172bf36f6c179da4c17d0ef8998f78f5b50325bd3310",
+    "bytes": 670
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/rtl/control.v",
+    "sha256": "fb066308221b9ec2244d323779645fbaab78b82caf059bd067b69f15119dc9d6",
+    "bytes": 5689
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/rtl/cpu.v",
+    "sha256": "8b86ef48c02a460e6c87a4ecd09b14e610311e5e999053def2ba574d909e911c",
+    "bytes": 15052
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/rtl/data_memory.v",
+    "sha256": "4492fada1a3b3ccef6cea4a8c6065807581c34418ec1cec26f6896dc5dc0ff8c",
+    "bytes": 2633
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/rtl/forwarding_control.v",
+    "sha256": "9cc4ef53a0f7dc7d60416a796d2539cd5ee27adde5bed43fa1fa90b0350a2ca4",
+    "bytes": 2961
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/rtl/fp2int.v",
+    "sha256": "f1c2abf24dcdd8147b844eb8073738ee92bb13f540f7a75574e0f85e82769c95",
+    "bytes": 321
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/rtl/instruction_memory.v",
+    "sha256": "0f3f6a3b1386945165b690691baf423384c7fe45e725a94b66b15f07a7389c76",
+    "bytes": 753
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/rtl/int2fp.v",
+    "sha256": "738ee38fdc28497ba1804e36786716813cf6333e08358b30b6e97f93e058736c",
+    "bytes": 3405
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/rtl/multiply.v",
+    "sha256": "b0798474aa1e2b77febc8e71ac93e5d260d27475b1977aa6135e5e2deaccc5c3",
+    "bytes": 1394
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/rtl/mux.v",
+    "sha256": "fa9886c63d0f5c9f8c6ed8f4055204666d9755659b13869633bc1bc18a8ae0b6",
+    "bytes": 169
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/rtl/mux4x1.v",
+    "sha256": "efb4692090c44776893920b5856d5cf88465e2614037fa7b42bc84a81388ae9b",
+    "bytes": 415
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/rtl/pc_reg.v",
+    "sha256": "e55b7b2943eca347e21b4daad00ec19ac17162232931fd6441deb9e74af1484c",
+    "bytes": 594
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/rtl/reg_32.v",
+    "sha256": "6d3f5dd748d4f5e619a9c9088bf9e2f6f218ee21dd303b766c2ef30029c93ecd",
+    "bytes": 354
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/rtl/register_file.v",
+    "sha256": "8feb87d7eb6de56a4fe7bc1cc56d8a20debf46edb2e67dc23fa02fd205ca590e",
+    "bytes": 539
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/rtl/sign_extender.v",
+    "sha256": "d2153c753eb676437d6b528a656b2aac3cc278a11435d266c7e25e8beffe6833",
+    "bytes": 543
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/tb/_Testbenchs/FPU_tb.v",
+    "sha256": "46082257d6c128362fc1b0805f0bbc54956fa53b16271591b7a6d96e56f7b5e2",
+    "bytes": 2178
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/tb/_Testbenchs/adder_tb.v",
+    "sha256": "11fa71a9d41c3476685377d5f17bbc54fced4c4a08f5d426487cdb9254777526",
+    "bytes": 738
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/tb/_Testbenchs/alu_tb.v",
+    "sha256": "31de588fc5dbcbee99d73cdabd5cadd6652cf31c6a77a0524392ffcdfce3c8dd",
+    "bytes": 1323
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/tb/_Testbenchs/control_tb.v",
+    "sha256": "09b0663bdf0f25050f4bd8fd974106b4f6106353cc96d6c3a1fc294885bcade2",
+    "bytes": 2581
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/tb/_Testbenchs/cpu_tb.v",
+    "sha256": "73add6ccd763ce47561c8efaff22f2fbae3ae18bb98bb130a9fb477ad518bea7",
+    "bytes": 5951
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/tb/_Testbenchs/data_memory_tb.v",
+    "sha256": "1ac0ea4ea6a5662f198d752166642fc86d3298a4eae4d026660d9cb528e7a4d3",
+    "bytes": 1366
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/tb/_Testbenchs/instruction_memory_tb.v",
+    "sha256": "742a175fc58503187e7fe25e44e7921689e9d05e16dcade01877e87a40932d6d",
+    "bytes": 363
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/tb/_Testbenchs/mux_tb.v",
+    "sha256": "d873c7c9072fca024c8dfa765eaff1863c7e4c5ee4a283d4669686e72794900f",
+    "bytes": 479
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/tb/_Testbenchs/pc_reg_tb.v",
+    "sha256": "9b688dc8209d10865c05f4a5ced3dfb2c21936c1cb1e05d9f5a14aab28cb90a7",
+    "bytes": 437
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/tb/_Testbenchs/register_file_tb.v",
+    "sha256": "c25f6ca60799a5e892be223c7c658d827d856164326547b5e53aede502a7a42a",
+    "bytes": 1071
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/tb/_Testbenchs/sign_extender_tb.v",
+    "sha256": "49563ab403668ae88bb814b3e460832e3c3f48101a8a6cc1343c30141c3abba7",
+    "bytes": 1077
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/tb/top_tb.sv",
+    "sha256": "cab6417d8da7e2bfb61fd8e122de13ac6e8633ce549b008faee0fd76c9ebaaec",
+    "bytes": 1002
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/tb/uA_GoldenModel.sv",
+    "sha256": "51a7e66673dba16e30307cdb7ef43d641d4d895246954c81c8f7401264834161",
+    "bytes": 16029
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/tb/uA_GoldenModel_TB.sv",
+    "sha256": "6babfce10399cf77d2c10ef8774452cc536ca99323da2a727f2aeb04c95f0043",
+    "bytes": 8797
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/tb/uArch_agent.sv",
+    "sha256": "3390056f9ddf8b67526c75bbfb24ab5c6fc7fcf72c3461650f678b10afda7fa9",
+    "bytes": 1293
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/tb/uArch_boot_sequence.sv",
+    "sha256": "8a25d6b5a9070f05a7715d55983dc10c031c79651093373b7861569b4e4be191",
+    "bytes": 3824
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/tb/uArch_boot_transaction.sv",
+    "sha256": "8957506d58bcd9bee288b1823cb87738bd05a4a3708e38369c51896f7262c21a",
+    "bytes": 295
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/tb/uArch_driver.sv",
+    "sha256": "61b45efaf1803c3c482c56663622e22cc0ccbaa94443c271427ae2d2c342c5d1",
+    "bytes": 883
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/tb/uArch_env.sv",
+    "sha256": "77c27f049c52d8b695efd19d001996145aef9dbc457395c7a4e6e7e3da5196a9",
+    "bytes": 774
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/tb/uArch_if.sv",
+    "sha256": "30e6d7a3fd3d42867f6c92f2ae75899f3808713fbce66d29e71c330fb1097c3c",
+    "bytes": 543
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/tb/uArch_monitor.sv",
+    "sha256": "cf5c620bf1d12fb36d9b905551d41b3c2ac625d8874ca597020cdff9f8de795d",
+    "bytes": 1598
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/tb/uArch_pkg.sv",
+    "sha256": "3425a03a900871168357da6dbd9dd952c12bb7dde22a894d58bdac9c0fdc9ee4",
+    "bytes": 658
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/tb/uArch_scoreboard.sv",
+    "sha256": "d8bc1bba178e4258e9941b0803620f1b5fa3849a08ea4d6348ed113bebce2df0",
+    "bytes": 3406
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/tb/uArch_sequence.sv",
+    "sha256": "46b74710bfc998434d0808d8f2d1e8fff390df75a2093fe488b032980bfbf7f6",
+    "bytes": 920
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/tb/uArch_sequencer.sv",
+    "sha256": "4fcb6ffcee579575bc95b0e7350205db0c6e528c8cfa36d8d41e58f6745c4bb5",
+    "bytes": 261
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/tb/uArch_test.sv",
+    "sha256": "cd161bf8bf7f27c4e26890f525d679482e755db6da55230bb65a69c3ea9ac52e",
+    "bytes": 1331
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/tb/uArch_transaction.sv",
+    "sha256": "9337372503ab713bab2dc7b3ef689efdbbda99dbce5e9098a7bebc56052619c2",
+    "bytes": 525
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Microarquitetura/tb/xrun.log",
+    "sha256": "04db11b5a742b2bc6ee69e6b6d4a52f74f7aa750a8ba99de60310fc2dd3e7696",
+    "bytes": 35576
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Sintese/_10ns/report_area.rpt",
+    "sha256": "6ca37e6bf87e2773b1567a7bc0a23a8ea95741b8596e1b1207c8b0b76debcb4d",
+    "bytes": 578
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Sintese/_10ns/report_power.rpt",
+    "sha256": "13f2d70f3ca8c2ce62dc111c9d674222d36dac9eff94fef4fa41034d1c5c7f90",
+    "bytes": 1197
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Sintese/_10ns/report_qor.rpt",
+    "sha256": "8d916ad0cde8903b91692c22e6f786053289bcf586382cad04eaf96af65c0de0",
+    "bytes": 1655
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Sintese/_10ns/report_timing.rpt",
+    "sha256": "6ac7224ca2d79a59027e3ec1d750a8c97ce6247fa1ea4051aa665186e02f6dcf",
+    "bytes": 9760
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Sintese/_20ns/report_area.rpt",
+    "sha256": "e35f639f88c11841dde1f94d47c189d2a056a1c7bf98c882a7708cc0a74cdc12",
+    "bytes": 679
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Sintese/_20ns/report_power.rpt",
+    "sha256": "f4879c0b20c3631511104113c44230ed8ba9907dd7e11b7b1b975afaef3878df",
+    "bytes": 1197
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Sintese/_20ns/report_qor.rpt",
+    "sha256": "7fec59914fbace760d929656e76f4cdf5f8b6a957b427de3efa365036b8916a5",
+    "bytes": 1670
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Sintese/_20ns/report_timing.rpt",
+    "sha256": "f0aa9d0688eca14d99220d20f2be3033174c31383f632b46a842f9262a45fd8c",
+    "bytes": 19286
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Sintese/_30ns/report_area.rpt",
+    "sha256": "a0138d3b30d86519922d140e39b15f47ca2d427baef2c894c122007b4052311a",
+    "bytes": 679
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Sintese/_30ns/report_power.rpt",
+    "sha256": "598024f2744a63035ee49b6fd269e1522efb84d73ff84b44017acb3ffdcac31e",
+    "bytes": 1197
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Sintese/_30ns/report_qor.rpt",
+    "sha256": "c60cde0b574a633f7f49552edebcd11f7c81763e0b2731acb9cc0b584d710f15",
+    "bytes": 1662
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/main/_Sintese/_30ns/report_timing.rpt",
+    "sha256": "ca7418c9e9f60eb87711982d656e9c72a13eab06dee38989f96e82969fd7e9af",
+    "bytes": 32887
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/_Run.txt",
+    "sha256": "1063c5b931afcfa80ad52b52df7e1d64eac0359a68e1f538a70b0d0f25c59b6d",
+    "bytes": 39
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/_UVM_Report.txt",
+    "sha256": "b12501e22cc186d4f22047875e8b4ee2a297874fde9b3f99ea62236ab42fe0e1",
+    "bytes": 6528
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/files.f",
+    "sha256": "0228a0795463be99f48f27752ada8636f70e5521f9eecead98122f488976ab70",
+    "bytes": 77
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/rtl/FPU.v",
+    "sha256": "0c7817df86046cc7ff546a8205a019ffaffe893edf99824bc976dca026211feb",
+    "bytes": 2541
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/rtl/FPUadder.v",
+    "sha256": "e54bde700657cc6f918a56a9d314131b91a7850619b4043150752d8bed673e1d",
+    "bytes": 3217
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/rtl/General_PC.v",
+    "sha256": "750767ab89b483ea260fa78f83ff215fe00a50a9e95dee28bcba3b801d693118",
+    "bytes": 824
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/rtl/adder.v",
+    "sha256": "ce4fa5f79b738ef3f56b8afa956d8fb03f934ec971e59e6bf6475c849176eb26",
+    "bytes": 175
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/rtl/alu.v",
+    "sha256": "f56440e82826f6af7d55172bf36f6c179da4c17d0ef8998f78f5b50325bd3310",
+    "bytes": 670
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/rtl/control.v",
+    "sha256": "5cf922ba6973198249dd6b364069cfbfb7bde1b11f1da1ecee4fe2a6df1ea114",
+    "bytes": 5015
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/rtl/cpu.v",
+    "sha256": "d08a94437c753566125c77e2df839dd7241e4cf1a0098e7ea0e4c9fe200af46e",
+    "bytes": 13821
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/rtl/data_memory.v",
+    "sha256": "620220004bc3d02ae22fae06246ad4b4e3c7086dd25a2ca4628efee65d76e07e",
+    "bytes": 7379
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/rtl/forwarding_control.v",
+    "sha256": "144d058e13e8e1e75d881aad38080d3ae86e93f8c3d9373201a87a79b372d86b",
+    "bytes": 2561
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/rtl/fp2int.v",
+    "sha256": "f1c2abf24dcdd8147b844eb8073738ee92bb13f540f7a75574e0f85e82769c95",
+    "bytes": 321
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/rtl/instruction_memory.v",
+    "sha256": "0f3f6a3b1386945165b690691baf423384c7fe45e725a94b66b15f07a7389c76",
+    "bytes": 753
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/rtl/int2fp.v",
+    "sha256": "738ee38fdc28497ba1804e36786716813cf6333e08358b30b6e97f93e058736c",
+    "bytes": 3405
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/rtl/multiply.v",
+    "sha256": "b0798474aa1e2b77febc8e71ac93e5d260d27475b1977aa6135e5e2deaccc5c3",
+    "bytes": 1394
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/rtl/mux.v",
+    "sha256": "fa9886c63d0f5c9f8c6ed8f4055204666d9755659b13869633bc1bc18a8ae0b6",
+    "bytes": 169
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/rtl/mux4x1.v",
+    "sha256": "efb4692090c44776893920b5856d5cf88465e2614037fa7b42bc84a81388ae9b",
+    "bytes": 415
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/rtl/pc_reg.v",
+    "sha256": "e55b7b2943eca347e21b4daad00ec19ac17162232931fd6441deb9e74af1484c",
+    "bytes": 594
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/rtl/reg_32.v",
+    "sha256": "6d3f5dd748d4f5e619a9c9088bf9e2f6f218ee21dd303b766c2ef30029c93ecd",
+    "bytes": 354
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/rtl/register_file.v",
+    "sha256": "8feb87d7eb6de56a4fe7bc1cc56d8a20debf46edb2e67dc23fa02fd205ca590e",
+    "bytes": 539
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/rtl/sign_extender.v",
+    "sha256": "d2153c753eb676437d6b528a656b2aac3cc278a11435d266c7e25e8beffe6833",
+    "bytes": 543
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/tb/top_tb.sv",
+    "sha256": "8c29c914b16246d579dd12c7bd5e32dcd8ed64b975934ad6ed36f677f322cd6e",
+    "bytes": 950
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/tb/uArch_agent.sv",
+    "sha256": "3390056f9ddf8b67526c75bbfb24ab5c6fc7fcf72c3461650f678b10afda7fa9",
+    "bytes": 1293
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/tb/uArch_boot_sequence.sv",
+    "sha256": "8a25d6b5a9070f05a7715d55983dc10c031c79651093373b7861569b4e4be191",
+    "bytes": 3824
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/tb/uArch_boot_transaction.sv",
+    "sha256": "8957506d58bcd9bee288b1823cb87738bd05a4a3708e38369c51896f7262c21a",
+    "bytes": 295
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/tb/uArch_driver.sv",
+    "sha256": "61b45efaf1803c3c482c56663622e22cc0ccbaa94443c271427ae2d2c342c5d1",
+    "bytes": 883
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/tb/uArch_env.sv",
+    "sha256": "77c27f049c52d8b695efd19d001996145aef9dbc457395c7a4e6e7e3da5196a9",
+    "bytes": 774
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/tb/uArch_if.sv",
+    "sha256": "59e014abb398c13c71010188f5e8a1fd9ab7f5f9605034d25c337407041deaad",
+    "bytes": 506
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/tb/uArch_monitor.sv",
+    "sha256": "f12896e4a18a174c1cc1c433a5507663f7a4bee4a563dd5fd85ce014aa2ba302",
+    "bytes": 1204
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/tb/uArch_pkg.sv",
+    "sha256": "6e19193dc5a007e085afd4f6acd30e899d1a7039af3afa6a3d3da3e652ec5a44",
+    "bytes": 604
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/tb/uArch_scoreboard.sv",
+    "sha256": "7f41d1df871660de2a30363a7b72c6d328c097d3800b4f25a9d2cd6d81511329",
+    "bytes": 1582
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/tb/uArch_sequence.sv",
+    "sha256": "46b74710bfc998434d0808d8f2d1e8fff390df75a2093fe488b032980bfbf7f6",
+    "bytes": 920
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/tb/uArch_sequencer.sv",
+    "sha256": "4fcb6ffcee579575bc95b0e7350205db0c6e528c8cfa36d8d41e58f6745c4bb5",
+    "bytes": 261
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/tb/uArch_test.sv",
+    "sha256": "cd161bf8bf7f27c4e26890f525d679482e755db6da55230bb65a69c3ea9ac52e",
+    "bytes": 1331
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/tb/uArch_transaction.sv",
+    "sha256": "7e0d6b0c56c49089af9a24f4d07a2daa588c0e9b26140eda89fee8ff01ed41ed",
+    "bytes": 384
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/uvm-variant/_Microarquitetura/xrun.log",
+    "sha256": "c962ff59ff571da7b2c2596cf0bb88204422f3500eda792c8afd0c3d31d2ec21",
+    "bytes": 41414
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/golden-model/_Modulo/uA_GoldenModel.sv",
+    "sha256": "89a98402607ccdb08a0a228d1a3909b5b2fd19281da69e9030613555050c3175",
+    "bytes": 16799
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/golden-model/_Modulo/uA_GoldenModel_TB.v",
+    "sha256": "3ff88a01a409abb89873a00660cac9e56c5ea25b851ace33c532697a5b6d5a3d",
+    "bytes": 6183
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/golden-model/uA_GoldenModel.sv",
+    "sha256": "3712d886727b5443037615f796dbfe8731d38799c0ee1ac60199b9b19e35ef6f",
+    "bytes": 15791
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/golden-model/uA_GoldenModel_TB.sv",
+    "sha256": "6babfce10399cf77d2c10ef8774452cc536ca99323da2a727f2aeb04c95f0043",
+    "bytes": 8797
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/testbench-reports/_Testbench_Pt_01.png",
+    "sha256": "57c6b9ae4f660c331c462c6c57a44b27bcf2f020fbb4354fac031460e82f1b70",
+    "bytes": 30850
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/testbench-reports/_Testbench_Pt_02.png",
+    "sha256": "e64096ef38c3fd50000e665e75dd8f23c0d6a82f20d2122d1e766291469c1a30",
+    "bytes": 31539
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/testbench-reports/_Testbench_Pt_03.png",
+    "sha256": "41b88cfa79cadef63bab2e0b8c8f956f855000c789cb062ead59233bf81b5f43",
+    "bytes": 45767
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/testbench-reports/_Testbench_Pt_04.png",
+    "sha256": "33ad56b61f06b49819ff82f0da4b57063821d563b81cb5fd12de825cf9fca313",
+    "bytes": 78123
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/testbench-reports/_Testbench_Report.png",
+    "sha256": "ec7dc6e2ff7d17cd4911edaed26ead0619b1f60fe430d768bbafe1315fac23c5",
+    "bytes": 13621
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/testbench-reports/_Testbench_Report.txt",
+    "sha256": "5a04be0f4465e49bf6b852bb7d3a9d1f7a24082648d62fb8b6bf66176d49593d",
+    "bytes": 302
+  },
+  {
+    "path": "architecture/riscv-pipelined/source/testbench-reports/cpu_tb.v",
+    "sha256": "7439ef7f1a2eb193b61249c8602934e6499539bb723624d45e6511bf04f302a5",
+    "bytes": 6812
+  },
+  {
+    "path": "architecture/mips-processor/source/ADDDecoding_Prog/ADDRDecoding_Prog.qpf",
+    "sha256": "a7a10db343eb9590b7fba622358d8376d291e68fe7f4dc44a81d826b551e539b",
+    "bytes": 1330
+  },
+  {
+    "path": "architecture/mips-processor/source/ADDDecoding_Prog/ADDRDecoding_Prog.qsf",
+    "sha256": "ad5ae1690a90844e031179bc8d1a47895cedfc2b3a140370fe266c47b9fa4078",
+    "bytes": 3942
+  },
+  {
+    "path": "architecture/mips-processor/source/ADDDecoding_Prog/ADDRDecoding_Prog.v",
+    "sha256": "85a148ff3f087580ff61af8174fee6b477d3a4304c4a3d13e89fe2f53e5eda61",
+    "bytes": 441
+  },
+  {
+    "path": "architecture/mips-processor/source/ADDDecoding_Prog/ADDRDecoding_Prog_TB.v",
+    "sha256": "16ec118fd9f51456c5f7633713e4fcbab83dd48be7d446e9c6497d4b3a9acdab",
+    "bytes": 442
+  },
+  {
+    "path": "architecture/mips-processor/source/ADDRDecoding/ADDRDecoding.qpf",
+    "sha256": "4110353a262f6e91df478571b9f7871a7f73ece8e21622d76bbdefcf70bd6428",
+    "bytes": 1325
+  },
+  {
+    "path": "architecture/mips-processor/source/ADDRDecoding/ADDRDecoding.qsf",
+    "sha256": "5079b156fd204e6e5000c996fc82a16c5f127d389c9965f306e70096bed6824c",
+    "bytes": 3825
+  },
+  {
+    "path": "architecture/mips-processor/source/ADDRDecoding/ADDRDecoding.v",
+    "sha256": "19a37e4bec61e6dc4206087c840b27822f7d27245157b425c5726fdb253bbdfe",
+    "bytes": 534
+  },
+  {
+    "path": "architecture/mips-processor/source/ADDRDecoding/ADDRDecoding_TB.v",
+    "sha256": "be9fb263b6e7b6416aa94dc93d5c5f06c44256ce8551a2f8e21d23048b9bf10d",
+    "bytes": 438
+  },
+  {
+    "path": "architecture/mips-processor/source/ALU/alu.qpf",
+    "sha256": "50561732f5455456e3623ff27f54bf4539aed323959b89a3da57b47795c71257",
+    "bytes": 1316
+  },
+  {
+    "path": "architecture/mips-processor/source/ALU/alu.qsf",
+    "sha256": "8f1afc53f5c3148fdf7b450b27f96bc24d19810c98e0a306d24463e6dc70e032",
+    "bytes": 3909
+  },
+  {
+    "path": "architecture/mips-processor/source/ALU/alu.v",
+    "sha256": "cdb6aa54782a7a9911a0e8a7f9c530cddac59d69f9ad9e7cec6b501de5cacd4c",
+    "bytes": 684
+  },
+  {
+    "path": "architecture/mips-processor/source/ALU/alu_TB.v",
+    "sha256": "7b306a11a53c012b298663a853770dde78b509d8aff20333aa376a2bbb0d8810",
+    "bytes": 735
+  },
+  {
+    "path": "architecture/mips-processor/source/Control/control.qpf",
+    "sha256": "7054bb5b3968f74c0be32a4da19b25260198616eb60b27c649efe45276877572",
+    "bytes": 1320
+  },
+  {
+    "path": "architecture/mips-processor/source/Control/control.qsf",
+    "sha256": "d9dc79aba0780da06fe0366a6bd8b3f0029e12356112cec6e51db175fca73547",
+    "bytes": 3897
+  },
+  {
+    "path": "architecture/mips-processor/source/Control/control.v",
+    "sha256": "340ff2b055d371f7c9d1d40f2a65a967c789fc8ff16b1f0479fcd21842f36f0b",
+    "bytes": 11478
+  },
+  {
+    "path": "architecture/mips-processor/source/Control/control_TB.v",
+    "sha256": "bca9a272fc35a313868279eae721953a96c7b7bac37edcf64de8dcdbafae3272",
+    "bytes": 1306
+  },
+  {
+    "path": "architecture/mips-processor/source/DataMemory/Data.hex",
+    "sha256": "6c86fe82a9896657f6976a9f8827157c1061b9bfbf88cb361a459181793d2edd",
+    "bytes": 21517
+  },
+  {
+    "path": "architecture/mips-processor/source/DataMemory/datamemory.qip",
+    "sha256": "f112d501bc5a77770644311099c40b877af963593c5599f1edf0fe5d238ad94b",
+    "bytes": 454
+  },
+  {
+    "path": "architecture/mips-processor/source/DataMemory/datamemory.qpf",
+    "sha256": "1468bcaf79ed95eea87eca9c9b82691502af1fe56f34fb0606f45d432c9e02cb",
+    "bytes": 1323
+  },
+  {
+    "path": "architecture/mips-processor/source/DataMemory/datamemory.qsf",
+    "sha256": "5e867891bf295dea41f4127ee5b387f15f8df157eca962b781a7aa29dbedc4be",
+    "bytes": 3863
+  },
+  {
+    "path": "architecture/mips-processor/source/DataMemory/datamemory.v",
+    "sha256": "307f18cb981d315ab7badfd039b7243c43f0d3d1340a97f7edcddd8211fb1561",
+    "bytes": 7498
+  },
+  {
+    "path": "architecture/mips-processor/source/DataMemory/datamemory_TB.v",
+    "sha256": "4041ec29ca3017e797db3c47dcbf61c7dbd2d53c9dd557fb23ffce895ca59a68",
+    "bytes": 637
+  },
+  {
+    "path": "architecture/mips-processor/source/DataMemory/datamemory_bb.v",
+    "sha256": "364fef302ef5b9831a41271565303f10ea8d49e203ed804b507692d78533c467",
+    "bytes": 5884
+  },
+  {
+    "path": "architecture/mips-processor/source/DataMemory/datamemory_inst.v",
+    "sha256": "c483f9545be36273bee066ee5a76575312250874043197285a32b9df8c85db4b",
+    "bytes": 146
+  },
+  {
+    "path": "architecture/mips-processor/source/DataMemory/datamemory_nativelink_simulation.rpt",
+    "sha256": "bc8c89964713d35bd18853ea61c031f9965cf49279b25cbcd65ac46678063ccd",
+    "bytes": 1048
+  },
+  {
+    "path": "architecture/mips-processor/source/Extend/extend.qpf",
+    "sha256": "09c3594b7ac6dc28fcdeb57580487740dffe42f4fd482d704f56bfc3c2424e06",
+    "bytes": 1319
+  },
+  {
+    "path": "architecture/mips-processor/source/Extend/extend.qsf",
+    "sha256": "d6272b96e9cfe292b8f1b3c1b3c60153c20fb8bd9b9790ba1847236fdf9c577e",
+    "bytes": 3816
+  },
+  {
+    "path": "architecture/mips-processor/source/Extend/extend.v",
+    "sha256": "87ec28ed2d7a60554ec5225134fafeb4eec1ec37f4ecce00aab011d556a70f19",
+    "bytes": 269
+  },
+  {
+    "path": "architecture/mips-processor/source/Extend/extend_TB.v",
+    "sha256": "d4a5d52d53a94348b8f4b49c7af9813a0035e89e41eec624dfca33d708ee9135",
+    "bytes": 310
+  },
+  {
+    "path": "architecture/mips-processor/source/InstMem/Code.hex",
+    "sha256": "0b27a4a5aba81f0a1461bf8d9e11643b866a42ee7a83ce817ae0cfc67ce60829",
+    "bytes": 622
+  },
+  {
+    "path": "architecture/mips-processor/source/InstMem/InstMem.qip",
+    "sha256": "4605344ada26bf775aec29cd31bd8fd58df2aec0207274a9d9a6500ea9f18db6",
+    "bytes": 444
+  },
+  {
+    "path": "architecture/mips-processor/source/InstMem/InstMem.qpf",
+    "sha256": "6ec1cc4cf80e746eddd298b1bbcee1ea8cc4693cfe669ba00279a353e6bb4292",
+    "bytes": 1320
+  },
+  {
+    "path": "architecture/mips-processor/source/InstMem/InstMem.qsf",
+    "sha256": "95dd7567125434c16f9e6fde6ca7e8df988775c4323c68c23fba4eed78560606",
+    "bytes": 3832
+  },
+  {
+    "path": "architecture/mips-processor/source/InstMem/InstMem.v",
+    "sha256": "07eba4cb82bd9ace357e8d74d3abdf27787064326c81d539ae77ce74acc23207",
+    "bytes": 6663
+  },
+  {
+    "path": "architecture/mips-processor/source/InstMem/InstMem_TB.v",
+    "sha256": "41c6e004c3d69135ce04c870c679ab5719a59111b11f2e027feafe6e5e9c376d",
+    "bytes": 386
+  },
+  {
+    "path": "architecture/mips-processor/source/InstMem/InstMem_bb.v",
+    "sha256": "70016068dc89825feff0914faa7ec23d1a62b43283ac20efa564e2ad18be03ef",
+    "bytes": 5147
+  },
+  {
+    "path": "architecture/mips-processor/source/InstMem/InstMem_inst.v",
+    "sha256": "1b50ebdf8fd991b528178e3060c60d0c3dfe5173872f6e16a212fc0eb9247175",
+    "bytes": 96
+  },
+  {
+    "path": "architecture/mips-processor/source/InstMem/InstMem_nativelink_simulation.rpt",
+    "sha256": "276903e6589ce462b6bfb3248dc8c2479f76aebebfc7d98908ffe79ce4910863",
+    "bytes": 1037
+  },
+  {
+    "path": "architecture/mips-processor/source/MUX/mux.qpf",
+    "sha256": "e0207e8893ea000c0a666369037fe906c51df0d974bdf027578338044459caa0",
+    "bytes": 1316
+  },
+  {
+    "path": "architecture/mips-processor/source/MUX/mux.qsf",
+    "sha256": "4b36f438e86ba11675ac3a2e41cfa3332d11a8ac8b88b0576b2647d8d6fb2fee",
+    "bytes": 3783
+  },
+  {
+    "path": "architecture/mips-processor/source/MUX/mux.v",
+    "sha256": "778b45965081ce210d52dfb9b0d5bdfcc1c61bd7f674b19fea687e9c3e015997",
+    "bytes": 341
+  },
+  {
+    "path": "architecture/mips-processor/source/MUX/mux_TB.v",
+    "sha256": "f921bb0a6a97ad04f6f9a1b18defc1fa3935c477a7ead3c8cf9b1171efa68d8e",
+    "bytes": 414
+  },
+  {
+    "path": "architecture/mips-processor/source/Multiplicador/ACC/ACC.qpf",
+    "sha256": "8bf0213e17a93ba12362f10ee6c154a20fc70628d7a49efa3423dcec7510f1a6",
+    "bytes": 1314
+  },
+  {
+    "path": "architecture/mips-processor/source/Multiplicador/ACC/ACC.qsf",
+    "sha256": "926a4540c24444c3344d9a68aaee9a08ccaf86cda9b981f61b977d2a6c29cbfb",
+    "bytes": 3332
+  },
+  {
+    "path": "architecture/mips-processor/source/Multiplicador/ACC/ACC.v",
+    "sha256": "cdfebc9443f9cc5e483a81a7ae115444f36c322dd9665097cf61bcaeb85532bb",
+    "bytes": 667
+  },
+  {
+    "path": "architecture/mips-processor/source/Multiplicador/ACC/ACC_TB.v",
+    "sha256": "283dd23a44b3de116923cb1f2c23d6950bb8929caa5f0a1d1cba4e3e4bf65459",
+    "bytes": 729
+  },
+  {
+    "path": "architecture/mips-processor/source/Multiplicador/Adder/Adder.qpf",
+    "sha256": "f8918b8f3383e301a47ceb676007816382bd96aee7cbaea9d60c19304ce5bc45",
+    "bytes": 1316
+  },
+  {
+    "path": "architecture/mips-processor/source/Multiplicador/Adder/Adder.qsf",
+    "sha256": "e76c5514bdf58277053c883ef8249eda9a8ae6abea2005995998da69edd76fa4",
+    "bytes": 3293
+  },
+  {
+    "path": "architecture/mips-processor/source/Multiplicador/Adder/Adder.v",
+    "sha256": "17c79ed141251cecb57b921910603f562fba68daf21c0cebabbfedf7ebca878e",
+    "bytes": 135
+  },
+  {
+    "path": "architecture/mips-processor/source/Multiplicador/Adder/Adder_TB.v",
+    "sha256": "9f927810f29501104729f7efd62981baa6a909a27c31c2706cdad12a83f81d44",
+    "bytes": 398
+  },
+  {
+    "path": "architecture/mips-processor/source/Multiplicador/CONTROL/CONTROL.qpf",
+    "sha256": "2d7938c2b76db9e55fed3879913d0bc2204dcef0acb8fe6d572d028fc1c52440",
+    "bytes": 1318
+  },
+  {
+    "path": "architecture/mips-processor/source/Multiplicador/CONTROL/CONTROL.qsf",
+    "sha256": "dea765eb16a0a72c1fd1244c3d1ea0f545c13e031544634dfd5ca1be05e4e5a0",
+    "bytes": 3313
+  },
+  {
+    "path": "architecture/mips-processor/source/Multiplicador/CONTROL/CONTROL.v",
+    "sha256": "0f2eccf6326396520add823091438818ace93d2fb17a77de48dd65b65d3341fc",
+    "bytes": 1777
+  },
+  {
+    "path": "architecture/mips-processor/source/Multiplicador/CONTROL/CONTROL_TB.v",
+    "sha256": "6472c32569eac036ffeb9488426b05721e5d2145cc24b852c3575ee33abb7809",
+    "bytes": 817
+  },
+  {
+    "path": "architecture/mips-processor/source/Multiplicador/Counter/Counter.qpf",
+    "sha256": "2024b52408dfa2a95a598f3f0f2338892f460d792c4eb9161c9216974a55d3f4",
+    "bytes": 1318
+  },
+  {
+    "path": "architecture/mips-processor/source/Multiplicador/Counter/Counter.qsf",
+    "sha256": "f03baed47f5c26be3ab652f61b044d416564173f77055bbce1db95e9830dc584",
+    "bytes": 3313
+  },
+  {
+    "path": "architecture/mips-processor/source/Multiplicador/Counter/Counter.v",
+    "sha256": "ee5a0f29b7d788cb0a51d34b04c0236c0741894ef931c19200dad70dd7ff93c0",
+    "bytes": 387
+  },
+  {
+    "path": "architecture/mips-processor/source/Multiplicador/Counter/Counter_TB.v",
+    "sha256": "284b02eeac772f8ee505bf72010a5593b5db4a8c193cadbfd722f0536df13c17",
+    "bytes": 428
+  },
+  {
+    "path": "architecture/mips-processor/source/Multiplicador/multiplicador.qpf",
+    "sha256": "af330046fb176d11af98899654c3f6463b8148b9036fb074e05beaf2021ce74c",
+    "bytes": 1326
+  },
+  {
+    "path": "architecture/mips-processor/source/Multiplicador/multiplicador.qsf",
+    "sha256": "aa6f969ddbe139cdb7743890e0a53c3a4c46d38db407fb56067a46873b38073e",
+    "bytes": 4121
+  },
+  {
+    "path": "architecture/mips-processor/source/Multiplicador/multiplicador.v",
+    "sha256": "75e1434b543fe826e808f9ac652a12e21348894cf3a5f83bc628aab9d6b36cca",
+    "bytes": 1435
+  },
+  {
+    "path": "architecture/mips-processor/source/Multiplicador/multiplicador_TB.v",
+    "sha256": "3e2bc28ea991158e51652bee6ffdeeff26ef29a72022c8792c64104846475e10",
+    "bytes": 2101
+  },
+  {
+    "path": "architecture/mips-processor/source/PC/pc.qpf",
+    "sha256": "c0282765c92e081e6dc78740e5cad4c772da80771369345055ce5b7b64825891",
+    "bytes": 1315
+  },
+  {
+    "path": "architecture/mips-processor/source/PC/pc.qsf",
+    "sha256": "49b346e14c96e6b18a8cc977abc1bc1a085fb21ab05484d649f0cfd981cbbab7",
+    "bytes": 3903
+  },
+  {
+    "path": "architecture/mips-processor/source/PC/pc.v",
+    "sha256": "7eb4e37b856ccab517f0048c80e9b28e2a2bb3d7b8527549f250c7ddac23038c",
+    "bytes": 837
+  },
+  {
+    "path": "architecture/mips-processor/source/PC/pc_TB.v",
+    "sha256": "e2e4b984c84232f8705bf8acc7669c1dded3181fc3bb855540b1766a778769b4",
+    "bytes": 341
+  },
+  {
+    "path": "architecture/mips-processor/source/PLL/PLL.ppf",
+    "sha256": "cad03073abe168f68546b198ab1735ab2b5b462c2bb24089a7c07019aca01fcd",
+    "bytes": 425
+  },
+  {
+    "path": "architecture/mips-processor/source/PLL/PLL.qip",
+    "sha256": "d585856ad4a70b79558ca5a0d6acf943031ec7bdce8697dd45db1ccdd6440107",
+    "bytes": 510
+  },
+  {
+    "path": "architecture/mips-processor/source/PLL/PLL.qpf",
+    "sha256": "ded7152f45b273bb6e6dea57bc16c19dabfc1eb9284c77288bc4a3b199e077b4",
+    "bytes": 1316
+  },
+  {
+    "path": "architecture/mips-processor/source/PLL/PLL.qsf",
+    "sha256": "3ca2ac7a62fc57c12e48e88a7b9e58d3bff80984f70e1515a55f24142a9b72de",
+    "bytes": 3912
+  },
+  {
+    "path": "architecture/mips-processor/source/PLL/PLL.v",
+    "sha256": "473ee3ededd321a82e9790b3ca0b59039af8e0d610783c66f66567a9a2902982",
+    "bytes": 16047
+  },
+  {
+    "path": "architecture/mips-processor/source/PLL/PLL_TB.v",
+    "sha256": "22ccb425ff2e6d2f96c1dbd7de6adddffe2db32f3370dea4587d6df7de1ab11c",
+    "bytes": 270
+  },
+  {
+    "path": "architecture/mips-processor/source/PLL/PLL_bb.v",
+    "sha256": "15368180b3b724066d3ea94c58fb195de49f0d308dd3da00bc8c11c1c6dea8b7",
+    "bytes": 12031
+  },
+  {
+    "path": "architecture/mips-processor/source/PLL/PLL_inst.v",
+    "sha256": "e55417d7a74bf8f0dcd900f4d84733897ddfdfc9780f892d6e4220c95695003e",
+    "bytes": 82
+  },
+  {
+    "path": "architecture/mips-processor/source/PLL/PLL_nativelink_simulation.rpt",
+    "sha256": "1b219d4e461fccc1fbdb2cd99bd97f18fe25e4c9b1516ce91ae9de15242871f2",
+    "bytes": 1021
+  },
+  {
+    "path": "architecture/mips-processor/source/Register/register.qpf",
+    "sha256": "91a9bbdb3d563d64a76cf9826030d2135bdf6b563e6df8425e76a90f0cb388ef",
+    "bytes": 1321
+  },
+  {
+    "path": "architecture/mips-processor/source/Register/register.qsf",
+    "sha256": "f37c4c87af559e91efaae81f067b61148134d49b2eb9bdcffac21f9f7cf8289c",
+    "bytes": 3838
+  },
+  {
+    "path": "architecture/mips-processor/source/Register/register.v",
+    "sha256": "14291093f25824b399fbce8c656d04210646b736a5062793727c28cc4e5d2a89",
+    "bytes": 362
+  },
+  {
+    "path": "architecture/mips-processor/source/Register/register_TB.v",
+    "sha256": "3ca58f7b458653fcc49896dc2638b0469f93653181f7840c643088f5556cfa33",
+    "bytes": 462
+  },
+  {
+    "path": "architecture/mips-processor/source/RegisterFile/registerfile.qpf",
+    "sha256": "3cfaeeec673423dbe47a5209e0b1fa8ab85f37177c7b877e6a918f60f429f97c",
+    "bytes": 1325
+  },
+  {
+    "path": "architecture/mips-processor/source/RegisterFile/registerfile.qsf",
+    "sha256": "cd606eb0a98ce4f53748d2982f222d599142a6393ba72e993e60fa2c1eab78e7",
+    "bytes": 3887
+  },
+  {
+    "path": "architecture/mips-processor/source/RegisterFile/registerfile.v",
+    "sha256": "71018d1c682f49bdf8d3f2e24ca23b90e561661f19e6e57a1ce96a42947dfea3",
+    "bytes": 1649
+  },
+  {
+    "path": "architecture/mips-processor/source/RegisterFile/registerfile_TB.v",
+    "sha256": "0318e0fa51caf7d87da502280243da87b003a39aca43b283b38c9e01da92516b",
+    "bytes": 952
+  },
+  {
+    "path": "architecture/mips-processor/source/TB.v",
+    "sha256": "7eba874edf6acc8b1f1743027c81990f2b3e620e80ac8a24c7fc63924114dc33",
+    "bytes": 1724
+  },
+  {
+    "path": "architecture/mips-processor/source/assemblerRISC-master/_Execute.bat",
+    "sha256": "6336894235b9ab4f3942d452211b305b3adcc1e28ddadcb9bad3ed1e71a8a6dc",
+    "bytes": 36
+  },
+  {
+    "path": "architecture/mips-processor/source/assemblerRISC-master/assembler.c",
+    "sha256": "ea0699c0b8288bbe527e8c68b01a766e314c3aabac0c1c3dcaf66310e41b19ff",
+    "bytes": 13780
+  },
+  {
+    "path": "architecture/mips-processor/source/assemblerRISC-master/assembler.exe",
+    "sha256": "a35309258497a46ae27e58143e9da4aa3a446f03cf4e891c8a64daa44eb9b837",
+    "bytes": 48546
+  },
+  {
+    "path": "architecture/mips-processor/source/assemblerRISC-master/memoria_inicializada.hex",
+    "sha256": "b8d4d26a6b3946ddc5713e26a90b1c4456b70196c9678443cfdf224f8c742ef8",
+    "bytes": 21517
+  },
+  {
+    "path": "architecture/mips-processor/source/assemblerRISC-master/output.hex",
+    "sha256": "0b27a4a5aba81f0a1461bf8d9e11643b866a42ee7a83ce817ae0cfc67ce60829",
+    "bytes": 622
+  },
+  {
+    "path": "architecture/mips-processor/source/assemblerRISC-master/xxx.asm",
+    "sha256": "2187f654283ce5677ee8d83bb78546fc25618eaeb409b6a8e4326c8bb0e77d12",
+    "bytes": 2159
+  },
+  {
+    "path": "architecture/mips-processor/source/cpu.qpf",
+    "sha256": "bcd30133439f122be8efc781cfb7eb0c5db0df235bf7dec72bb8f1cfe91b3ee0",
+    "bytes": 1316
+  },
+  {
+    "path": "architecture/mips-processor/source/cpu.qsf",
+    "sha256": "31195e81ae84d3ef316f1a371aaf70c099e60001b73159e7b5bcbd40461bb056",
+    "bytes": 5145
+  },
+  {
+    "path": "architecture/mips-processor/source/cpu.v",
+    "sha256": "ff1c678f32424baf03084bb30bca6efe1c7679d90fe8a376740b47b35c69a30a",
+    "bytes": 12505
+  },
+  {
+    "path": "architecture/mips-processor/source/cpu_nativelink_simulation.rpt",
+    "sha256": "c8268f13ea28ce6d55babc9146b058bc8d1d4d17a280b8d54cde3fbbba2423ef",
+    "bytes": 1022
+  },
+  {
+    "path": "digital/fan-controller/source/CASELOG.v",
+    "sha256": "934f94c40cf8751c72b3cb8d41dee4b2a691b7166207544eedac7a5152b3f990",
+    "bytes": 2045
+  },
+  {
+    "path": "digital/fan-controller/source/DIV_GEN.v",
+    "sha256": "8fd09a4a8f9bc2cfa33b37b060e0c70f7ae43ee0cbe07433f8dc50241afc8fa8",
+    "bytes": 424
+  },
+  {
+    "path": "digital/fan-controller/source/FR_KHZ_INST.v",
+    "sha256": "2b7b69adf31ce391909ac32c295834ce3a18c3e3c7f5a0abed3dae31192d92b6",
+    "bytes": 831
+  },
+  {
+    "path": "digital/fan-controller/source/IAH.qpf",
+    "sha256": "9cb1fb3ef15aaf8c77e06a1fccf2bae901fcb44549c7e119cc49597ba06ec0b4",
+    "bytes": 1308
+  },
+  {
+    "path": "digital/fan-controller/source/IAH.qsf",
+    "sha256": "81b8517b881710613cd1fd8bb53ae11eb3dfd2de1c699a685886555b7001176a",
+    "bytes": 3645
+  },
+  {
+    "path": "digital/fan-controller/source/IAH.v",
+    "sha256": "5bdcd08f8fb8a44a65c1f257708582de8478aa24194cba5449dfb799e042d0af",
+    "bytes": 3171
+  },
+  {
+    "path": "digital/fan-controller/source/MAX_VEL_MEASURE.v",
+    "sha256": "e23153b2aa73cadc506c62ece8504030d3b3c4ce1c8cafd1da3dc8d620987d53",
+    "bytes": 460
+  },
+  {
+    "path": "digital/fan-controller/source/PROCESS_TIME_GEN.v",
+    "sha256": "172ebbf529a06f11d038cdb0f2d67091d2e8dbe3084aab97216b43ff2b44acc8",
+    "bytes": 748
+  },
+  {
+    "path": "digital/fan-controller/source/PWM_COUNTER.v",
+    "sha256": "2a7b87c7f34e48066431189c7f43d309699afc4d4b99ab36734ea07659a2bf97",
+    "bytes": 363
+  },
+  {
+    "path": "digital/fan-controller/source/PWM_MANAGEM.v",
+    "sha256": "a400e3e3de8c9496c8b2c501134849f943a3f306689051a07a8bcc6442eb8926",
+    "bytes": 1618
+  },
+  {
+    "path": "digital/fan-controller/source/PWM_STEP.v",
+    "sha256": "88b212858d91b0c5957cb630aea946ba0a4e79d181c1c2cbd58aa8327638ca79",
+    "bytes": 823
+  },
+  {
+    "path": "digital/fan-controller/source/RPM_MES.v",
+    "sha256": "08b1097f5a14c05f58c5c219c026b789e6148bed4f316aef766c31ef2ac97a79",
+    "bytes": 1768
+  },
+  {
+    "path": "digital/fan-controller/source/SIM_01.vwf",
+    "sha256": "a5e433b79c2e1714df04005c74e4e0cf798fa6b1d5b8c937f514d6c9a608ebe5",
+    "bytes": 22105
+  },
+  {
+    "path": "digital/fan-controller/source/SIM_02.vwf",
+    "sha256": "f854dfa2285aefdc187fe381515b483b00035ade69f04c025a9bdb3a19ada0d7",
+    "bytes": 27336
+  },
+  {
+    "path": "digital/fan-controller/source/SIM_03.vwf",
+    "sha256": "fdcca3e90fdc36a35ae7c0251f1fef9f3912d9591445c28e6d47903b88b28d01",
+    "bytes": 22044
+  },
+  {
+    "path": "digital/fan-controller/source/cr_ie_info.json",
+    "sha256": "631460d266540609cd32e6f3ff048f24dfe2000e26c6983344a7c94f69cd2826",
+    "bytes": 3411
+  },
+  {
+    "path": "digital/root-adder/source/v03/FullRootAdder.v",
+    "sha256": "7233176544142a62ba822048422113fa8237dea5b79ee402a1385abc3dce69dd",
+    "bytes": 563
+  },
+  {
+    "path": "digital/root-adder/source/v03/FullRootAdder_tb.v",
+    "sha256": "c900507349b4b36c66224d0f7b6997aee098a692a64aee707483792431cdc93c",
+    "bytes": 1355
+  },
+  {
+    "path": "digital/root-adder/source/v03/RootAdder.v",
+    "sha256": "a854a2abe99ab0df8d710d7ee8b04379fbbf2a2b05bd6e810d63df371c9a251f",
+    "bytes": 129
+  },
+  {
+    "path": "digital/root-adder/source/v03/RootAdderCoder.v",
+    "sha256": "41ed5b6115cd5dd03c16764cff3ff23838ec2b1b684e87c2caffd1c86fbebbbd",
+    "bytes": 4630
+  },
+  {
+    "path": "digital/root-adder/source/v03/RootAdderCoder8Bits.v",
+    "sha256": "919f3ad6cd8c4c26a4590250b39aae5fc21ac1e4e5f43430b555daac5b8ce1b4",
+    "bytes": 1104
+  },
+  {
+    "path": "digital/root-adder/source/v03/RootAdderCoder8Bits_tb.v",
+    "sha256": "a4879e16a9ec16525be6cde08f26838fc318b38a3ae3e099c9a219b323e6ab52",
+    "bytes": 429
+  },
+  {
+    "path": "digital/root-adder/source/v03/RootAdderCoder_tb.v",
+    "sha256": "2a521c9f0ed7c3e3f12c1f5b94beb0b84363ed92bd0010a1d8658eafe0170556",
+    "bytes": 668
+  },
+  {
+    "path": "digital/root-adder/source/v03/RootAdderParam.v",
+    "sha256": "d0d6dc52c55a32942a80e6690f5fb1f0122a36fe256d98db2cfa16788669f944",
+    "bytes": 12655
+  },
+  {
+    "path": "digital/root-adder/source/v03/RootAdder_tb.v",
+    "sha256": "a6b3a3ba4083b345cbdc331052df0ada61dc121da1a9a38061712b48b4018f32",
+    "bytes": 313
+  },
+  {
+    "path": "digital/root-adder/source/v03/RootAdder_v00.v",
+    "sha256": "f8cf0d30d2068d236aa82835849dbda2698138185c3d037d4cf8e9ef989c5427",
+    "bytes": 3559
+  },
+  {
+    "path": "digital/root-adder/source/v03/SignedDigitAdder32.v",
+    "sha256": "e4393589e138cf80ad890c783642fc40f14b3d4b946f7194a84375462fd530dc",
+    "bytes": 1723
+  },
+  {
+    "path": "digital/root-adder/source/v03/SignedDigitAdder32_tb.v",
+    "sha256": "e26aac95d09df6383ea40c50c272d9c8cd228a837f4dc0a439233a75627b2b61",
+    "bytes": 396
+  },
+  {
+    "path": "digital/root-adder/source/v03/_SumTest.qpf",
+    "sha256": "0e99af7e3450428ac8748f19d2918d57727eda29ff1322645e1742ab0c0bae87",
+    "bytes": 1321
+  },
+  {
+    "path": "digital/root-adder/source/v03/_SumTest.qsf",
+    "sha256": "dc3195fe1cb7b9f6c8ff3633e5f3b9365417de491f371ed9ed3493ca3823edba",
+    "bytes": 5545
+  },
+  {
+    "path": "digital/root-adder/source/v03/_SumTest_nativelink_simulation.rpt",
+    "sha256": "e45e6eb9a4d2f7509310fbe9d6a69c665a50b33308eb7e166d3748220f538a82",
+    "bytes": 2593
+  },
+  {
+    "path": "digital/root-adder/source/v03/adder_32bit.v",
+    "sha256": "c10dd4b5052d146ef5c09c167e79c4b14c55c3c74ab3d911ce8ef739a77d56bc",
+    "bytes": 749
+  },
+  {
+    "path": "digital/root-adder/source/v03/adder_32bit_tb.v",
+    "sha256": "c38355c42b09c055afc2d6e7a6a27b2c36b81890da9a31b40e1ec9bee53222d2",
+    "bytes": 853
+  },
+  {
+    "path": "digital/root-adder/source/v03/full_adder.v",
+    "sha256": "45f3d940b78044598c33fa7f8ea7dda0893b4400c8e43d7753fe48c0f9bfed3a",
+    "bytes": 162
+  },
+  {
+    "path": "digital/root-adder/source/v03/parameterized_csa.v",
+    "sha256": "16bcfa710e0e63f02159a84e809c3f0409c9828a92a06ae5fc9bd9a1a344ce57",
+    "bytes": 488
+  },
+  {
+    "path": "digital/root-adder/source/v03/parameterized_csa_tb.v",
+    "sha256": "c17d508294a5353263e478cbd0204e5a1389919971030e6d4df62bc3ea65bbea",
+    "bytes": 674
+  },
+  {
+    "path": "embedded/stm32-assembly/source/ADC_Lib.s",
+    "sha256": "a19627c7d059ddc022384e3ed85894a58015e65e2951bdca0f45adc1d4ef11f9",
+    "bytes": 2790
+  },
+  {
+    "path": "embedded/stm32-assembly/source/BCD_Converter.s",
+    "sha256": "0d12811b4d6924df2d40cd8b155a66cc4e2e4b5da188c12d66674213cdb3c716",
+    "bytes": 2055
+  },
+  {
+    "path": "embedded/stm32-assembly/source/CLKs_Enables.s",
+    "sha256": "33885f00003d2c9f8c2b2cad14b66de3a6afa01d7de07d33c4e1071be1f2b16f",
+    "bytes": 1044
+  },
+  {
+    "path": "embedded/stm32-assembly/source/DebugConfig/Target_1_STM32F103C8_1.0.0.dbgconf",
+    "sha256": "e8e0a727328839728e29631f7bc97913f0dc214e1415960551216e89cb9d77b6",
+    "bytes": 2403
+  },
+  {
+    "path": "embedded/stm32-assembly/source/Delayms.s",
+    "sha256": "b7d85a988ff76e7a5e266b181795821a993f18b7e270193b3766b44fabec3a68",
+    "bytes": 2104
+  },
+  {
+    "path": "embedded/stm32-assembly/source/EventRecorderStub.scvd",
+    "sha256": "c0bc76c307786ae399f79bf32d410f7d6c46e0ac1208cc882f60ac2649cba601",
+    "bytes": 339
+  },
+  {
+    "path": "embedded/stm32-assembly/source/Event_Update.s",
+    "sha256": "12e8fcfd4720cd89736c762134ff9555450850d4c0ce08963210c838a52ea98d",
+    "bytes": 23824
+  },
+  {
+    "path": "embedded/stm32-assembly/source/Interrup_Request_Lib.s",
+    "sha256": "fb69713c74b2b5cc8f037b294412b3e29af2ac878d6c95ac7857c1f2fafdf310",
+    "bytes": 1812
+  },
+  {
+    "path": "embedded/stm32-assembly/source/LCDUpdate.s",
+    "sha256": "67b7177f0f942dc89ac93cb18556fe5e856e7cc68d10666be94453ea27ded4b7",
+    "bytes": 10856
+  },
+  {
+    "path": "embedded/stm32-assembly/source/LCD_Invert_Lib.s",
+    "sha256": "8fcf99455da35035553ca95f87c3c0144b3dd3a12d4cedf9855254d18fc5f3e5",
+    "bytes": 21743
+  },
+  {
+    "path": "embedded/stm32-assembly/source/LCD_Lib.s",
+    "sha256": "462ba2543e976171689e048dbc24790a32d9d91d5e3a747e4797bd73d6c2da57",
+    "bytes": 6852
+  },
+  {
+    "path": "embedded/stm32-assembly/source/LCD_Updat_Aux.s",
+    "sha256": "ef13a2cb7f38db00511496c8a55b64d2505a4dae083564b3ca928e95f00a4c1d",
+    "bytes": 10343
+  },
+  {
+    "path": "embedded/stm32-assembly/source/LED_Ctrl.s",
+    "sha256": "673dde8bded3871f91f566d2a11a0658d51b9e1de3e97a283a3d9d4553fa3182",
+    "bytes": 2801
+  },
+  {
+    "path": "embedded/stm32-assembly/source/PWM_Lib.s",
+    "sha256": "82ec4fe29868b5f7020834acd09da6b8266caacb5add4e1e3235bff8d567b7d4",
+    "bytes": 3999
+  },
+  {
+    "path": "embedded/stm32-assembly/source/RTE/Device/STM32F103C8/RTE_Device.h",
+    "sha256": "c99dee23a75510370a5c9984e35c73e7fc266d21f0527a03b599e2cf59fc91e5",
+    "bytes": 65639
+  },
+  {
+    "path": "embedded/stm32-assembly/source/RTE/Device/STM32F103C8/RTE_Device.h.base@1.1.2",
+    "sha256": "c99dee23a75510370a5c9984e35c73e7fc266d21f0527a03b599e2cf59fc91e5",
+    "bytes": 65639
+  },
+  {
+    "path": "embedded/stm32-assembly/source/RTE/Device/STM32F103C8/startup_stm32f10x_md.s",
+    "sha256": "199f4aefe52f88bc782fca686f9f363a40f96523e381bc808f0a260db392c1d6",
+    "bytes": 12750
+  },
+  {
+    "path": "embedded/stm32-assembly/source/RTE/Device/STM32F103C8/startup_stm32f10x_md.s.base@1.0.1",
+    "sha256": "620c696234a2932e4b2d7b60e128171dd18ee04fdc2196bfd02290b4a0db4b39",
+    "bytes": 12509
+  },
+  {
+    "path": "embedded/stm32-assembly/source/RTE/Device/STM32F103C8/system_stm32f10x.c",
+    "sha256": "42599b96d5d72942db461dc39bb1fe8817dea894fa1add44dbdf7f58b91f741f",
+    "bytes": 36216
+  },
+  {
+    "path": "embedded/stm32-assembly/source/RTE/Device/STM32F103C8/system_stm32f10x.c.base@1.0.1",
+    "sha256": "42599b96d5d72942db461dc39bb1fe8817dea894fa1add44dbdf7f58b91f741f",
+    "bytes": 36216
+  },
+  {
+    "path": "embedded/stm32-assembly/source/RTE/_Target_1/RTE_Components.h",
+    "sha256": "4aac2e2c2756f27382bc666be0e8954ed9510ae123e6d5beb4a73e442c2ea80d",
+    "bytes": 325
+  },
+  {
+    "path": "embedded/stm32-assembly/source/SysTick_Lib.s",
+    "sha256": "fa343ea1524575fdc9d5d5e1391ec5ac1db55d8659fc8572190d1586188db923",
+    "bytes": 2424
+  },
+  {
+    "path": "embedded/stm32-assembly/source/_Final_Project.uvprojx",
+    "sha256": "aff90c80707459e9b5778ef5bd45bab6fe031cf3ea7e1deaacb30563cd801cde",
+    "bytes": 19190
+  },
+  {
+    "path": "embedded/stm32-assembly/source/_Main.s",
+    "sha256": "569aace612b2c2bec7bc6020326edc8dc788aa216a0beb80c65681542dc0b366",
+    "bytes": 1063
+  },
+  {
+    "path": "embedded/stm32-assembly/source/_STM32F103C8_Address.s",
+    "sha256": "c9a1501a765784e647edc5b7e90e685b7d4a10708dd6fd8e3fe89f7fff9e9946",
+    "bytes": 7235
+  },
+  {
+    "path": "embedded/stm32-assembly/source/_Vars.s",
+    "sha256": "a5599b3d25a04b501f759ee3f02fb6fb7ec09862398cce9e7d254d4d3903442c",
+    "bytes": 7556
+  },
+  {
+    "path": "electronics/pcb-design/source/Projeto_01/Projeto_01.kicad_pcb",
+    "sha256": "fc172e59890c7b354a4d45bc0104da9768eed6d19d4aea98c59fa191bb66ff85",
+    "bytes": 933462
+  },
+  {
+    "path": "electronics/pcb-design/source/Projeto_01/Projeto_01.kicad_pro",
+    "sha256": "0c94264e914ddb419283d3db26bfb16464548a58bc31f36428a508fa8972be84",
+    "bytes": 11459
+  },
+  {
+    "path": "electronics/pcb-design/source/Projeto_01/Projeto_01.kicad_sch",
+    "sha256": "269f722e7717cca875ed1b5edd3d587231cb845e6e8d841ff2df290124403ff4",
+    "bytes": 322139
+  },
+  {
+    "path": "electronics/pcb-design/source/Projeto_01/_Footprints/1825910-6.kicad_sym",
+    "sha256": "6374d0ecf315fda757d350d0eea894f01c882b1dee0b751d45993a366753e1d6",
+    "bytes": 4810
+  },
+  {
+    "path": "electronics/pcb-design/source/Projeto_01/_Footprints/1825910-6.step",
+    "sha256": "eed8b52f77f85b74afb714bb49698264fddd23787e4570232230becac42989e4",
+    "bytes": 325060
+  },
+  {
+    "path": "electronics/pcb-design/source/Projeto_01/_Footprints/1N5819HW-7.kicad_sym",
+    "sha256": "4562778c43ce915c7b586d6388e020f4350f55ecec91c12f9fa6e9aeb92dc4d2",
+    "bytes": 3921
+  },
+  {
+    "path": "electronics/pcb-design/source/Projeto_01/_Footprints/1N5819HW-7.step",
+    "sha256": "0365e5f98b72b91673cc0dc78852b67ffa83d31aba81a8bd87fbbce9022e3dde",
+    "bytes": 102967
+  },
+  {
+    "path": "electronics/pcb-design/source/Projeto_01/_Footprints/2023-10-25_00-30-03.kicad_sym",
+    "sha256": "94b992bc61241f9cb2af3c8d50a1283dc2436c9aab1da23d3d1744d60d6fd6f1",
+    "bytes": 12109
+  },
+  {
+    "path": "electronics/pcb-design/source/Projeto_01/_Footprints/24LC512-I_SN.kicad_sym",
+    "sha256": "324eb19ab05553e518be2a26fb4da402255df8d270e69919f4f9fde1dba3cead",
+    "bytes": 4556
+  },
+  {
+    "path": "electronics/pcb-design/source/Projeto_01/_Footprints/24LC512-I_SN.step",
+    "sha256": "2a92a6a36e692e4d4cff4829e377fab5f26b6886881c27222fb2d15170ecc375",
+    "bytes": 282791
+  },
+  {
+    "path": "electronics/pcb-design/source/Projeto_01/_Footprints/CONN5_USB1734035_TEC.kicad_mod",
+    "sha256": "487c4c5de10115127cf3b60382e66686b8a72f9e5e0aa1c85ca519f8920b36bc",
+    "bytes": 2719
+  },
+  {
+    "path": "electronics/pcb-design/source/Projeto_01/_Footprints/CUI_PJ-002A.kicad_mod",
+    "sha256": "8942b9439ab10116dc2df79c11a2450bed4ca4f30badd93d6efd859b4f7b180a",
+    "bytes": 2463
+  },
+  {
+    "path": "electronics/pcb-design/source/Projeto_01/_Footprints/DPAK_STM-L.kicad_mod",
+    "sha256": "24fe6f90a44be41570a92144a8039d77f29b73a3564760548c8bedf79f67cd79",
+    "bytes": 4861
+  },
+  {
+    "path": "electronics/pcb-design/source/Projeto_01/_Footprints/DPAK_STM-M.kicad_mod",
+    "sha256": "76eda941e2d0ad5dad7a2d0aeb09d82aa90a0db9dbcb32562c7f40775a8d304b",
+    "bytes": 4860
+  },
+  {
+    "path": "electronics/pcb-design/source/Projeto_01/_Footprints/DPAK_STM.kicad_mod",
+    "sha256": "2f09814ec1c6007770b9818684873b743a70439cdef3ee602d09e6e7ff1dddfb",
+    "bytes": 4863
+  },
+  {
+    "path": "electronics/pcb-design/source/Projeto_01/_Footprints/PJ-002A.kicad_sym",
+    "sha256": "f882dead17cd7200b3b651ac47bad44c2ec49e4b01ababdc2099f9462b03ccc2",
+    "bytes": 4443
+  },
+  {
+    "path": "electronics/pcb-design/source/Projeto_01/_Footprints/PJ-002A.step",
+    "sha256": "0cc268b790253468f31b05f8d7e298214701fd9db0f4a2c738eed913fbb12b26",
+    "bytes": 241410
+  },
+  {
+    "path": "electronics/pcb-design/source/Projeto_01/_Footprints/SOD3715X145N.kicad_mod",
+    "sha256": "4fc9d0fe66bf851e43cdc8b8ee71705f890a6d447d79047adff21bcd17487a9a",
+    "bytes": 1504
+  },
+  {
+    "path": "electronics/pcb-design/source/Projeto_01/_Footprints/SOIC127P794X203-8N.kicad_mod",
+    "sha256": "d1d6a6021faee2dac43075fc08a0a225e55ad121635612a46abeb4cdd1144092",
+    "bytes": 6107
+  },
+  {
+    "path": "electronics/pcb-design/source/Projeto_01/_Footprints/SW_1825910-6-4.kicad_mod",
+    "sha256": "8bce50433c3437e547bf0a95e7b4d84bcd1c3484ed40a2615b0beacbc8e0c904",
+    "bytes": 2034
+  },
+  {
+    "path": "electronics/pcb-design/source/Projeto_01/fp-info-cache",
+    "sha256": "86f095e017273216de166d7846452169ff9084735f35fa1c3845d5216ffa59bc",
+    "bytes": 11505
+  },
+  {
+    "path": "electronics/pcb-design/source/Projeto_01/fp-lib-table",
+    "sha256": "1837dd2856a66744c373c3b33b79f04ad3fdbbb9f727b5dbac6707be20ecc38b",
+    "bytes": 130
+  },
+  {
+    "path": "electronics/pcb-design/source/Projeto_01/sym-lib-table",
+    "sha256": "ffb4a5c4ea7d5f4c28be4965a613c28f36b9a63aacb0b5e3c72259370e20b87d",
+    "bytes": 391
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/Projeto em grupo PBLE-B_Cu.svg",
+    "sha256": "781f8e38c23267d522cd8e1276aa3504b68d04398c52d0d8b9256ace064ef989",
+    "bytes": 1298865
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/Projeto em grupo PBLE.svg",
+    "sha256": "95338adde683d924eeecba82303110e0ade6973ff29edf5439f1ee829c10a6ec",
+    "bytes": 2035917
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_Original/Projeto em grupo PBLE-20240312T142418Z-001.zip",
+    "sha256": "4e665fdc375138e2e306474ad7197dab8697ebac672beb30e84409753148b89f",
+    "bytes": 2008140
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/3D/1825910-6.stp",
+    "sha256": "bc1f4d4f866b94cea39039cd67e981c3a9acc338635a7bf62f132da667906290",
+    "bytes": 146392
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/3D/1N4001RLG.stp",
+    "sha256": "810c1ff8ec5d9f9c564574a32d479ac55180609217dfe90fb03082a05f716a69",
+    "bytes": 34817
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/3D/1N5819HW-7-F.step",
+    "sha256": "0365e5f98b72b91673cc0dc78852b67ffa83d31aba81a8bd87fbbce9022e3dde",
+    "bytes": 102967
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/3D/3-644456-2.step",
+    "sha256": "23852aa201466932007b02a028edcef77a6b71184eb4b344a0f8ce6252a619e2",
+    "bytes": 94187
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/3D/3-644456-4.step",
+    "sha256": "657287db5e1ba2873cb9e403daacbe410fcb903deb2818d7ffeed4ae769e006a",
+    "bytes": 201834
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/3D/3-644456-5.step",
+    "sha256": "b20f825e2b698f7cf9ee3de7508b18fd4bdf8f8acfcbbeca47a75c1a9aadf31e",
+    "bytes": 253832
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/3D/3-644456-9.step",
+    "sha256": "2620e1147c126676e6af3931fa3134f6b5bde2fd84485d8dd87ac8e85a50324a",
+    "bytes": 469746
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/3D/3296W-1-103RLF.stp",
+    "sha256": "38162e60dce4e17d26b018fe64753e8f326448a92c88fbf297e3dada03b994ae",
+    "bytes": 931258
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/3D/897-43-004-90-000000.stp",
+    "sha256": "a648d7fc3e6e13c1b71d7a34330cf3227ba85eb7d4ce5bee9b9cdf0b2f1de42d",
+    "bytes": 49944
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/3D/AB38T-32.768KHZ.stp",
+    "sha256": "25fd5302d5d23e837ac7b07eec8423f7b67fb5c214d9e31f21371fc48d11d616",
+    "bytes": 29701
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/3D/ATS20A.stp",
+    "sha256": "df74e07aa1a9bf5abab276c67432b40b370319ed716e3b803d53fec56b62faca",
+    "bytes": 31360
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/3D/Bornera doble.STEP",
+    "sha256": "fe4f164e4fa30d92ba69cfe984d8e5fccb78f4265c24fb2911dd921c2935708e",
+    "bytes": 379794
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/3D/F931C106KAA.stp",
+    "sha256": "97c64f53a28489873dcdfe9cd76b35c08580c400349542fd9fa0fb8fb126f34e",
+    "bytes": 123258
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/3D/LM358DG.step",
+    "sha256": "67b36c94e26c0e56d41cd0a5024ef55b6ef6b189004be798dafab7ef0c6dfac0",
+    "bytes": 427898
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/3D/LM358DR.stp",
+    "sha256": "92b7fdb99ac87c648f2d6e358ec5afc85a029466f4d9d2b2efc705eab9140bf5",
+    "bytes": 289418
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/3D/LTST-C150GKT.stp",
+    "sha256": "bb4593fbaf4dbd8ceb72f6bd204d83ae4c293cd8617b41fc290169cdc3cdb4d0",
+    "bytes": 222044
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/3D/MCP4725A0T-E_CH.stp",
+    "sha256": "4c263c7d212d268b50ce24a482999fa41cc3c87f7b2344837886eb67b81d685c",
+    "bytes": 346163
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/3D/MCP7940N-I_SN.stp",
+    "sha256": "dfb3ddfd7ef2b9f4f66d71f42b4d33fcd81b45bfb3b0e4dae1e9aa9ba1f2f02b",
+    "bytes": 433044
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/3D/P160KN-0QC15B100K.stp",
+    "sha256": "c81d792de4c23c2077cca7ec8b22b1b51a02beadda7e3de85ebe8e130fccf072",
+    "bytes": 64090
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/3D/PJ-002A--3DModel-STEP-56544.STEP",
+    "sha256": "ececfaddb8a03802b294f3c486b763f1aedc88db1aa275730777847ec36874cd",
+    "bytes": 244142
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/3D/PPTC041LFBN-RC--3DModel-STEP-56544.STEP",
+    "sha256": "ac491a9d960ce4d191bd0590d935ce2a8ae632f3062b05496d40cc5b3d012829",
+    "bytes": 298233
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/3D/PPTC091LFBN-RC--3DModel-STEP-56544.STEP",
+    "sha256": "34f6f635a5d1159bb1d83fcd605eae41ab32d2c853e079720801eb5f16e3eed7",
+    "bytes": 621852
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/3D/PPTC101LFBN-RC.stp",
+    "sha256": "20284858ad136fcf3f94407502075e7981e625bfdb56f9c31352eb418a7185ee",
+    "bytes": 539497
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/3D/SOIC20_13X7P6_MCH.step",
+    "sha256": "d92b6b2abb4b5822886c61e261aff62b4bac3ca89fa78355d351d42de4a316ba",
+    "bytes": 344398
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/3D/SS-52300-001--3DModel-STEP-56544.STEP",
+    "sha256": "b761912c4b0532cb9907f2471a389724a8e964d6453c20cb74191cd086e96072",
+    "bytes": 1071401
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Footprint.pretty/1825910_6.kicad_mod",
+    "sha256": "9898514f671eaf648ea02d5451c855c9d8837a5fbe12f5cf668d80ba2893ef5d",
+    "bytes": 3295
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Footprint.pretty/1N4001RLG.kicad_mod",
+    "sha256": "9987a25843ff4ac97123f1b607b5daa9d4f3c26bbaa65ae1cb8f3de9a8908e96",
+    "bytes": 3335
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Footprint.pretty/1N5819HW_7.kicad_mod",
+    "sha256": "5f51a89d2d58f46285369828390e90cf6563ef919d133e7576eecee90ef96370",
+    "bytes": 2426
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Footprint.pretty/3-644456-2.kicad_mod",
+    "sha256": "be0b7c0d5148bb28d509c531f6031e134c57a26cdb723a418d1ca4deebbd7b60",
+    "bytes": 3086
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Footprint.pretty/3-644456-5.kicad_mod",
+    "sha256": "a21d2dec5eacec4b766fb5d63e83b03e80f52900a8750f57a06044299ff948dd",
+    "bytes": 3516
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Footprint.pretty/3296W–1–103RLF.kicad_mod",
+    "sha256": "2fa36b2cc387028be755ca4618414cfcf17852cc7db2d34c5f619bf10b62431a",
+    "bytes": 2448
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Footprint.pretty/897_43_004_90_000000.kicad_mod",
+    "sha256": "2dbb9dc67e439b17925c24d2e6a8c07819fa53a627b76f1ed66765906aa2e7ca",
+    "bytes": 3474
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Footprint.pretty/AB38T.kicad_mod",
+    "sha256": "2d76549f0632469e4ee6fe8f25f0a006cad60eb6640420c7cfe585be39e38634",
+    "bytes": 2676
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Footprint.pretty/ATS20A.kicad_mod",
+    "sha256": "c4ed21a2a7079337fa258adc6179d4e8076df74381730ded6122ec48a1e01ec9",
+    "bytes": 3288
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Footprint.pretty/F931C106KA.kicad_mod",
+    "sha256": "9accde16a2f62fea44c02cc9622c59f12b96e2d61ad973cc565f549433d82277",
+    "bytes": 2440
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Footprint.pretty/LCD162A.kicad_mod",
+    "sha256": "4ff3d26d0b89c5cd87a0041bde3db35f6c49a9a542079cede8b83cb38fc9e68d",
+    "bytes": 7270
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Footprint.pretty/LM358DG.kicad_mod",
+    "sha256": "e1f40a694258698724b249e15abdf71c6015229055cccb837cac62321c615e0b",
+    "bytes": 3508
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Footprint.pretty/LM358DR.kicad_mod",
+    "sha256": "d79a1885441dbe0132766952acca488ac371245cee909d5be44ab0db837e29d4",
+    "bytes": 3699
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Footprint.pretty/LTST.kicad_mod",
+    "sha256": "0c9cc80d4ed151f4076712b32d0895cc9c1efb40adedfd1432c3edf053461a4b",
+    "bytes": 2372
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Footprint.pretty/MCP4725A0T.kicad_mod",
+    "sha256": "4c9f0835e91484e268be1ed5ca3f923337a967601e299de8ff9126d9be316ca0",
+    "bytes": 3368
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Footprint.pretty/MCP7940N.kicad_mod",
+    "sha256": "726af5d5672eafd692e0d49bf59f38c5c7c66a8e802bd01313695eeafeba22e2",
+    "bytes": 3641
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Footprint.pretty/P160KN0QC15B100K.kicad_mod",
+    "sha256": "b9c10fea7ca325e2f4a115382b2307b5b91829a3f37f4d29198aa32e1b78f5e5",
+    "bytes": 3882
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Footprint.pretty/PJ-002A.kicad_mod",
+    "sha256": "37a052bf6d4208b2bae2e05f78330117c74651b7dc6f4ff7e6790967bfafb597",
+    "bytes": 3906
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Footprint.pretty/PPTC101LFBN_RC.kicad_mod",
+    "sha256": "e4dcc9c209487621bfa436b3eb49b839415dd6e2d47411752bcb6b310ff9b24b",
+    "bytes": 3763
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Footprint.pretty/SOIC127P600X175-8N.kicad_mod",
+    "sha256": "4f9ee69cbbd000e34414bcf85cca5bdadd8183bef84304b3f54c93184250ac2b",
+    "bytes": 2387
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Footprint.pretty/SOP65P780X200-20N.kicad_mod",
+    "sha256": "f3dda83d1d0b22a47af28a1fb4f2462da0a6c112645fc5982100b3a298b4977f",
+    "bytes": 3169
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Footprint.pretty/TE_3-644456-4.kicad_mod",
+    "sha256": "999ae113891b9bd84045e40302077965859c631fe1453a727a3eeca0928e576b",
+    "bytes": 3394
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Footprint.pretty/TE_3-644456-9.kicad_mod",
+    "sha256": "d7f1672949e2c44b366aa5fe02bbbcc44e20bef7e1ac4fb64b441edacbb88e1e",
+    "bytes": 4108
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Footprint.pretty/mcp2200.kicad_mod",
+    "sha256": "b86566da5b7e642d552321c5c1ee8f3c9ecc8671c4ae1bc4f0c35f896d50c9f4",
+    "bytes": 19126
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/LM358.kicad_sch",
+    "sha256": "fa3fe8d48a6c853fffa19c893a73bc81e721bbe926ee0af4e397aa32dd6d2ade",
+    "bytes": 6947
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Projeto em grupo PBLE-B_Cu.gbr",
+    "sha256": "99d6fb2ddae8df1116cc2f567532b25d4f3d636a090e9d93f0d251e49c9e59db",
+    "bytes": 237064
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Projeto em grupo PBLE-B_Cu.svg",
+    "sha256": "781f8e38c23267d522cd8e1276aa3504b68d04398c52d0d8b9256ace064ef989",
+    "bytes": 1298865
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Projeto em grupo PBLE-B_Mask.gbr",
+    "sha256": "600d7c63b2e24a5b8a094d2d68fab5c66b4dd211d1c57dfbd583628dc4862b43",
+    "bytes": 3817
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Projeto em grupo PBLE-B_Paste.gbr",
+    "sha256": "f9f6df177fb1fa843a4d631980f47a02c2406ee69143bc1ccaf6620c0ee87617",
+    "bytes": 479
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Projeto em grupo PBLE-B_Silkscreen.gbr",
+    "sha256": "b4c9b50925497becdff0f06a96681075fbc73a67035cddc7ecc751e8257fa364",
+    "bytes": 480
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Projeto em grupo PBLE-Edge_Cuts.gbr",
+    "sha256": "0e998a9c04543a3d8581b8630aebfe830a640cffa6614666455fe7db64fd7497",
+    "bytes": 641
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Projeto em grupo PBLE-F_Cu.gbr",
+    "sha256": "4f504d8818eb1933d0dc0aa426c6c03526144d620ea27be06b65c1e3392f5043",
+    "bytes": 64983
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Projeto em grupo PBLE-F_Mask.gbr",
+    "sha256": "0f65e2ba1b63c84b262595244e478620584ea4dec83f3ea23b6450cae3378352",
+    "bytes": 12761
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Projeto em grupo PBLE-F_Paste.gbr",
+    "sha256": "8c942268f79bf53c50b73e9221c4ded45fde9db3037e8ec38d0d8b48a303f61c",
+    "bytes": 9498
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Projeto em grupo PBLE-F_Silkscreen.gbr",
+    "sha256": "4758ec8fc13a2acf17a5bfd0f282a60fe982b8376a91e2e8b614c7cf5737f79d",
+    "bytes": 298271
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Projeto em grupo PBLE-job.gbrjob",
+    "sha256": "5ccd5d260fb55ee795e8c95f6bcc4b5e92e879806e8b994b975363629eb24781",
+    "bytes": 2951
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Projeto em grupo PBLE.kicad_pcb",
+    "sha256": "ef55d007144d1168057bc0ae1ac4ba0e7ae1896d920da8d6bc5543c84090e846",
+    "bytes": 783354
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Projeto em grupo PBLE.kicad_pro",
+    "sha256": "561267d5f9cb09c626cc591226a25341cd605d7b73dd9b10beb0b2407eabde80",
+    "bytes": 13524
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Projeto em grupo PBLE.kicad_sch",
+    "sha256": "e3614f4b381d9ad0879b0e80ef873c22e58b5c4c1658839c24445f8796b39372",
+    "bytes": 292280
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/Projeto em grupo PBLE.svg",
+    "sha256": "95338adde683d924eeecba82303110e0ade6973ff29edf5439f1ee829c10a6ec",
+    "bytes": 2035917
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/_autosave-untitled.kicad_sch",
+    "sha256": "134ecef2cf6d69a6024f5c460224c1c0fbbcab6665a32b72ae77dd82212a72c2",
+    "bytes": 147
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/1825910-6.kicad_sym",
+    "sha256": "3e686ab0635c4a9c5cc6459e4c6a842a9f818ddde8ab9610a3a1cd9c144ffdef",
+    "bytes": 7153
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/1825910-6.lib",
+    "sha256": "075974efa806776ba0b14467187bf83f22b327d201bfb24354944b9805f92d85",
+    "bytes": 1315
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/1N5819HW-7-F.kicad_sym",
+    "sha256": "9d204a8eceb1b2207acb72e374af92cd902f609ce5b8e393e9de4a97410f2929",
+    "bytes": 3365
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/1N5819HW-7-F.lib",
+    "sha256": "d6d04b1c3fa253b9e45c03bb9030e48ede1580e87d5d23cccffc496929f7d197",
+    "bytes": 1301
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/3-644456-5.kicad_sym",
+    "sha256": "491856ea23341ca870c4fed6c95a70d4897b16b9d4edd3e26139e5ca8c6a783c",
+    "bytes": 2417
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/3-644456-5.lib",
+    "sha256": "648222b53a646771cc85e2f74b7edc11c47c1e67097bbf9bbde5b6f7e542bef5",
+    "bytes": 813
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/3296W-1-103RLF.kicad_sym",
+    "sha256": "da66a1d1b3442e9355fc4914a073ad4b54c22942ea9be67d95a4f5b46bd0ba6c",
+    "bytes": 2920
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/3296W-1-103RLF.lib",
+    "sha256": "e71a331d90c0466ad60aec6d3b9fc263436d24998b1cb47cf8950a6e457c6bb9",
+    "bytes": 1204
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/AB38T-32.768KHZ.kicad_sym",
+    "sha256": "749c66d2e5d108d76cbbf984558fb6419fbe0eef740838ffc984f1e9a34d6d7a",
+    "bytes": 2711
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/AB38T-32.768KHZ.lib",
+    "sha256": "dafde6951e2fcd051d19bfb286f6a10c93c679075dc72d1ea1314580a42b8f4f",
+    "bytes": 1140
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/ATS20A.kicad_sym",
+    "sha256": "64f5dc45a9527d60af2b59ce0e3b0d12ab15d0e0ac216b9b46e5b59dfe616e10",
+    "bytes": 2629
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/ATS20A.lib",
+    "sha256": "2abb085acf6d496b106ae17f57fbac376475fb92def95553f09cb96df4f42f23",
+    "bytes": 1083
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/F931C106KAA.kicad_sym",
+    "sha256": "8166936cb671df39f07bc947ad8d56bfd855a2948ef84996a81f997def7c8055",
+    "bytes": 3758
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/F931C106KAA.lib",
+    "sha256": "10d2b76c1a35cb9f60194f81c391fce0be662a1051924159eadf4523ab4bb753",
+    "bytes": 1302
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/LM358DG.kicad_sym",
+    "sha256": "691a46aeb71d98e742a0aaa902282d6295a305ca1f9e4cb54fedd284b5f12279",
+    "bytes": 3782
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/LM358DG.lib",
+    "sha256": "dd82d1241b5ffeaf32c9005952bbaed9bf1eb822d3af489943cb7d029313979c",
+    "bytes": 1382
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/LM358DR.lib",
+    "sha256": "161e2f322c6d84762beb0b3e35a68c791655439bb6c09252fd276ae14d88dd0b",
+    "bytes": 1798
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/LTST-C150GKT.kicad_sym",
+    "sha256": "5582f4e76021b7f39d76970cea8b782e058244cc3fc93c920d60df819f940860",
+    "bytes": 4351
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/LTST-C150GKT.lib",
+    "sha256": "bbc12ae931fce6e5de6e50fef28fb043b0a73624575dc569a4109f421ae473cd",
+    "bytes": 1463
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/MCP2200-I_SO.kicad_sym",
+    "sha256": "37472b0a591e9a53d6faf3862260f01a91c3db7133d533b59530f88974a4b619",
+    "bytes": 6034
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/MCP2200-I_SO.lib",
+    "sha256": "9607a72ba8f5bc5a730f8e1cee406316f68dd725b4c6da10e2fc6d36a91039ea",
+    "bytes": 1906
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/MCP2200-I_SS.lib",
+    "sha256": "642f399a671539ccc27f5768074290563a34b073948d3962947058b9cd249935",
+    "bytes": 1536
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/MCP4725A0T-E_CH.kicad_sym",
+    "sha256": "0a863c1dec4ce83f60d35c257f6f4acfb77164078962652311e61cc0ee1af38d",
+    "bytes": 3489
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/MCP4725A0T-E_CH.lib",
+    "sha256": "e1144d90ed535ebba4aae10490bd8b6b9aab4ad793156bbc7e549b4f70e14c28",
+    "bytes": 1344
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/MCP7940NT-I_SN.kicad_sym",
+    "sha256": "b19640a63ef7ebb6c1144da76d52f69a92a93dfd7f597faed6e5ae615c6a1fae",
+    "bytes": 2881
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/MCP7940NT-I_SN.lib",
+    "sha256": "580db94fcbfdef9133ee6ada1a6cd0cdaf8e2ec03c0f1600257516c3e0f30f3c",
+    "bytes": 879
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/OSTTA024163.kicad_sym",
+    "sha256": "24b7e3521e6714c3764d1702dd92868ac05488eb931a9ae2f3631f83337d8c43",
+    "bytes": 2644
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/OSTTA024163.lib",
+    "sha256": "9a6ed771ddf2abf36a0b2ab0cc61e3fc6545476b57edf10ec385cb97fe795ffa",
+    "bytes": 1066
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/P160KN-0QC15B100K.kicad_sym",
+    "sha256": "3c864c99fd78568bd2e3ccac2cbd8f87aff9b5af70c51b13bae694362d7b1011",
+    "bytes": 3152
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/PJ-002A.kicad_sym",
+    "sha256": "5071edd34b310be272c886dd078f1dc298954d0d7d18451307dea59701423c8d",
+    "bytes": 2842
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/PJ-002A.lib",
+    "sha256": "029fa06cd3aa1ac36d0873cd64ab39d2c28a4f154f7a7b2652d44fbdd4d096e4",
+    "bytes": 1130
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/PPTC101LFBN-RC.kicad_sym",
+    "sha256": "289f03dcae7bfc01042054eadbdb245b1addb82c786c51ef1f61584055f6ef7f",
+    "bytes": 3951
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/PPTC101LFBN-RC.lib",
+    "sha256": "c4193be192263fd1260abda732d1f1110ab4c8999f8240fee08b36608698eede",
+    "bytes": 1239
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/SOIC127P600X175-8N.kicad_mod",
+    "sha256": "4f9ee69cbbd000e34414bcf85cca5bdadd8183bef84304b3f54c93184250ac2b",
+    "bytes": 2387
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/Simbolos_1.kicad_sym",
+    "sha256": "88a286b07f39760b983156fc5c6c888a3435790046efc84f1536c253b7505716",
+    "bytes": 49956
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/a-simbolos/simbolos.kicad_sym",
+    "sha256": "8aa06b8d75e724764392ce04329687df16dce1e3f62a678a303e94ce5b051fa6",
+    "bytes": 60667
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/fp-info-cache",
+    "sha256": "8d3c0458af4094000f5a5a84ad78d9fc3a0ec81d232954fd9d928f0786e8512c",
+    "bytes": 3195734
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/fp-lib-table",
+    "sha256": "833dc702a21c642806b9f5bdc7dae1acb866c6611ba843cf25561d00614a7dcc",
+    "bytes": 118
+  },
+  {
+    "path": "electronics/pcb-firmware/source/kicad/_Projeto_PBLE02_Corrigido/sym-lib-table",
+    "sha256": "32baa15522ffc06157c8cd7b5157a00185022c51523b80c36f99a2548f55f6de",
+    "bytes": 131
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/DataStructList.c",
+    "sha256": "adf1baa989a582aa8b1a5408994000317bd5741fb7b306fe80323463b22e8414",
+    "bytes": 1564
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/DataStructList.h",
+    "sha256": "4cbaa41a6053b81809a04a7736ca0384a1e8a62b5fb3f99b00ff92fcc61010a0",
+    "bytes": 1816
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/Makefile",
+    "sha256": "7738bd127c11283e0b838075e6c48d2cf924a86637263e4b663b19e2c30deb95",
+    "bytes": 3381
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/adc.c",
+    "sha256": "00c5b857bd82dee2cf3b57b45d14e78eb918244dd6157c00954eb9cd2b1e8c39",
+    "bytes": 1848
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/adc.h",
+    "sha256": "109e941ea4af5aaa9e47f2e5d21985e2905861f4f6d5c92085cb4073e322c71e",
+    "bytes": 1114
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/bits.h",
+    "sha256": "e3283e76737abf4cd38c315b49becee79f4d175edd73b5bece04b8d4b1a9d942",
+    "bytes": 273
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/config.h",
+    "sha256": "d7b47c38abdfbef6f2420e3444dc36e49f2cbcbb402b033e66e3ed6beabac951",
+    "bytes": 1547
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/defmplabxtrace.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/defmplabxtrace.log.inx",
+    "sha256": "22a5ed70f1e9211ad6850a672ca30463600997025be7b9180d87f0c6eeeb562b",
+    "bytes": 25
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/ds1307.c",
+    "sha256": "e9fd2335ebecc1192f3280e31a3c667b823f6dee28d946f71aa2f062420f8551",
+    "bytes": 1646
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/ds1307.h",
+    "sha256": "19308e51ff11c84dd96055f36d5d2492a68aa1e77fc4e586fb112e3ac3304e8e",
+    "bytes": 1735
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/event.c",
+    "sha256": "bd693eb795aa389352920eeb3a2bf475739770f2e7482756ba7bb039709dd2c1",
+    "bytes": 6294
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/event.h",
+    "sha256": "0566b63c6b8b9b97bbe6a928b3c6e37d743563a74ea2d21f74a8b07be0f47a63",
+    "bytes": 308
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/i2c.c",
+    "sha256": "f0612c6661ac9fdea3995fbac1a012f55819e1164d58cdc47ede6c8050668ec9",
+    "bytes": 3111
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/i2c.h",
+    "sha256": "d51a1656f9c9a5a845a281549e87c1740d1ab51cb7749dce0fa58039475d2c83",
+    "bytes": 233
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/keypad.c",
+    "sha256": "7d1c54aa4037ff3bf0b035eb45cf0bdd6b5a7e3b92cf023254399fc9430c6358",
+    "bytes": 1992
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/keypad.h",
+    "sha256": "35199833f2d61ba016652c08162dcc3f4751a3d3053f95306b227e4ea2c635f4",
+    "bytes": 1162
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/lcd.c",
+    "sha256": "a54c2b2a898d0c4e8a225ddd9f19862a1590889e894a052482dc6a90c779e6a7",
+    "bytes": 22816
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/lcd.h",
+    "sha256": "c9aebaed3338ff47fec462f97daca0ee779f904d84a5f6e9911158b68d232f5f",
+    "bytes": 1906
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/led.c",
+    "sha256": "4dca5c51554e90cc329e34a8e429915612c0b6e6feee2ed156f8860f7768eaeb",
+    "bytes": 255
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/led.h",
+    "sha256": "1b9ea5e5a55dcf950c93dc6fbe0e66078d04811b59d4a4d6a6efefa07b030589",
+    "bytes": 213
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/main.c",
+    "sha256": "3b27ca68a0dee13b86b841dea88bafb915ed30472212169a2411301ef6237a69",
+    "bytes": 711
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/nbproject/Makefile-default.mk",
+    "sha256": "a7e7513ebbec0a93cd71b41e98acb0d8325def26d29b029f8baad1c3a6bf808f",
+    "bytes": 29411
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/nbproject/Makefile-genesis.properties",
+    "sha256": "a36c7e134457fdbfccc28094535f1245bc096ecef9978be14db7a23c8cb7495c",
+    "bytes": 726
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/nbproject/Makefile-impl.mk",
+    "sha256": "e943ee4d46f3b045d3443365a7251de90b5dac7c64c898d8a83328c7a6b0e97f",
+    "bytes": 1945
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/nbproject/Makefile-local-default.mk",
+    "sha256": "230e99674d449cfd43d5a7c753d42db8044f46b28276cd2098caedf4df25942f",
+    "bytes": 1971
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/nbproject/Makefile-variables.mk",
+    "sha256": "e4b10d4bbac5afa5a8c357635cf8da6236c226f728c40690c9bdc11bf7f2dd0c",
+    "bytes": 267
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/nbproject/Package-default.bash",
+    "sha256": "ad70592fe3e8014e4c799f18a7276249f28b5bc4f217b2c179c940204de1d806",
+    "bytes": 1393
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/nbproject/configurations.xml",
+    "sha256": "ad6cc9e305553f6ae50b34aceab4768482d8befab7de269a5a7d0a0e78d6e1fb",
+    "bytes": 15109
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/nbproject/project.xml",
+    "sha256": "9e55bab3333f52aa7ce85244cb44637c5b34cd3f4573892b459ac6078cb3089b",
+    "bytes": 1152
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/output.c",
+    "sha256": "d33c4d700ac751dd7a91c978b8ba79bd96094928b0c04b77e9a88444d63bb2ab",
+    "bytes": 9045
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/output.h",
+    "sha256": "7a9a2d28aedf455f8c5404bb06794cb2569c1dd8f4df272bca882b8c6f92a4bb",
+    "bytes": 231
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/pic18f4520.h",
+    "sha256": "321fb34c68312a40c51009c0e296046767f49b3411206646efee5b790685a3f7",
+    "bytes": 3894
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/pic18f4550.h",
+    "sha256": "1f64d0ea38611dbb8001838d064218c886e403dfed7be01ffa1e524864c9116b",
+    "bytes": 3731
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/pwm.c",
+    "sha256": "4bd816586790e76a1b5c8c1367014d06528e3860ed3d0a73a826eab0883ac0b7",
+    "bytes": 2399
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/pwm.h",
+    "sha256": "09071ca45b65206649e56f343765bfe335a2b95aa93a5293b04120bb6517e98c",
+    "bytes": 1229
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/serial.c",
+    "sha256": "4e3e1287fa901e793ee61f178aa12efcde101dbb9a5d3217a99b72e5315b8dcb",
+    "bytes": 2783
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/serial.h",
+    "sha256": "0faff9a50f481bde3574a557c4d6b9bf93aa9fc040646e2c5613c5efd9142f38",
+    "bytes": 1293
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/stateMachine.c",
+    "sha256": "2fd9793ea6aa6badccf6775a4863230240d33b953364214e3b326e92cad3f3c1",
+    "bytes": 26078
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/stateMachine.h",
+    "sha256": "c44a4640cb174150b5a67564180fe0de4be3514b837ded3b2fc77c91ce982ebc",
+    "bytes": 661
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/timer.c",
+    "sha256": "10c17670c1e007eb00804021b0f0c2286bbd1ea644c658b40c56a44dd87de2c0",
+    "bytes": 1798
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/timer.h",
+    "sha256": "6d9a77ce47dcf4e1c37c3432bf9290dae00a1bd75aff37650d07c1b679baa27e",
+    "bytes": 1201
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/var.c",
+    "sha256": "7b737e26597c3da690c0600d4769b26e59a41da8deec07fa76fecf9d08385fe3",
+    "bytes": 6439
+  },
+  {
+    "path": "electronics/pcb-firmware/source/mplab/ProjetoPBLE.X/var.h",
+    "sha256": "7fec331d6cfe09ac327262de6b9d5290a4c09c263ee84b2b84bad375aeff7ecf",
+    "bytes": 1987
+  },
+  {
+    "path": "communications/industrial-transceiver/source/firmware/Makefile",
+    "sha256": "7738bd127c11283e0b838075e6c48d2cf924a86637263e4b663b19e2c30deb95",
+    "bytes": 3381
+  },
+  {
+    "path": "communications/industrial-transceiver/source/firmware/_Main.c",
+    "sha256": "dc702ef195fdc49340beda65141d594160402b91129947d34c487525ba80d4aa",
+    "bytes": 714
+  },
+  {
+    "path": "communications/industrial-transceiver/source/firmware/adc.c",
+    "sha256": "bbc9be984bd1df0069f77941dcedc423067b478769de72477a847524dbee7f98",
+    "bytes": 1629
+  },
+  {
+    "path": "communications/industrial-transceiver/source/firmware/adc.h",
+    "sha256": "0aaeabd4d54dcd189b647673abce946b900d78d2e1f8176affc9db424aecfba9",
+    "bytes": 1123
+  },
+  {
+    "path": "communications/industrial-transceiver/source/firmware/config.h",
+    "sha256": "cef4c1dd1091dcc4c27276ac779accfa6acf45e808935461107fa981b110e0a0",
+    "bytes": 2102
+  },
+  {
+    "path": "communications/industrial-transceiver/source/firmware/defmplabxtrace.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "communications/industrial-transceiver/source/firmware/defmplabxtrace.log.inx",
+    "sha256": "22a5ed70f1e9211ad6850a672ca30463600997025be7b9180d87f0c6eeeb562b",
+    "bytes": 25
+  },
+  {
+    "path": "communications/industrial-transceiver/source/firmware/nbproject/Makefile-default.mk",
+    "sha256": "b6333920b64312d896238d274cb61bd3e48c91fac48fad19d51e434556652316",
+    "bytes": 9694
+  },
+  {
+    "path": "communications/industrial-transceiver/source/firmware/nbproject/Makefile-genesis.properties",
+    "sha256": "5bd7ba4a90ff3b752135629f265b28834c7038a950b2378cb294593a78508f7d",
+    "bytes": 749
+  },
+  {
+    "path": "communications/industrial-transceiver/source/firmware/nbproject/Makefile-impl.mk",
+    "sha256": "4d9db9f976ef55591078d6a4a70b42eced740f419cd51c8b601b0a21672a90a5",
+    "bytes": 1939
+  },
+  {
+    "path": "communications/industrial-transceiver/source/firmware/nbproject/Makefile-local-default.mk",
+    "sha256": "d44f5df9283af63cac451a2551a21570d702494d11d0d9e84d99fa0aae479846",
+    "bytes": 2219
+  },
+  {
+    "path": "communications/industrial-transceiver/source/firmware/nbproject/Makefile-variables.mk",
+    "sha256": "366303039f0b45084a8fbcdce1f540ae212294a4a71541e5f44322c8f7ed32e5",
+    "bytes": 255
+  },
+  {
+    "path": "communications/industrial-transceiver/source/firmware/nbproject/configurations.xml",
+    "sha256": "acf158b898521a5e3b08a7a079f9f52f61ac92bf811acc6f6147ad375a52696f",
+    "bytes": 15241
+  },
+  {
+    "path": "communications/industrial-transceiver/source/firmware/nbproject/project.xml",
+    "sha256": "5e9c1cb4d9c233ac7cdecfae7f6a9ba23f4f81aa090673befea2db930a7a4bf2",
+    "bytes": 983
+  },
+  {
+    "path": "communications/industrial-transceiver/source/firmware/pic18f4520.h",
+    "sha256": "78168bb40068b41f284f917a4d804c0220b687e7f05d9122d4425323663db895",
+    "bytes": 4141
+  },
+  {
+    "path": "communications/industrial-transceiver/source/firmware/pwm.c",
+    "sha256": "bf6d0a7cd664521d178f018cda513db217170d135358db44c7b19b6756c39caf",
+    "bytes": 2307
+  },
+  {
+    "path": "communications/industrial-transceiver/source/firmware/pwm.h",
+    "sha256": "10eac3e1317153cacc0c03caf02c4025c26899bdd3b3da30435b550abff6c5cc",
+    "bytes": 1224
+  },
+  {
+    "path": "communications/industrial-transceiver/source/hardware/Esquema_Projeto.kicad_pcb",
+    "sha256": "caa7ec9394d475416e3987d82ccd1e6c80c7539d2de5359c23551d475b88325f",
+    "bytes": 78
+  },
+  {
+    "path": "communications/industrial-transceiver/source/hardware/Esquema_Projeto.kicad_pro",
+    "sha256": "02e983bbf1969bdc3fc52c2e853fe26b80762775ffc9e45819e0997f3587b20b",
+    "bytes": 7642
+  },
+  {
+    "path": "communications/industrial-transceiver/source/hardware/Esquema_Projeto.kicad_sch",
+    "sha256": "65f5a5101845f7f9570c6c45d443084dc81a93b68b580670c39027e4de81cff0",
+    "bytes": 80546
+  },
+  {
+    "path": "communications/industrial-transceiver/source/hardware/Esquema_Projeto.svg",
+    "sha256": "625de6bdd33c9425dcc4fd9183f0e743cdd6ca42a8446dde04b6cb6012a190b3",
+    "bytes": 346675
+  },
+  {
+    "path": "communications/industrial-transceiver/source/hardware/_Libs/2N3904.lib",
+    "sha256": "439d05f5e6ea4683d0685bc8bf618b5836b56167d36aa1b672131bc1af955083",
+    "bytes": 236
+  },
+  {
+    "path": "communications/industrial-transceiver/source/hardware/_Libs/78L05.lib",
+    "sha256": "ece1544e4f1401202fb2ce9dbad61e1637919a928f237367267382b55f956bc4",
+    "bytes": 3675
+  },
+  {
+    "path": "communications/industrial-transceiver/source/hardware/_Libs/LM358.lib",
+    "sha256": "2dce283a2b5b7171c35cc2fcf5210f55505d083ccdd9ad283a039f1001763abd",
+    "bytes": 3015
+  },
+  {
+    "path": "communications/industrial-transceiver/source/hardware/_Libs/MCP6001.LIB",
+    "sha256": "0ec7e56d10412e3942112f05511f8ba3d9501faf74858f04dd5220c0355a6a7f",
+    "bytes": 3027
+  },
+  {
+    "path": "communications/industrial-transceiver/source/hardware/_Libs/lmx58_lm2904.lib",
+    "sha256": "467a3e573420d1f5a21fab57b76be0e13073e854f609a73459a191958e314726",
+    "bytes": 12026
+  },
+  {
+    "path": "communications/industrial-transceiver/source/simulation/Esquema_Projeto.kicad_pcb",
+    "sha256": "caa7ec9394d475416e3987d82ccd1e6c80c7539d2de5359c23551d475b88325f",
+    "bytes": 78
+  },
+  {
+    "path": "communications/industrial-transceiver/source/simulation/Esquema_Projeto.kicad_pro",
+    "sha256": "02e983bbf1969bdc3fc52c2e853fe26b80762775ffc9e45819e0997f3587b20b",
+    "bytes": 7642
+  },
+  {
+    "path": "communications/industrial-transceiver/source/simulation/Esquema_Projeto.kicad_sch",
+    "sha256": "d730c610672f6c2d70c5d785062981e8066e70b3352a63f784aa0e6c8f950c57",
+    "bytes": 47351
+  },
+  {
+    "path": "communications/industrial-transceiver/source/simulation/Esquema_Projeto.svg",
+    "sha256": "625de6bdd33c9425dcc4fd9183f0e743cdd6ca42a8446dde04b6cb6012a190b3",
+    "bytes": 346675
+  },
+  {
+    "path": "communications/industrial-transceiver/source/simulation/_Libs/2N3904.lib",
+    "sha256": "439d05f5e6ea4683d0685bc8bf618b5836b56167d36aa1b672131bc1af955083",
+    "bytes": 236
+  },
+  {
+    "path": "communications/industrial-transceiver/source/simulation/_Libs/78L05.lib",
+    "sha256": "ece1544e4f1401202fb2ce9dbad61e1637919a928f237367267382b55f956bc4",
+    "bytes": 3675
+  },
+  {
+    "path": "communications/industrial-transceiver/source/simulation/_Libs/LM358.lib",
+    "sha256": "2dce283a2b5b7171c35cc2fcf5210f55505d083ccdd9ad283a039f1001763abd",
+    "bytes": 3015
+  },
+  {
+    "path": "communications/industrial-transceiver/source/simulation/_Libs/MCP6001.LIB",
+    "sha256": "0ec7e56d10412e3942112f05511f8ba3d9501faf74858f04dd5220c0355a6a7f",
+    "bytes": 3027
+  },
+  {
+    "path": "communications/industrial-transceiver/source/simulation/_Libs/lmx58_lm2904.lib",
+    "sha256": "467a3e573420d1f5a21fab57b76be0e13073e854f609a73459a191958e314726",
+    "bytes": 12026
+  }
+]

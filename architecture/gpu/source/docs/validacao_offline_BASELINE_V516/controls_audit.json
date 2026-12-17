@@ -1,0 +1,22 @@
+{
+  "status": "PASS_OFFLINE",
+  "bin_sha256": "5a17aa242facc82357b4594dbe8536d46b0f5d6c445ea568d8a18a73b446386b",
+  "pin_assignments": "PASS",
+  "rotation_radius_by_model": {
+    "21": 2.3584257325672047,
+    "22": 2.220929002639577,
+    "23": 4.169640560622121
+  },
+  "mechanical_min_z": {
+    "21": 3.75,
+    "22": 3.75,
+    "23": 4.5
+  },
+  "min_depth_conservative": {
+    "21": 1.3815742674327953,
+    "22": 1.519070997360423,
+    "23": 0.3203594393778786
+  },
+  "rtl_simulation": "PENDING",
+  "timing": "PENDING"
+}

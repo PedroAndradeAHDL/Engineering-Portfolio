@@ -1,0 +1,75 @@
+SVSEED default: 1
+xcelium> 
+xcelium> source /apps/cds/XCELIUM2409/tools/xcelium/files/xmsimrc
+xcelium> source /apps/cds/XCELIUM2409/tools/methodology/UVM/CDNS-1.1d/additions/sv/files/tcl/uvm_sim.tcl
+xcelium> run 
+----------------------------------------------------------------
+CDNS-UVM-1.1d (24.09-s001)
+(C) 2007-2013 Mentor Graphics Corporation
+(C) 2007-2013 Cadence Design Systems, Inc.
+(C) 2006-2013 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+<message ctxt="reporter" kind="UVM_INFO" id="RNTST" location=":0" verbosity="UVM_LOW" time="0">UVM_INFO @ 0: reporter [RNTST] Running test uArch_test...
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:54" verbosity="UVM_NONE" time="865">UVM_INFO tb/uArch_scoreboard.sv(54) @ 865: uvm_test_top.env.sb [SCOREBOARD] MATCH OK[0]: 0001199a
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:54" verbosity="UVM_NONE" time="1215">UVM_INFO tb/uArch_scoreboard.sv(54) @ 1215: uvm_test_top.env.sb [SCOREBOARD] MATCH OK[1]: 478ccd00
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:54" verbosity="UVM_NONE" time="1235">UVM_INFO tb/uArch_scoreboard.sv(54) @ 1235: uvm_test_top.env.sb [SCOREBOARD] MATCH OK[2]: 00028000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:54" verbosity="UVM_NONE" time="1245">UVM_INFO tb/uArch_scoreboard.sv(54) @ 1245: uvm_test_top.env.sb [SCOREBOARD] MATCH OK[3]: 48200000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:54" verbosity="UVM_NONE" time="1265">UVM_INFO tb/uArch_scoreboard.sv(54) @ 1265: uvm_test_top.env.sb [SCOREBOARD] MATCH OK[4]: fffc4000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:54" verbosity="UVM_NONE" time="1275">UVM_INFO tb/uArch_scoreboard.sv(54) @ 1275: uvm_test_top.env.sb [SCOREBOARD] MATCH OK[5]: c8700000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:54" verbosity="UVM_NONE" time="1395">UVM_INFO tb/uArch_scoreboard.sv(54) @ 1395: uvm_test_top.env.sb [SCOREBOARD] MATCH OK[6]: 00042000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:54" verbosity="UVM_NONE" time="1405">UVM_INFO tb/uArch_scoreboard.sv(54) @ 1405: uvm_test_top.env.sb [SCOREBOARD] MATCH OK[7]: 48840000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:54" verbosity="UVM_NONE" time="1415">UVM_INFO tb/uArch_scoreboard.sv(54) @ 1415: uvm_test_top.env.sb [SCOREBOARD] MATCH OK[8]: 37800000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:54" verbosity="UVM_NONE" time="1435">UVM_INFO tb/uArch_scoreboard.sv(54) @ 1435: uvm_test_top.env.sb [SCOREBOARD] MATCH OK[9]: 3f8ccd00
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:54" verbosity="UVM_NONE" time="1445">UVM_INFO tb/uArch_scoreboard.sv(54) @ 1445: uvm_test_top.env.sb [SCOREBOARD] MATCH OK[10]: 40200000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:54" verbosity="UVM_NONE" time="1455">UVM_INFO tb/uArch_scoreboard.sv(54) @ 1455: uvm_test_top.env.sb [SCOREBOARD] MATCH OK[11]: c0700000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:54" verbosity="UVM_NONE" time="1465">UVM_INFO tb/uArch_scoreboard.sv(54) @ 1465: uvm_test_top.env.sb [SCOREBOARD] MATCH OK[12]: 40840000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:54" verbosity="UVM_NONE" time="1475">UVM_INFO tb/uArch_scoreboard.sv(54) @ 1475: uvm_test_top.env.sb [SCOREBOARD] MATCH OK[13]: 40666680
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:54" verbosity="UVM_NONE" time="1485">UVM_INFO tb/uArch_scoreboard.sv(54) @ 1485: uvm_test_top.env.sb [SCOREBOARD] MATCH OK[14]: be199800
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:54" verbosity="UVM_NONE" time="1495">UVM_INFO tb/uArch_scoreboard.sv(54) @ 1495: uvm_test_top.env.sb [SCOREBOARD] MATCH OK[15]: 407e6680
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:54" verbosity="UVM_NONE" time="1525">UVM_INFO tb/uArch_scoreboard.sv(54) @ 1525: uvm_test_top.env.sb [SCOREBOARD] MATCH OK[16]: 00000003
+====================================
+TESTE FINALIZADO COM SUCESSO :)
+====================================
+<message ctxt="reporter" kind="UVM_INFO" id="TEST_DONE" location="/apps/cds/XCELIUM2409/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_objection.svh:1268" verbosity="UVM_LOW" time="2785">UVM_INFO /apps/cds/XCELIUM2409/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_objection.svh(1268) @ 2785: reporter [TEST_DONE] 'run' phase is ready to 
+<message ctxt="reporter" kind="UVM_INFO" id="TEST_DONE" location="/apps/cds/XCELIUM2409/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_objection.svh:1268" verbosity="UVM_LOW" time="2785">proceed to the 'extract' phase
+
+
+--- UVM Report catcher Summary ---
+
+
+Number of demoted UVM_FATAL reports  :    0
+Number of demoted UVM_ERROR reports  :    0
+Number of demoted UVM_WARNING reports:    0
+Number of caught UVM_FATAL reports   :    0
+Number of caught UVM_ERROR reports   :    0
+Number of caught UVM_WARNING reports :    0
+
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   19
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[RNTST]     1
+[SCOREBOARD]    17
+[TEST_DONE]     1
+Simulation complete via $finish(1) at time 2785 NS + 49
+/apps/cds/XCELIUM2409/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_root.svh:457     $finish;
+xcelium> 
+

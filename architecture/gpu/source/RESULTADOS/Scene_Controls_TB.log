@@ -1,0 +1,25 @@
+Reading C:/intelFPGA_lite/18.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -onfinish stop -t 1ps -lib work_gpu -L altera_mf_ver Scene_Controls_TB -do "onerror {quit -code 1}; run -all; quit -f" 
+# Start time: 11:39:25 on Dec 04,2026
+# Loading sv_std.std
+# Loading work_gpu.Scene_Controls_TB
+# Loading work_gpu.Control_Switch_Sync
+# Loading work_gpu.Scene_Controller
+# Loading work_gpu.Button_Pulse
+# ** Warning: (vsim-3017) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Scene_Controls_TB.v(37): [TFMPC] - Too few port connections. Expected 29, found 28.
+#    Time: 0 ps  Iteration: 0  Instance: /Scene_Controls_TB/dut File: C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/scene/Scene_Controller.v
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Scene_Controls_TB.v(37): [TFMPC] - Missing connection for port 'profile_scene_events'.
+# onerror {quit -code 1}
+#  Warning: onerror command for use within macro
+#  run -all
+# PASS_CONTROLS repeat reverse wrap speed zoom axis frame_commit reset
+# ** Note: $stop    : C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Scene_Controls_TB.v(138)
+#    Time: 18650 ns  Iteration: 1  Instance: /Scene_Controls_TB
+# Break in Module Scene_Controls_TB at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Scene_Controls_TB.v line 138
+# Stopped at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Scene_Controls_TB.v line 138
+#  quit -f
+# End time: 11:39:26 on Dec 04,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 2

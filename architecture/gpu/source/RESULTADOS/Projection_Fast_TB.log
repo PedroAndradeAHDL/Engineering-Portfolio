@@ -1,0 +1,25 @@
+Reading C:/intelFPGA_lite/18.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -onfinish stop -t 1ps -lib work_gpu -L altera_mf_ver Projection_Fast_TB -do "onerror {quit -code 1}; run -all; quit -f" 
+# Start time: 11:39:27 on Dec 04,2026
+# Loading sv_std.std
+# Loading work_gpu.Projection_Fast_TB
+# Loading work_gpu.div_q_fixed_parallel
+# Loading work_gpu.fixed_point_division
+# Loading work_gpu.Vertex_Projector
+# Loading work_gpu.mul_q_fixed_parallel
+# Loading work_gpu.mul_full_parallel
+# Loading work_gpu.fixed_point_product
+# onerror {quit -code 1}
+#  Warning: onerror command for use within macro
+#  run -all
+# PASS_PROJECTION_FAST exact_q_r_round flags throughput reset
+# ** Note: $stop    : C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Projection_Fast_TB.v(125)
+#    Time: 48840 ns  Iteration: 1  Instance: /Projection_Fast_TB
+# Break in Module Projection_Fast_TB at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Projection_Fast_TB.v line 125
+# Stopped at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Projection_Fast_TB.v line 125
+#  quit -f
+# End time: 11:39:28 on Dec 04,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0

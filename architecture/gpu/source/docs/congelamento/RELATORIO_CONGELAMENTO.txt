@@ -1,0 +1,41 @@
+GPU V5.17.0 — CONGELAMENTO FINAL DO RTL | 04/12/2026
+
+IDENTIFICAÇÃO
+DE2i-150, EP4CGX150DF31C7, Quartus/ModelSim 18.1.
+Seed 2, perfil P1, GPU 60 MHz / PHY 110 MHz / VGA 40 MHz, 16 vias, RGB332, Z9.
+25 modelos de apresentação + 10 modelos sintéticos; catálogos alternativos via SW16.
+O usuário já relatou validação física da SOF e POF; não foi realizado novo teste físico neste ambiente.
+
+LIMPEZA
+Entrada: GPU_V517.rar, SHA256 e763c6068cc15d43c3596daf6b002cd0cc4e05a1559a44475c3788eb9c87227f.
+514 arquivos extraídos e conferidos pelo CRC original do RAR.
+Removidos 60 arquivos temporários/metadados (35,532,943 bytes): incremental_db, work_gpu, __pycache__, desktop.ini.
+Relação individual e hashes dos removidos em docs/congelamento/arquivos_removidos.json.
+RTL, testbenches, QSF, SDC, scripts existentes, arquivos de dados, SOF e todos os relatórios e logs técnicos preservados byte a byte (exceto desktop.ini).
+66/66 arquivos RTL idênticos também à candidata V5.17.0 original; os dois TBs corrigidos são idênticos aos patches Adaptive Raster e Animation Prefetch.
+Restauradas as três BINs ausentes em assets a partir da BIN combinada original, com SHA256 idênticos aos registrados no candidate.json.
+As duas BINs individuais ficam em assets/; a combinada também em GRAVACAO_FPGA/.
+SOF preservada com nome original para manter compatibilidade com scripts.
+POF V5.17.0 NÃO estava no RAR: deve ser arquivada separadamente a partir do arquivo fisicamente aprovado. Não foi gerada nem substituída por uma POF de versão anterior.
+LEIA_PRIMEIRO.md e LEIA_ME_V517.md atualizados; versões históricas e manifesto antigo arquivados em docs/congelamento. Instruções originais de gravação preservadas.
+
+AUDITORIA LOCAL (cópia de trabalho, não alterou RESULTADOS originais)
+PASS_STRUCTURE: 66 módulos alcançáveis, 42 TBs, 553 atribuições de placa.
+PASS_BENCHMARK_BIN: reconstrução exata da imagem sintética e combinada.
+PASS_BENCHMARK_OFFLINE: 106.000 faces, 10 modelos.
+PASS_ASSETS_AUDIT: 90.590 faces, 25 modelos, 260 tracks, 24.632 registros de pose, 2.804.448 instâncias de vértices, 2.118 vetores.
+42/42 status individuais PASS nos logs históricos: 41 na regressão integral e Animation_TB após correção exclusiva do TB. SIM_STATUS.txt permanece FALHA (histórico); SIM_ANIMATION_ONLY_STATUS.txt PASS. Não confundir aprovação acumulada com uma regressão única 42/42.
+STA histórico: setup mínimo +0,052 ns; hold mínimo +0,095 ns; 612 verificações específicas, 0 negativas/ausentes; 125 verificações IO packing, 0 falhas. Modelo PCB hipotético; não é signoff elétrico.
+Fitter histórico: 97.085 LEs, 652 M9K, 5.601.188 bits de memória, 442 multiplicadores 9-bit, 2 PLLs.
+Não foram executados ModelSim nem Quartus novamente (ferramentas indisponíveis). Os relatórios originais não foram alterados para declarar novas aprovações.
+
+INTEGRIDADE E REPRODUTIBILIDADE
+SOF SHA256 504cea8648574d92dacfc78cd2feab9764b2df0b3a24904b89b549f62979d0b3
+BIN original SHA256 5a17aa242facc82357b4594dbe8536d46b0f5d6c445ea568d8a18a73b446386b
+BIN benchmark SHA256 dad9e36af19be82343834c23662d2f6e24f8f571b39ab24157d66a222b9f3d94
+BIN combinada SHA256 1cf0d08afa88d9db243d530860622a56accb93b792262c44b70cf3956954ced2
+Fingerprint de fontes atual: 24ee84c8a883511dcb66cd929b97feb720b3fb9e67a2a41f11633d9ea3bde983
+Fingerprint histórico Quartus: 1ce70288ebe5d09caa40d1ca21917f2e1c371617bcf5bcd5f229908ff60b5bd4
+Fingerprint histórico Animation_TB: 1e7e2cabed02e1ceb242d887e1ffdc9ac9b1dbdd950be81d791b6e8e8a5c23d0
+A assinatura global inclui testbenches e arquivos auxiliares (inclusive desktop.ini quando presentes), portanto não coincide com os registros anteriores após as correções e limpeza. A causa exata de todas as diferenças históricas não foi reconstruída. Os checksums antigos não foram reescritos dentro dos registros de aprovação. As proteções de 03_PREPARAR_FLASH e 22_RECOMPILAR_SEED permanecem intactas; podem bloquear o reuso da aprovação antiga. Para novo build, use uma cópia, execute 23_VALIDAR_TUDO_MODELSIM.bat e depois 02_COMPILAR_QUARTUS.bat e 03_PREPARAR_FLASH.bat, se os testes e timing passarem. Não use o fluxo de recompilação por seed para reutilizar o status agregado antigo.
+SHA256SUMS.txt é o manifesto da distribuição congelada, distinto do fingerprint de compilação. Execute python verificar_congelamento.py antes de qualquer execução. A verificação não altera arquivos. Mantenha esta distribuição como arquivo de referência e execute BATs em outra cópia, pois eles modificam RESULTADOS e podem substituir arquivos de programação.

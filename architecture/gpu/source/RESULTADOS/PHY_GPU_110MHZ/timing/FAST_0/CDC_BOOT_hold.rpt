@@ -1,0 +1,126 @@
+----------------
+; Command Info ;
+----------------
+Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.377 
+
+Tcl Command:
+    report_timing -hold -file C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/CDC_BOOT_hold.rpt -from [get_registers {Scene_Render_System:u_demo|Asset_System:Gen_BootSystem.u_boot_system|g_boot_cdc.done_meta}] -to [get_registers {Scene_Render_System:u_demo|Asset_System:Gen_BootSystem.u_boot_system|g_boot_cdc.done_sync}] -npaths 1 -detail full_path
+
+Options:
+    -from [get_registers {Scene_Render_System:u_demo|Asset_System:Gen_BootSystem.u_boot_system|g_boot_cdc.done_meta}] 
+    -to [get_registers {Scene_Render_System:u_demo|Asset_System:Gen_BootSystem.u_boot_system|g_boot_cdc.done_sync}] 
+    -hold 
+    -npaths 1 
+    -detail full_path 
+    -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/FAST_0/CDC_BOOT_hold.rpt} 
+
+Delay Model:
+    Fast 1200mV 0C Model
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Summary of Paths                                                                                                                                                                                                                                                                                                               ;
++-------+-------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------+-------------------------------------------+-------------------------------------------+--------------+------------+------------+
+; Slack ; From Node                                                                                 ; To Node                                                                                   ; Launch Clock                              ; Latch Clock                               ; Relationship ; Clock Skew ; Data Delay ;
++-------+-------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------+-------------------------------------------+-------------------------------------------+--------------+------------+------------+
+; 0.377 ; Scene_Render_System:u_demo|Asset_System:Gen_BootSystem.u_boot_system|g_boot_cdc.done_meta ; Scene_Render_System:u_demo|Asset_System:Gen_BootSystem.u_boot_system|g_boot_cdc.done_sync ; u_pll|u_altpll|auto_generated|pll1|clk[4] ; u_pll|u_altpll|auto_generated|pll1|clk[4] ; 0.000        ; -0.147     ; 0.314      ;
++-------+-------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------+-------------------------------------------+-------------------------------------------+--------------+------------+------------+
+
+Path #1: Hold slack is 0.377 
+===============================================================================
++----------------------------------------------------------------------------------------------------------------+
+; Path Summary                                                                                                   ;
++--------------------+-------------------------------------------------------------------------------------------+
+; Property           ; Value                                                                                     ;
++--------------------+-------------------------------------------------------------------------------------------+
+; From Node          ; Scene_Render_System:u_demo|Asset_System:Gen_BootSystem.u_boot_system|g_boot_cdc.done_meta ;
+; To Node            ; Scene_Render_System:u_demo|Asset_System:Gen_BootSystem.u_boot_system|g_boot_cdc.done_sync ;
+; Launch Clock       ; u_pll|u_altpll|auto_generated|pll1|clk[4]                                                 ;
+; Latch Clock        ; u_pll|u_altpll|auto_generated|pll1|clk[4]                                                 ;
+; Data Arrival Time  ; 0.292                                                                                     ;
+; Data Required Time ; -0.085                                                                                    ;
+; Slack              ; 0.377                                                                                     ;
++--------------------+-------------------------------------------------------------------------------------------+
+
++--------------------------------------------------------------------------------------+
+; Statistics                                                                           ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+; Property               ; Value  ; Count ; Total Delay ; % of Total ; Min    ; Max    ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+; Hold Relationship      ; 0.000  ;       ;             ;            ;        ;        ;
+; Clock Skew             ; -0.147 ;       ;             ;            ;        ;        ;
+; Data Delay             ; 0.314  ;       ;             ;            ;        ;        ;
+; Number of Logic Levels ;        ; 1     ;             ;            ;        ;        ;
+; Physical Delays        ;        ;       ;             ;            ;        ;        ;
+;  Arrival Path          ;        ;       ;             ;            ;        ;        ;
+;   Clock                ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 4     ; 3.749       ; 88         ; 0.000  ; 1.433  ;
+;    Cell                ;        ; 4     ; 0.496       ; 12         ; 0.000  ; 0.273  ;
+;    PLL Compensation    ;        ; 1     ; -4.267      ; 0          ; -4.267 ; -4.267 ;
+;   Data                 ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 2     ; 0.113       ; 36         ; 0.000  ; 0.113  ;
+;    Cell                ;        ; 3     ; 0.096       ; 31         ; 0.000  ; 0.065  ;
+;    uTco                ;        ; 1     ; 0.105       ; 33         ; 0.105  ; 0.105  ;
+;  Required Path         ;        ;       ;             ;            ;        ;        ;
+;   Clock                ;        ;       ;             ;            ;        ;        ;
+;    IC                  ;        ; 4     ; 3.704       ; 88         ; 0.000  ; 1.493  ;
+;    Cell                ;        ; 4     ; 0.518       ; 12         ; 0.000  ; 0.295  ;
+;    PLL Compensation    ;        ; 1     ; -4.246      ; 0          ; -4.246 ; -4.246 ;
++------------------------+--------+-------+-------------+------------+--------+--------+
+Note: Negative delays are omitted from totals when calculating percentages
+
++----------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Arrival Path                                                                                                                                        ;
++----------+----------+----+------+--------+-------------------+-------------------------------------------------------------------------------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location          ; Element                                                                                   ;
++----------+----------+----+------+--------+-------------------+-------------------------------------------------------------------------------------------+
+; 0.000    ; 0.000    ;    ;      ;        ;                   ; launch edge time                                                                          ;
+; -0.022   ; -0.022   ;    ;      ;        ;                   ; clock path                                                                                ;
+;   0.000  ;   0.000  ;    ;      ;        ;                   ; source latency                                                                            ;
+;   0.000  ;   0.000  ;    ;      ; 1      ; PIN_AJ16          ; CLOCK_50                                                                                  ;
+;   0.000  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X57_Y0_N8  ; CLOCK_50~input|i                                                                          ;
+;   0.223  ;   0.223  ; RR ; CELL ; 2      ; IOIBUF_X57_Y0_N8  ; CLOCK_50~input|o                                                                          ;
+;   1.656  ;   1.433  ; RR ; IC   ; 1      ; PLL_3             ; u_pll|u_altpll|auto_generated|pll1|inclk[0]                                               ;
+;   -2.611 ;   -4.267 ; RR ; COMP ; 3      ; PLL_3             ; u_pll|u_altpll|auto_generated|pll1|observablevcoout                                       ;
+;   -2.611 ;   0.000  ; RR ; CELL ; 1      ; PLL_3             ; u_pll|u_altpll|auto_generated|pll1|clk[4]                                                 ;
+;   -1.386 ;   1.225  ; RR ; IC   ; 1      ; CLKCTRL_G25       ; u_pll|u_altpll|auto_generated|clk[4]~clkctrl|inclk[0]                                     ;
+;   -1.386 ;   0.000  ; RR ; CELL ; 1498   ; CLKCTRL_G25       ; u_pll|u_altpll|auto_generated|clk[4]~clkctrl|outclk                                       ;
+;   -0.295 ;   1.091  ; RR ; IC   ; 1      ; FF_X61_Y72_N19    ; u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.done_meta|clk                              ;
+;   -0.022 ;   0.273  ; RR ; CELL ; 1      ; FF_X61_Y72_N19    ; Scene_Render_System:u_demo|Asset_System:Gen_BootSystem.u_boot_system|g_boot_cdc.done_meta ;
+; 0.292    ; 0.314    ;    ;      ;        ;                   ; data path                                                                                 ;
+;   0.083  ;   0.105  ;    ; uTco ; 1      ; FF_X61_Y72_N19    ; Scene_Render_System:u_demo|Asset_System:Gen_BootSystem.u_boot_system|g_boot_cdc.done_meta ;
+;   0.083  ;   0.000  ; RR ; CELL ; 1      ; FF_X61_Y72_N19    ; u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.done_meta|q                                ;
+;   0.196  ;   0.113  ; RR ; IC   ; 1      ; LCCOMB_X61_Y72_N8 ; u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.done_sync~feeder|datad                     ;
+;   0.261  ;   0.065  ; RR ; CELL ; 1      ; LCCOMB_X61_Y72_N8 ; u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.done_sync~feeder|combout                   ;
+;   0.261  ;   0.000  ; RR ; IC   ; 1      ; FF_X61_Y72_N9     ; u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.done_sync|d                                ;
+;   0.292  ;   0.031  ; RR ; CELL ; 1      ; FF_X61_Y72_N9     ; Scene_Render_System:u_demo|Asset_System:Gen_BootSystem.u_boot_system|g_boot_cdc.done_sync ;
++----------+----------+----+------+--------+-------------------+-------------------------------------------------------------------------------------------+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Required Path                                                                                                                                      ;
++----------+----------+----+------+--------+------------------+-------------------------------------------------------------------------------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location         ; Element                                                                                   ;
++----------+----------+----+------+--------+------------------+-------------------------------------------------------------------------------------------+
+; 0.000    ; 0.000    ;    ;      ;        ;                  ; latch edge time                                                                           ;
+; -0.169   ; -0.169   ;    ;      ;        ;                  ; clock path                                                                                ;
+;   0.000  ;   0.000  ;    ;      ;        ;                  ; source latency                                                                            ;
+;   0.000  ;   0.000  ;    ;      ; 1      ; PIN_AJ16         ; CLOCK_50                                                                                  ;
+;   0.000  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X57_Y0_N8 ; CLOCK_50~input|i                                                                          ;
+;   0.223  ;   0.223  ; RR ; CELL ; 2      ; IOIBUF_X57_Y0_N8 ; CLOCK_50~input|o                                                                          ;
+;   1.716  ;   1.493  ; RR ; IC   ; 1      ; PLL_3            ; u_pll|u_altpll|auto_generated|pll1|inclk[0]                                               ;
+;   -2.530 ;   -4.246 ; RR ; COMP ; 3      ; PLL_3            ; u_pll|u_altpll|auto_generated|pll1|observablevcoout                                       ;
+;   -2.530 ;   0.000  ; RR ; CELL ; 1      ; PLL_3            ; u_pll|u_altpll|auto_generated|pll1|clk[4]                                                 ;
+;   -1.254 ;   1.276  ; RR ; IC   ; 1      ; CLKCTRL_G25      ; u_pll|u_altpll|auto_generated|clk[4]~clkctrl|inclk[0]                                     ;
+;   -1.254 ;   0.000  ; RR ; CELL ; 1498   ; CLKCTRL_G25      ; u_pll|u_altpll|auto_generated|clk[4]~clkctrl|outclk                                       ;
+;   -0.319 ;   0.935  ; RR ; IC   ; 1      ; FF_X61_Y72_N9    ; u_demo|Gen_BootSystem.u_boot_system|g_boot_cdc.done_sync|clk                              ;
+;   -0.024 ;   0.295  ; RR ; CELL ; 1      ; FF_X61_Y72_N9    ; Scene_Render_System:u_demo|Asset_System:Gen_BootSystem.u_boot_system|g_boot_cdc.done_sync ;
+;   -0.169 ;   -0.145 ;    ;      ;        ;                  ; clock pessimism removed                                                                   ;
+; -0.169   ; 0.000    ;    ;      ;        ;                  ; clock uncertainty                                                                         ;
+; -0.085   ; 0.084    ;    ; uTh  ; 1      ; FF_X61_Y72_N9    ; Scene_Render_System:u_demo|Asset_System:Gen_BootSystem.u_boot_system|g_boot_cdc.done_sync ;
++----------+----------+----+------+--------+------------------+-------------------------------------------------------------------------------------------+
+
+----------------------------
+; Extra Fitter Information ;
+----------------------------
+HTML report is unavailable in plain text report export.
+
+

@@ -1,0 +1,27 @@
+{
+  "status": "PASS_SOFTWARE_MODEL",
+  "division_vectors": 31000,
+  "latencies": [
+    2,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28,
+    32,
+    36,
+    40,
+    44
+  ],
+  "six_divider_batches": 5000,
+  "distinct_completion_batches": 5000,
+  "offset_and_jump_checks": 160000,
+  "carry_combinations": 4,
+  "build_cycles_legacy": 15,
+  "build_cycles_parallel": 8,
+  "rtl": "PENDING",
+  "quartus": "PENDING",
+  "note": "synthetic vectors; not measured real model distribution"
+}

@@ -1,0 +1,281 @@
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'u_pll|u_gpu_pll|auto_generated|pll1|clk[0]'
+Slack : 0.052
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Setup 'SSRAM_CLK_PAD'
+Slack : 0.292
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Setup 'u_pll|u_altpll|auto_generated|pll1|clk[4]'
+Slack : 0.518
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Setup 'u_pll|u_altpll|auto_generated|pll1|clk[0]'
+Slack : 0.522
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Setup 'u_pll|u_gpu_pll|auto_generated|pll1|clk[2]'
+Slack : 7.982
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Hold 'u_pll|u_gpu_pll|auto_generated|pll1|clk[0]'
+Slack : 0.274
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Hold 'u_pll|u_altpll|auto_generated|pll1|clk[4]'
+Slack : 0.320
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Hold 'u_pll|u_gpu_pll|auto_generated|pll1|clk[2]'
+Slack : 0.379
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Hold 'SSRAM_CLK_PAD'
+Slack : 1.609
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Hold 'u_pll|u_altpll|auto_generated|pll1|clk[0]'
+Slack : 2.959
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Recovery 'u_pll|u_altpll|auto_generated|pll1|clk[4]'
+Slack : 2.997
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Recovery 'u_pll|u_gpu_pll|auto_generated|pll1|clk[0]'
+Slack : 9.234
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Recovery 'u_pll|u_gpu_pll|auto_generated|pll1|clk[2]'
+Slack : 20.175
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Removal 'u_pll|u_altpll|auto_generated|pll1|clk[4]'
+Slack : 0.742
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Removal 'u_pll|u_gpu_pll|auto_generated|pll1|clk[0]'
+Slack : 0.999
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Removal 'u_pll|u_gpu_pll|auto_generated|pll1|clk[2]'
+Slack : 1.452
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'u_pll|u_altpll|auto_generated|pll1|clk[4]'
+Slack : 4.169
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'u_pll|u_altpll|auto_generated|pll1|clk[0]'
+Slack : 4.352
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'u_pll|u_altpll|auto_generated|pll1|clk[1]'
+Slack : 4.445
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'SSRAM_CLK_PAD'
+Slack : 4.880
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'u_pll|u_gpu_pll|auto_generated|pll1|clk[0]'
+Slack : 7.847
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'CLOCK_50'
+Slack : 9.815
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'u_pll|u_gpu_pll|auto_generated|pll1|clk[2]'
+Slack : 12.113
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Setup 'u_pll|u_altpll|auto_generated|pll1|clk[0]'
+Slack : 0.630
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Setup 'SSRAM_CLK_PAD'
+Slack : 0.892
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Setup 'u_pll|u_altpll|auto_generated|pll1|clk[4]'
+Slack : 1.211
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Setup 'u_pll|u_gpu_pll|auto_generated|pll1|clk[0]'
+Slack : 1.653
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Setup 'u_pll|u_gpu_pll|auto_generated|pll1|clk[2]'
+Slack : 9.351
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Hold 'u_pll|u_gpu_pll|auto_generated|pll1|clk[0]'
+Slack : 0.282
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Hold 'u_pll|u_altpll|auto_generated|pll1|clk[4]'
+Slack : 0.325
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Hold 'u_pll|u_gpu_pll|auto_generated|pll1|clk[2]'
+Slack : 0.333
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Hold 'SSRAM_CLK_PAD'
+Slack : 1.250
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Hold 'u_pll|u_altpll|auto_generated|pll1|clk[0]'
+Slack : 2.897
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Recovery 'u_pll|u_altpll|auto_generated|pll1|clk[4]'
+Slack : 3.510
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Recovery 'u_pll|u_gpu_pll|auto_generated|pll1|clk[0]'
+Slack : 9.861
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Recovery 'u_pll|u_gpu_pll|auto_generated|pll1|clk[2]'
+Slack : 20.610
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Removal 'u_pll|u_altpll|auto_generated|pll1|clk[4]'
+Slack : 0.680
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Removal 'u_pll|u_gpu_pll|auto_generated|pll1|clk[0]'
+Slack : 0.907
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Removal 'u_pll|u_gpu_pll|auto_generated|pll1|clk[2]'
+Slack : 1.316
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'u_pll|u_altpll|auto_generated|pll1|clk[4]'
+Slack : 4.162
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'u_pll|u_altpll|auto_generated|pll1|clk[0]'
+Slack : 4.351
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'u_pll|u_altpll|auto_generated|pll1|clk[1]'
+Slack : 4.453
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'SSRAM_CLK_PAD'
+Slack : 4.880
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'u_pll|u_gpu_pll|auto_generated|pll1|clk[0]'
+Slack : 7.875
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'CLOCK_50'
+Slack : 9.824
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'u_pll|u_gpu_pll|auto_generated|pll1|clk[2]'
+Slack : 12.112
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Setup 'u_pll|u_altpll|auto_generated|pll1|clk[0]'
+Slack : 0.993
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Setup 'SSRAM_CLK_PAD'
+Slack : 2.222
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Setup 'u_pll|u_altpll|auto_generated|pll1|clk[4]'
+Slack : 2.893
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Setup 'u_pll|u_gpu_pll|auto_generated|pll1|clk[0]'
+Slack : 7.871
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Setup 'u_pll|u_gpu_pll|auto_generated|pll1|clk[2]'
+Slack : 16.349
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Hold 'u_pll|u_gpu_pll|auto_generated|pll1|clk[0]'
+Slack : 0.095
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Hold 'u_pll|u_altpll|auto_generated|pll1|clk[4]'
+Slack : 0.122
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Hold 'u_pll|u_gpu_pll|auto_generated|pll1|clk[2]'
+Slack : 0.170
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Hold 'SSRAM_CLK_PAD'
+Slack : 0.280
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Hold 'u_pll|u_altpll|auto_generated|pll1|clk[0]'
+Slack : 2.374
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Recovery 'u_pll|u_altpll|auto_generated|pll1|clk[4]'
+Slack : 5.816
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Recovery 'u_pll|u_gpu_pll|auto_generated|pll1|clk[0]'
+Slack : 12.579
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Recovery 'u_pll|u_gpu_pll|auto_generated|pll1|clk[2]'
+Slack : 22.465
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Removal 'u_pll|u_altpll|auto_generated|pll1|clk[4]'
+Slack : 0.353
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Removal 'u_pll|u_gpu_pll|auto_generated|pll1|clk[0]'
+Slack : 0.475
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Removal 'u_pll|u_gpu_pll|auto_generated|pll1|clk[2]'
+Slack : 0.694
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'u_pll|u_altpll|auto_generated|pll1|clk[4]'
+Slack : 4.283
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'u_pll|u_altpll|auto_generated|pll1|clk[0]'
+Slack : 4.379
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'u_pll|u_altpll|auto_generated|pll1|clk[1]'
+Slack : 4.488
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'SSRAM_CLK_PAD'
+Slack : 5.090
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'u_pll|u_gpu_pll|auto_generated|pll1|clk[0]'
+Slack : 8.062
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'CLOCK_50'
+Slack : 9.449
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'u_pll|u_gpu_pll|auto_generated|pll1|clk[2]'
+Slack : 12.231
+TNS   : 0.000
+
+------------------------------------------------------------

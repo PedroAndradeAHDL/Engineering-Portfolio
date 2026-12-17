@@ -1,0 +1,223 @@
+SVSEED default: 1
+xcelium> 
+xcelium> source /apps/cds/XCELIUM2409/tools/xcelium/files/xmsimrc
+xcelium> source /apps/cds/XCELIUM2409/tools/methodology/UVM/CDNS-1.1d/additions/sv/files/tcl/uvm_sim.tcl
+xcelium> run
+----------------------------------------------------------------
+CDNS-UVM-1.1d (24.09-s001)
+(C) 2007-2013 Mentor Graphics Corporation
+(C) 2007-2013 Cadence Design Systems, Inc.
+(C) 2006-2013 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+<message ctxt="reporter" kind="UVM_INFO" id="RNTST" location=":0" verbosity="UVM_LOW" time="0">UVM_INFO @ 0: reporter [RNTST] Running test uArch_test...
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="25">UVM_INFO tb/uArch_scoreboard.sv(83) @ 25: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="35">UVM_INFO tb/uArch_scoreboard.sv(83) @ 35: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="45">UVM_INFO tb/uArch_scoreboard.sv(83) @ 45: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="55">UVM_INFO tb/uArch_scoreboard.sv(83) @ 55: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="65">UVM_INFO tb/uArch_scoreboard.sv(83) @ 65: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="75">UVM_INFO tb/uArch_scoreboard.sv(83) @ 75: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="85">UVM_INFO tb/uArch_scoreboard.sv(83) @ 85: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="95">UVM_INFO tb/uArch_scoreboard.sv(83) @ 95: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="105">UVM_INFO tb/uArch_scoreboard.sv(83) @ 105: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="115">UVM_INFO tb/uArch_scoreboard.sv(83) @ 115: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="125">UVM_INFO tb/uArch_scoreboard.sv(83) @ 125: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="135">UVM_INFO tb/uArch_scoreboard.sv(83) @ 135: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="145">UVM_INFO tb/uArch_scoreboard.sv(83) @ 145: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="155">UVM_INFO tb/uArch_scoreboard.sv(83) @ 155: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="165">UVM_INFO tb/uArch_scoreboard.sv(83) @ 165: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="175">UVM_INFO tb/uArch_scoreboard.sv(83) @ 175: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="185">UVM_INFO tb/uArch_scoreboard.sv(83) @ 185: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="195">UVM_INFO tb/uArch_scoreboard.sv(83) @ 195: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="205">UVM_INFO tb/uArch_scoreboard.sv(83) @ 205: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="215">UVM_INFO tb/uArch_scoreboard.sv(83) @ 215: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="225">UVM_INFO tb/uArch_scoreboard.sv(83) @ 225: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="235">UVM_INFO tb/uArch_scoreboard.sv(83) @ 235: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="245">UVM_INFO tb/uArch_scoreboard.sv(83) @ 245: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="255">UVM_INFO tb/uArch_scoreboard.sv(83) @ 255: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="265">UVM_INFO tb/uArch_scoreboard.sv(83) @ 265: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="275">UVM_INFO tb/uArch_scoreboard.sv(83) @ 275: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="285">UVM_INFO tb/uArch_scoreboard.sv(83) @ 285: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="295">UVM_INFO tb/uArch_scoreboard.sv(83) @ 295: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="305">UVM_INFO tb/uArch_scoreboard.sv(83) @ 305: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="315">UVM_INFO tb/uArch_scoreboard.sv(83) @ 315: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="325">UVM_INFO tb/uArch_scoreboard.sv(83) @ 325: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="335">UVM_INFO tb/uArch_scoreboard.sv(83) @ 335: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="345">UVM_INFO tb/uArch_scoreboard.sv(83) @ 345: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="355">UVM_INFO tb/uArch_scoreboard.sv(83) @ 355: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="365">UVM_INFO tb/uArch_scoreboard.sv(83) @ 365: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="375">UVM_INFO tb/uArch_scoreboard.sv(83) @ 375: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="385">UVM_INFO tb/uArch_scoreboard.sv(83) @ 385: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="395">UVM_INFO tb/uArch_scoreboard.sv(83) @ 395: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="405">UVM_INFO tb/uArch_scoreboard.sv(83) @ 405: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="415">UVM_INFO tb/uArch_scoreboard.sv(83) @ 415: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="425">UVM_INFO tb/uArch_scoreboard.sv(83) @ 425: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="435">UVM_INFO tb/uArch_scoreboard.sv(83) @ 435: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="445">UVM_INFO tb/uArch_scoreboard.sv(83) @ 445: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="455">UVM_INFO tb/uArch_scoreboard.sv(83) @ 455: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="465">UVM_INFO tb/uArch_scoreboard.sv(83) @ 465: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="475">UVM_INFO tb/uArch_scoreboard.sv(83) @ 475: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="485">UVM_INFO tb/uArch_scoreboard.sv(83) @ 485: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="495">UVM_INFO tb/uArch_scoreboard.sv(83) @ 495: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="505">UVM_INFO tb/uArch_scoreboard.sv(83) @ 505: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="515">UVM_INFO tb/uArch_scoreboard.sv(83) @ 515: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="525">UVM_INFO tb/uArch_scoreboard.sv(83) @ 525: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="535">UVM_INFO tb/uArch_scoreboard.sv(83) @ 535: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="545">UVM_INFO tb/uArch_scoreboard.sv(83) @ 545: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="555">UVM_INFO tb/uArch_scoreboard.sv(83) @ 555: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="565">UVM_INFO tb/uArch_scoreboard.sv(83) @ 565: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="575">UVM_INFO tb/uArch_scoreboard.sv(83) @ 575: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="585">UVM_INFO tb/uArch_scoreboard.sv(83) @ 585: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="595">UVM_INFO tb/uArch_scoreboard.sv(83) @ 595: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="605">UVM_INFO tb/uArch_scoreboard.sv(83) @ 605: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="615">UVM_INFO tb/uArch_scoreboard.sv(83) @ 615: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="625">UVM_INFO tb/uArch_scoreboard.sv(83) @ 625: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="635">UVM_INFO tb/uArch_scoreboard.sv(83) @ 635: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="645">UVM_INFO tb/uArch_scoreboard.sv(83) @ 645: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="655">UVM_INFO tb/uArch_scoreboard.sv(83) @ 655: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="665">UVM_INFO tb/uArch_scoreboard.sv(83) @ 665: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="675">UVM_INFO tb/uArch_scoreboard.sv(83) @ 675: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="685">UVM_INFO tb/uArch_scoreboard.sv(83) @ 685: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="695">UVM_INFO tb/uArch_scoreboard.sv(83) @ 695: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="705">UVM_INFO tb/uArch_scoreboard.sv(83) @ 705: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="715">UVM_INFO tb/uArch_scoreboard.sv(83) @ 715: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="725">UVM_INFO tb/uArch_scoreboard.sv(83) @ 725: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="735">UVM_INFO tb/uArch_scoreboard.sv(83) @ 735: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="745">UVM_INFO tb/uArch_scoreboard.sv(83) @ 745: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="755">UVM_INFO tb/uArch_scoreboard.sv(83) @ 755: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="765">UVM_INFO tb/uArch_scoreboard.sv(83) @ 765: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="775">UVM_INFO tb/uArch_scoreboard.sv(83) @ 775: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="785">UVM_INFO tb/uArch_scoreboard.sv(83) @ 785: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="795">UVM_INFO tb/uArch_scoreboard.sv(83) @ 795: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="805">UVM_INFO tb/uArch_scoreboard.sv(83) @ 805: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="815">UVM_INFO tb/uArch_scoreboard.sv(83) @ 815: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000000 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="835">UVM_INFO tb/uArch_scoreboard.sv(83) @ 835: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00012137 | WB=00012000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="845">UVM_INFO tb/uArch_scoreboard.sv(83) @ 845: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000013 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="855">UVM_INFO tb/uArch_scoreboard.sv(83) @ 855: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000013 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="865">UVM_INFO tb/uArch_scoreboard.sv(83) @ 865: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=99a10113 | WB=0001199a
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="875">UVM_INFO tb/uArch_scoreboard.sv(83) @ 875: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000013 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="885">UVM_INFO tb/uArch_scoreboard.sv(83) @ 885: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000013 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="905">UVM_INFO tb/uArch_scoreboard.sv(83) @ 905: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000013 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="915">UVM_INFO tb/uArch_scoreboard.sv(83) @ 915: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000013 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="925">UVM_INFO tb/uArch_scoreboard.sv(83) @ 925: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00028137 | WB=00028000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="935">UVM_INFO tb/uArch_scoreboard.sv(83) @ 935: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000013 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="945">UVM_INFO tb/uArch_scoreboard.sv(83) @ 945: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000013 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="965">UVM_INFO tb/uArch_scoreboard.sv(83) @ 965: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000013 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="975">UVM_INFO tb/uArch_scoreboard.sv(83) @ 975: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000013 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="985">UVM_INFO tb/uArch_scoreboard.sv(83) @ 985: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=fffc4137 | WB=fffc4000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="995">UVM_INFO tb/uArch_scoreboard.sv(83) @ 995: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000013 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1005">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1005: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000013 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1025">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1025: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000013 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1035">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1035: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000013 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1045">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1045: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00042137 | WB=00042000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1055">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1055: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000013 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1065">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1065: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000013 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1085">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1085: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000013 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1095">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1095: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000013 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1105">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1105: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000113 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1115">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1115: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000013 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1125">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1125: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000013 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1145">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1145: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000013 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1155">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1155: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000013 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1175">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1175: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000013 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1185">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1185: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000013 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1195">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1195: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000293 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1205">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1205: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=0002a303 | WB=0001199a
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1215">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1215: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=d00370d3 | WB=478ccd00
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1225">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1225: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00400293 | WB=00000004
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1235">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1235: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=0002a383 | WB=00028000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1245">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1245: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=d003f153 | WB=48200000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1255">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1255: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00800293 | WB=00000008
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1265">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1265: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=0002ae03 | WB=fffc4000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1275">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1275: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=d00e71d3 | WB=c8700000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1285">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1285: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00c00293 | WB=0000000c
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1295">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1295: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000293 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1305">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1305: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=0002a303 | WB=0001199a
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1315">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1315: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=d00370d3 | WB=478ccd00
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1325">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1325: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00400293 | WB=00000004
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1335">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1335: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=0002a383 | WB=00028000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1345">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1345: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=d003f153 | WB=48200000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1355">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1355: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00800293 | WB=00000008
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1365">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1365: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=0002ae03 | WB=fffc4000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1375">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1375: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=d00e71d3 | WB=c8700000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1385">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1385: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00c00293 | WB=0000000c
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1395">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1395: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=0002ae83 | WB=00042000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1405">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1405: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=d00ef253 | WB=48840000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1415">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1415: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=37800537 | WB=37800000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1425">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1425: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=f00504d3 | WB=37800000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1435">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1435: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=1090f0d3 | WB=3f8ccd00
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1445">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1445: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=10917153 | WB=40200000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1455">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1455: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=1091f1d3 | WB=c0700000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1465">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1465: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=10927253 | WB=40840000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1475">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1475: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=0020f2d3 | WB=40666680
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1485">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1485: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=0032f353 | WB=be199800
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1495">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1495: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=004373d3 | WB=407e6680
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1505">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1505: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=01000293 | WB=00000010
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1525">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1525: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=c003f4d3 | WB=00000003
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1535">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1535: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=01400293 | WB=00000014
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1555">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1555: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=00000063 | WB=00000000
+<message ctxt="uvm_test_top.env.sb" kind="UVM_INFO" id="SCOREBOARD" location="tb/uArch_scoreboard.sv:83" verbosity="UVM_LOW" time="1565">UVM_INFO tb/uArch_scoreboard.sv(83) @ 1565: uvm_test_top.env.sb [SCOREBOARD] MATCH OK | INSTR=fff00063 | WB=00000000
+<message ctxt="reporter" kind="UVM_INFO" id="TEST_DONE" location="/apps/cds/XCELIUM2409/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_objection.svh:1268" verbosity="UVM_LOW" time="2785">UVM_INFO /apps/cds/XCELIUM2409/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_objection.svh(1268) @ 2785: reporter [TEST_DONE] 'run' phase is ready to proceed to the 
+<message ctxt="reporter" kind="UVM_INFO" id="TEST_DONE" location="/apps/cds/XCELIUM2409/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_objection.svh:1268" verbosity="UVM_LOW" time="2785">'extract' phase
+
+
+=======================================================
+               uArch SCOREBOARD REPORT
+=======================================================
+
+  Comparacoes executadas : 146
+  Matches               : 146
+  Mismatches            : 0
+  Instrucoes ignoradas  : 8
+
+  Taxa de validacao     : 100.00 %
+
+  STATUS : PASS
+  Golden Model e DUT estao consistentes.
+
+  Observacoes:
+   - Instrucoes SW/SB/SH e FSW nao possuem WriteBack.
+   - Branches nao sao considerados na validacao.
+   - Apenas operacoes com efeito no WB sao comparadas.
+
+=======================================================
+
+
+--- UVM Report catcher Summary ---
+
+
+Number of demoted UVM_FATAL reports  :    0
+Number of demoted UVM_ERROR reports  :    0
+Number of demoted UVM_WARNING reports:    0
+Number of caught UVM_FATAL reports   :    0
+Number of caught UVM_ERROR reports   :    0
+Number of caught UVM_WARNING reports :    0
+
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :  148
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[RNTST]     1
+[SCOREBOARD]   146
+[TEST_DONE]     1
+Simulation complete via $finish(1) at time 2785 NS + 49
+/apps/cds/XCELIUM2409/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_root.svh:457     $finish;
+xcelium> 
+

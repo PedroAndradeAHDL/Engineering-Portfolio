@@ -1,0 +1,14 @@
+Reading C:/intelFPGA_lite/18.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -onfinish stop -t 1ps -lib work_gpu -L altera_mf_ver Performance_Profiler_TB -do "quit -f" 
+# Start time: 11:39:16 on Dec 04,2026
+# Loading sv_std.std
+# Loading work_gpu.Performance_Profiler_TB
+# Loading work_gpu.GPU_Performance_Counter
+# Loading work_gpu.Async_FIFO
+# Loading work_gpu.VGA_HUD
+# quit -f
+# End time: 11:39:17 on Dec 04,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0

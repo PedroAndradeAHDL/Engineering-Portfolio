@@ -1,0 +1,14 @@
+{
+  "status": "PASS_SOFTWARE_MODEL",
+  "divisions": 66388,
+  "prefix": 3200,
+  "queue_cycles": 200000,
+  "retired": 105309,
+  "resets": 201,
+  "read_stalls": 26368,
+  "output_stalls": 35285,
+  "simultaneous": 78067,
+  "peak_slots": 3,
+  "rtl": "PENDING",
+  "quartus": "PENDING"
+}

@@ -1,0 +1,13 @@
+corner,chain,check,first_stage_timed_paths,second_stage_slack_ns
+SLOW_85,BOOT,setup,0,7.789
+SLOW_85,BOOT,hold,0,0.828
+SLOW_85,SWAP,setup,0,15.795
+SLOW_85,SWAP,hold,0,0.418
+SLOW_0,BOOT,setup,0,7.911
+SLOW_0,BOOT,hold,0,0.763
+SLOW_0,SWAP,setup,0,15.883
+SLOW_0,SWAP,hold,0,0.383
+FAST_0,BOOT,setup,0,8.455
+FAST_0,BOOT,hold,0,0.377
+FAST_0,SWAP,setup,0,16.234
+FAST_0,SWAP,hold,0,0.182

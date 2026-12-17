@@ -1,0 +1,15 @@
+{
+  "status": "PASS_SOFTWARE_MODEL",
+  "modular_coverage": 100000,
+  "csa": 100000,
+  "split_mul": 100000,
+  "division_vectors": 20000,
+  "radix4_digits": 840000,
+  "attribute_sign_alignment": 20000,
+  "row_cases": 10000,
+  "deferred_extra_cycles": 5677,
+  "clock_calibration": "PASS_STATIC",
+  "rtl": "PENDING",
+  "quartus": "PENDING"
+}
+PASS_HIGH_FREQUENCY_OFFLINE

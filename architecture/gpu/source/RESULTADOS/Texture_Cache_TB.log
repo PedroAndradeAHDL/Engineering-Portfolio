@@ -1,0 +1,152 @@
+Reading C:/intelFPGA_lite/18.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -onfinish stop -t 1ps -lib work_gpu -L altera_mf_ver Texture_Cache_TB -do "onerror {quit -code 1}; run -all; quit -f" 
+# Start time: 11:39:32 on Dec 04,2026
+# Loading sv_std.std
+# Loading work_gpu.Texture_Cache_TB
+# Loading work_gpu.Texture_Cache
+# Loading altera_mf_ver.altsyncram
+# Loading altera_mf_ver.altsyncram_body
+# Loading altera_mf_ver.ALTERA_DEVICE_FAMILIES
+# Loading altera_mf_ver.ALTERA_MF_MEMORY_INITIALIZATION
+# ** Warning: (vsim-3017) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Too few port connections. Expected 23, found 19.
+#    Time: 0 ps  Iteration: 0  Instance: /Texture_Cache_TB/dut/Gen_Replica[0]/Gen_Half[0]/u_tdp File: /build/swbuild/SJ/nightly/18.1std/625/l64/work/modelsim/eda/sim_lib/altera_mf.v
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'clock1'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'addressstall_a'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'addressstall_b'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: (vsim-3017) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Too few port connections. Expected 23, found 19.
+#    Time: 0 ps  Iteration: 0  Instance: /Texture_Cache_TB/dut/Gen_Replica[0]/Gen_Half[1]/u_tdp File: /build/swbuild/SJ/nightly/18.1std/625/l64/work/modelsim/eda/sim_lib/altera_mf.v
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'clock1'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'addressstall_a'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'addressstall_b'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: (vsim-3017) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Too few port connections. Expected 23, found 19.
+#    Time: 0 ps  Iteration: 0  Instance: /Texture_Cache_TB/dut/Gen_Replica[1]/Gen_Half[0]/u_tdp File: /build/swbuild/SJ/nightly/18.1std/625/l64/work/modelsim/eda/sim_lib/altera_mf.v
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'clock1'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'addressstall_a'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'addressstall_b'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: (vsim-3017) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Too few port connections. Expected 23, found 19.
+#    Time: 0 ps  Iteration: 0  Instance: /Texture_Cache_TB/dut/Gen_Replica[1]/Gen_Half[1]/u_tdp File: /build/swbuild/SJ/nightly/18.1std/625/l64/work/modelsim/eda/sim_lib/altera_mf.v
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'clock1'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'addressstall_a'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'addressstall_b'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: (vsim-3017) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Too few port connections. Expected 23, found 19.
+#    Time: 0 ps  Iteration: 0  Instance: /Texture_Cache_TB/dut/Gen_Replica[2]/Gen_Half[0]/u_tdp File: /build/swbuild/SJ/nightly/18.1std/625/l64/work/modelsim/eda/sim_lib/altera_mf.v
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'clock1'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'addressstall_a'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'addressstall_b'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: (vsim-3017) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Too few port connections. Expected 23, found 19.
+#    Time: 0 ps  Iteration: 0  Instance: /Texture_Cache_TB/dut/Gen_Replica[2]/Gen_Half[1]/u_tdp File: /build/swbuild/SJ/nightly/18.1std/625/l64/work/modelsim/eda/sim_lib/altera_mf.v
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'clock1'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'addressstall_a'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'addressstall_b'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: (vsim-3017) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Too few port connections. Expected 23, found 19.
+#    Time: 0 ps  Iteration: 0  Instance: /Texture_Cache_TB/dut/Gen_Replica[3]/Gen_Half[0]/u_tdp File: /build/swbuild/SJ/nightly/18.1std/625/l64/work/modelsim/eda/sim_lib/altera_mf.v
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'clock1'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'addressstall_a'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'addressstall_b'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: (vsim-3017) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Too few port connections. Expected 23, found 19.
+#    Time: 0 ps  Iteration: 0  Instance: /Texture_Cache_TB/dut/Gen_Replica[3]/Gen_Half[1]/u_tdp File: /build/swbuild/SJ/nightly/18.1std/625/l64/work/modelsim/eda/sim_lib/altera_mf.v
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'clock1'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'addressstall_a'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'addressstall_b'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: (vsim-3017) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Too few port connections. Expected 23, found 19.
+#    Time: 0 ps  Iteration: 0  Instance: /Texture_Cache_TB/dut/Gen_Replica[4]/Gen_Half[0]/u_tdp File: /build/swbuild/SJ/nightly/18.1std/625/l64/work/modelsim/eda/sim_lib/altera_mf.v
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'clock1'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'addressstall_a'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'addressstall_b'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: (vsim-3017) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Too few port connections. Expected 23, found 19.
+#    Time: 0 ps  Iteration: 0  Instance: /Texture_Cache_TB/dut/Gen_Replica[4]/Gen_Half[1]/u_tdp File: /build/swbuild/SJ/nightly/18.1std/625/l64/work/modelsim/eda/sim_lib/altera_mf.v
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'clock1'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'addressstall_a'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'addressstall_b'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: (vsim-3017) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Too few port connections. Expected 23, found 19.
+#    Time: 0 ps  Iteration: 0  Instance: /Texture_Cache_TB/dut/Gen_Replica[5]/Gen_Half[0]/u_tdp File: /build/swbuild/SJ/nightly/18.1std/625/l64/work/modelsim/eda/sim_lib/altera_mf.v
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'clock1'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'addressstall_a'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'addressstall_b'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: (vsim-3017) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Too few port connections. Expected 23, found 19.
+#    Time: 0 ps  Iteration: 0  Instance: /Texture_Cache_TB/dut/Gen_Replica[5]/Gen_Half[1]/u_tdp File: /build/swbuild/SJ/nightly/18.1std/625/l64/work/modelsim/eda/sim_lib/altera_mf.v
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'clock1'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'addressstall_a'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'addressstall_b'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: (vsim-3017) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Too few port connections. Expected 23, found 19.
+#    Time: 0 ps  Iteration: 0  Instance: /Texture_Cache_TB/dut/Gen_Replica[6]/Gen_Half[0]/u_tdp File: /build/swbuild/SJ/nightly/18.1std/625/l64/work/modelsim/eda/sim_lib/altera_mf.v
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'clock1'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'addressstall_a'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'addressstall_b'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: (vsim-3017) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Too few port connections. Expected 23, found 19.
+#    Time: 0 ps  Iteration: 0  Instance: /Texture_Cache_TB/dut/Gen_Replica[6]/Gen_Half[1]/u_tdp File: /build/swbuild/SJ/nightly/18.1std/625/l64/work/modelsim/eda/sim_lib/altera_mf.v
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'clock1'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'addressstall_a'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'addressstall_b'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: (vsim-3017) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Too few port connections. Expected 23, found 19.
+#    Time: 0 ps  Iteration: 0  Instance: /Texture_Cache_TB/dut/Gen_Replica[7]/Gen_Half[0]/u_tdp File: /build/swbuild/SJ/nightly/18.1std/625/l64/work/modelsim/eda/sim_lib/altera_mf.v
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'clock1'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'addressstall_a'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'addressstall_b'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: (vsim-3017) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Too few port connections. Expected 23, found 19.
+#    Time: 0 ps  Iteration: 0  Instance: /Texture_Cache_TB/dut/Gen_Replica[7]/Gen_Half[1]/u_tdp File: /build/swbuild/SJ/nightly/18.1std/625/l64/work/modelsim/eda/sim_lib/altera_mf.v
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'clock1'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'addressstall_a'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'addressstall_b'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/graphics/pixel/Texture_Cache.v(38): [TFMPC] - Missing connection for port 'eccstatus'.
+# onerror {quit -code 1}
+#  Warning: onerror command for use within macro
+#  run -all
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: Texture_Cache_TB.dut.Gen_Replica[0].Gen_Half[0].u_tdp.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: Texture_Cache_TB.dut.Gen_Replica[0].Gen_Half[1].u_tdp.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: Texture_Cache_TB.dut.Gen_Replica[1].Gen_Half[0].u_tdp.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: Texture_Cache_TB.dut.Gen_Replica[1].Gen_Half[1].u_tdp.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: Texture_Cache_TB.dut.Gen_Replica[2].Gen_Half[0].u_tdp.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: Texture_Cache_TB.dut.Gen_Replica[2].Gen_Half[1].u_tdp.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: Texture_Cache_TB.dut.Gen_Replica[3].Gen_Half[0].u_tdp.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: Texture_Cache_TB.dut.Gen_Replica[3].Gen_Half[1].u_tdp.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: Texture_Cache_TB.dut.Gen_Replica[4].Gen_Half[0].u_tdp.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: Texture_Cache_TB.dut.Gen_Replica[4].Gen_Half[1].u_tdp.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: Texture_Cache_TB.dut.Gen_Replica[5].Gen_Half[0].u_tdp.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: Texture_Cache_TB.dut.Gen_Replica[5].Gen_Half[1].u_tdp.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: Texture_Cache_TB.dut.Gen_Replica[6].Gen_Half[0].u_tdp.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: Texture_Cache_TB.dut.Gen_Replica[6].Gen_Half[1].u_tdp.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: Texture_Cache_TB.dut.Gen_Replica[7].Gen_Half[0].u_tdp.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: Texture_Cache_TB.dut.Gen_Replica[7].Gen_Half[1].u_tdp.m_default.altsyncram_inst
+# PASS_TEXTURE_16LANE all_texels reload independent_ports hold
+# ** Note: $stop    : C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Texture_Cache_TB.v(55)
+#    Time: 209931 ns  Iteration: 0  Instance: /Texture_Cache_TB
+# Break in Module Texture_Cache_TB at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Texture_Cache_TB.v line 55
+# Stopped at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Texture_Cache_TB.v line 55
+#  quit -f
+# End time: 11:39:33 on Dec 04,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 80

@@ -1,0 +1,22 @@
+Reading C:/intelFPGA_lite/18.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -onfinish stop -t 1ps -lib work_gpu -L altera_mf_ver Performance_Profiler_TB -do "onerror {quit -code 1}; run -all; quit -f" 
+# Start time: 11:39:34 on Dec 04,2026
+# Loading sv_std.std
+# Loading work_gpu.Performance_Profiler_TB
+# Loading work_gpu.GPU_Performance_Counter
+# Loading work_gpu.Async_FIFO
+# Loading work_gpu.VGA_HUD
+# onerror {quit -code 1}
+#  Warning: onerror command for use within macro
+#  run -all
+# PASS_PERFORMANCE_PROFILER events lane_ratio mem_window cdc sw17 vblank
+# ** Note: $stop    : C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Performance_Profiler_TB.v(86)
+#    Time: 200625 ns  Iteration: 1  Instance: /Performance_Profiler_TB
+# Break in Module Performance_Profiler_TB at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Performance_Profiler_TB.v line 86
+# Stopped at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Performance_Profiler_TB.v line 86
+#  quit -f
+# End time: 11:39:35 on Dec 04,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0

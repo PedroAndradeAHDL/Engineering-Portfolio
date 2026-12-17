@@ -1,0 +1,15 @@
+Reading C:/intelFPGA_lite/18.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -onfinish stop -t 1ps -lib work_gpu -L altera_mf_ver Scene_Model_Selection_TB -do "quit -f" 
+# Start time: 11:39:14 on Dec 04,2026
+# Loading sv_std.std
+# Loading work_gpu.Scene_Model_Selection_TB
+# Loading work_gpu.Scene_Controller
+# ** Warning: (vsim-3017) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Scene_Model_Selection_TB.v(20): [TFMPC] - Too few port connections. Expected 29, found 28.
+#    Time: 0 ps  Iteration: 0  Instance: /Scene_Model_Selection_TB/dut File: C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/scene/Scene_Controller.v
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Scene_Model_Selection_TB.v(20): [TFMPC] - Missing connection for port 'profile_scene_events'.
+# quit -f
+# End time: 11:39:15 on Dec 04,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 2

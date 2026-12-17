@@ -1,0 +1,80 @@
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+Start time: 13:26:23 on Dec 04,2026
+vlog -sv -work work_gpu "+define+GPU_TEXTURE_TDP_SIM" -f verification/rtl.f verification/tb/Animation_TB.v 
+-- Compiling module Flash_Controller
+-- Compiling module Asset_Bootloader
+-- Compiling module Asset_Address_Map
+-- Compiling module Model_Catalog
+-- Compiling module Model_Manager
+-- Compiling module Model_DMA
+-- Compiling module Model_Read_Bridge
+-- Compiling module Geometry_SSRAM_Stream
+-- Compiling module Geometry_Word_Decoder
+-- Compiling module Model_Read_Arbiter_GPU
+-- Compiling module Texture_Cache
+-- Compiling module SSRAM_Access_Arbiter
+-- Compiling module Asset_System
+-- Compiling module GPU_Clock_Generator
+-- Compiling module Reset_Synchronizer
+-- Compiling module Button_Pulse
+-- Compiling module Control_Switch_Sync
+-- Compiling module Boot_Mode_Select
+-- Compiling module Button_ShortLong
+-- Compiling module VGA_RGB332_Adapter
+-- Compiling module VGA_HUD
+-- Compiling module GPU_Performance_Counter
+-- Compiling module Scene_Start_Stretch
+-- Compiling module DE2i150_GPU_Top
+-- Compiling module GPU
+-- Compiling module GPU_Command_Controller
+-- Compiling module GPU_Stage_Registers
+-- Compiling module GPU_Triangle_Area
+-- Compiling module Scene_Render_System
+-- Compiling module Scene_Controller
+-- Compiling module Z_Buffer_BRAM
+-- Compiling module Async_FIFO
+-- Compiling module Framebuffer_Write_Port
+-- Compiling module SSRAM_Framebuffer_Engine
+-- Compiling module SSRAM_Framebuffer_System
+-- Compiling module SSRAM_Fence_Ready_Gate
+-- Compiling module VGA_FIFO_Controller
+-- Compiling module SSRAM_Controller
+-- Compiling module Attribute_Step_Divider
+-- Compiling module Triangle_Attribute_Setup
+-- Compiling module Triangle_Setup
+-- Compiling module Face_Lighting
+-- Compiling module Rotation_Axis
+-- Compiling module Rotation_X
+-- Compiling module SinCos_LUT
+-- Compiling module Vertex_Projector
+-- Compiling module Vertex_Shader
+-- Compiling module fixed_point_product
+-- Compiling module fixed_point_division
+-- Compiling module mul_full_parallel
+-- Compiling module mul_q_fixed_parallel
+-- Compiling module div_q_fixed_parallel
+-- Compiling module Boot_Engine_Gate
+-- Compiling module Hex7Seg
+-- Compiling module Model_Light_Direction
+-- Compiling module Model_Light_Fill
+-- Compiling module Shared_Memory_PHY
+-- Compiling module Memory_Request_CDC
+-- Compiling module Incremental_Interpolator_Pipeline
+-- Compiling module Raster_Pipeline
+-- Compiling module Z_Buffer_Banked
+-- Compiling module Pixel_Shader_Pipeline
+-- Compiling module Framebuffer_Command_Serializer
+-- Compiling module Animation_Timer
+-- Compiling module Animation_Track_Address
+-- Compiling module Animation_Face_Adapter
+-- Compiling module SSRAM_ISSI_Model
+-- Compiling module Memory_PHY_Test_Core
+-- Compiling module PHY_Boot_Harness
+-- Compiling module Animation_TB
+
+Top level modules:
+	DE2i150_GPU_Top
+	PHY_Boot_Harness
+	Animation_TB
+End time: 13:26:23 on Dec 04,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

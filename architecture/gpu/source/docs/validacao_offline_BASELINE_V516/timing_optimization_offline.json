@@ -1,0 +1,14 @@
+{
+  "status": "PASS_SOFTWARE_MODEL",
+  "dda_vectors": 30000,
+  "dda_candidate_checks": 60000,
+  "carry_combinations": 4,
+  "elastic_cycles": 150000,
+  "elastic_transitions": 8,
+  "pushes": 56447,
+  "pops": 56290,
+  "reset_events": 151,
+  "continuous_cycles": 1024,
+  "rtl": "PENDING",
+  "quartus": "PENDING"
+}

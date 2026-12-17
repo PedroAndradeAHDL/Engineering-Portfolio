@@ -1,0 +1,20 @@
+Fitter Status : Successful - Fri Dec 04 11:22:02 2026
+Quartus Prime Version : 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+Revision Name : _GPU
+Top-level Entity Name : DE2i150_GPU_Top
+Family : Cyclone IV GX
+Device : EP4CGX150DF31C7
+Timing Models : Final
+Total logic elements : 97,085 / 149,760 ( 65 % )
+    Total combinational functions : 91,713 / 149,760 ( 61 % )
+    Dedicated logic registers : 36,449 / 149,760 ( 24 % )
+Total registers : 36580
+Total pins : 202 / 508 ( 40 % )
+Total virtual pins : 0
+Total memory bits : 5,601,188 / 6,635,520 ( 84 % )
+Embedded Multiplier 9-bit elements : 442 / 720 ( 61 % )
+Total GXB Receiver Channel PCS : 0 / 8 ( 0 % )
+Total GXB Receiver Channel PMA : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PCS : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PMA : 0 / 8 ( 0 % )
+Total PLLs : 2 / 8 ( 25 % )

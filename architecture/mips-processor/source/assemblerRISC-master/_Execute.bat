@@ -1,0 +1,1 @@
+.\assembler.exe xxx.asm 1 output.hex

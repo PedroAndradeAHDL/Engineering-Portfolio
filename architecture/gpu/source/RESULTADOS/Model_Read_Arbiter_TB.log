@@ -1,0 +1,20 @@
+Reading C:/intelFPGA_lite/18.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -onfinish stop -t 1ps -lib work_gpu -L altera_mf_ver Model_Read_Arbiter_TB -do "onerror {quit -code 1}; run -all; quit -f" 
+# Start time: 11:39:30 on Dec 04,2026
+# Loading sv_std.std
+# Loading work_gpu.Model_Read_Arbiter_TB
+# Loading work_gpu.Model_Read_Arbiter_GPU
+# onerror {quit -code 1}
+#  Warning: onerror command for use within macro
+#  run -all
+# PASS_READ_ARBITER priority=DMA no_overlap response_owner=OK
+# ** Note: $stop    : C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Model_Read_Arbiter_TB.v(47)
+#    Time: 150 ns  Iteration: 1  Instance: /Model_Read_Arbiter_TB
+# Break in Module Model_Read_Arbiter_TB at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Model_Read_Arbiter_TB.v line 47
+# Stopped at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Model_Read_Arbiter_TB.v line 47
+#  quit -f
+# End time: 11:39:30 on Dec 04,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0

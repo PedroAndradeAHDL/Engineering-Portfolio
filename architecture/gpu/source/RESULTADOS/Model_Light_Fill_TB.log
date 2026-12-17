@@ -1,0 +1,22 @@
+Reading C:/intelFPGA_lite/18.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -onfinish stop -t 1ps -lib work_gpu -L altera_mf_ver Model_Light_Fill_TB -do "onerror {quit -code 1}; run -all; quit -f" 
+# Start time: 11:39:31 on Dec 04,2026
+# Loading sv_std.std
+# Loading work_gpu.Model_Light_Fill_TB
+# Loading work_gpu.Face_Lighting
+# Loading work_gpu.Model_Light_Fill
+# Loading work_gpu.mul_full_parallel
+# onerror {quit -code 1}
+#  Warning: onerror command for use within macro
+#  run -all
+# PASS_LIGHT_FILL signed_dot and selective ambient
+# ** Note: $stop    : C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Model_Light_Fill_TB.v(49)
+#    Time: 210 ns  Iteration: 1  Instance: /Model_Light_Fill_TB
+# Break in Module Model_Light_Fill_TB at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Model_Light_Fill_TB.v line 49
+# Stopped at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Model_Light_Fill_TB.v line 49
+#  quit -f
+# End time: 11:39:32 on Dec 04,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0

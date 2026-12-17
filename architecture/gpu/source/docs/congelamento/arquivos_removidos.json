@@ -1,0 +1,302 @@
+[
+  {
+    "path": "assets/desktop.ini",
+    "bytes": 106,
+    "sha256": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046"
+  },
+  {
+    "path": "constraints/desktop.ini",
+    "bytes": 106,
+    "sha256": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046"
+  },
+  {
+    "path": "desktop.ini",
+    "bytes": 106,
+    "sha256": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046"
+  },
+  {
+    "path": "docs/desktop.ini",
+    "bytes": 106,
+    "sha256": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046"
+  },
+  {
+    "path": "docs/validacao_offline_BASELINE_V516/desktop.ini",
+    "bytes": 106,
+    "sha256": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046"
+  },
+  {
+    "path": "incremental_db/README",
+    "bytes": 653,
+    "sha256": "bd005f0652ca29160c77642b084b3f6b3ba88c474095d862e5d0a0c7879814b4"
+  },
+  {
+    "path": "incremental_db/compiled_partitions/_GPU.db_info",
+    "bytes": 140,
+    "sha256": "fb6842d03ad595333a3cad1cff18c010963d7c730b99b61e0068f7ce3cd7c84c"
+  },
+  {
+    "path": "incremental_db/compiled_partitions/_GPU.root_partition.cmp.ammdb",
+    "bytes": 85392,
+    "sha256": "de337a79982faffaf49225ff77bf6ba87e12cf33bef5011367da5f7f668e53ca"
+  },
+  {
+    "path": "incremental_db/compiled_partitions/_GPU.root_partition.cmp.cdb",
+    "bytes": 4939980,
+    "sha256": "548dc430a9c21d5ffe82967c77d9cbd7f0876a6b5fe8f2952f4179fdea28372e"
+  },
+  {
+    "path": "incremental_db/compiled_partitions/_GPU.root_partition.cmp.dfp",
+    "bytes": 33,
+    "sha256": "a6ae55c17174b65af6de0b1e51c4edc823941aae2a58b293fa6f28b016738c04"
+  },
+  {
+    "path": "incremental_db/compiled_partitions/_GPU.root_partition.cmp.hdb",
+    "bytes": 2137191,
+    "sha256": "9730963e66b4c70f68c00625d763973b7f23bcb324366a3dc8bd40b09b940f88"
+  },
+  {
+    "path": "incremental_db/compiled_partitions/_GPU.root_partition.cmp.logdb",
+    "bytes": 53506,
+    "sha256": "90a8bbc803efb8a7ec037050366094fdf6bbb15c12a654f07efce6129bfb651c"
+  },
+  {
+    "path": "incremental_db/compiled_partitions/_GPU.root_partition.cmp.rcfdb",
+    "bytes": 11437271,
+    "sha256": "869834ac99f99f593b3e052e63b14d17f5fb0ddd4268690758bd2dd938407418"
+  },
+  {
+    "path": "incremental_db/compiled_partitions/_GPU.root_partition.map.cdb",
+    "bytes": 3704500,
+    "sha256": "2ed3deb10b956a6ec6a350f9581f68f485ca11770e60289f677f7cf7ec3e3f58"
+  },
+  {
+    "path": "incremental_db/compiled_partitions/_GPU.root_partition.map.dpi",
+    "bytes": 48916,
+    "sha256": "5df0162099f612c5c2e4111a2bb4103e0c477d3fc9e8aeabf2cbf7ec5b1fe591"
+  },
+  {
+    "path": "incremental_db/compiled_partitions/_GPU.root_partition.map.hbdb.cdb",
+    "bytes": 3559,
+    "sha256": "fd6f2b867a73197c76710a24cf89b1721f6b77f4ffcb220ce36aa4e7168657a2"
+  },
+  {
+    "path": "incremental_db/compiled_partitions/_GPU.root_partition.map.hbdb.hb_info",
+    "bytes": 52,
+    "sha256": "0c088473313f2fc0371ed23abf7d7980097adef2ab41e2fa0bc0f1b7a9a51f1c"
+  },
+  {
+    "path": "incremental_db/compiled_partitions/_GPU.root_partition.map.hbdb.hdb",
+    "bytes": 1863436,
+    "sha256": "560e884f2a1d74ce6cc908db0d90585d7e4925cab8e15e0a1b7030444e16d640"
+  },
+  {
+    "path": "incremental_db/compiled_partitions/_GPU.root_partition.map.hbdb.sig",
+    "bytes": 32,
+    "sha256": "26a0e8faf214d69862c02a53a455976143ed1cdce7a4c7cf78bebbe050f30b26"
+  },
+  {
+    "path": "incremental_db/compiled_partitions/_GPU.root_partition.map.hdb",
+    "bytes": 1793072,
+    "sha256": "765877b868c9d13e53d447e954442c6b0f0fefebe62dceca45e16abf6342d00a"
+  },
+  {
+    "path": "incremental_db/compiled_partitions/_GPU.root_partition.map.kpt",
+    "bytes": 1240108,
+    "sha256": "a88469b49be512e8309b9463edc1fcfaa333ddcd60ddbb3a9277ca3f456a84cd"
+  },
+  {
+    "path": "incremental_db/compiled_partitions/_GPU.rrp.hdb",
+    "bytes": 1745947,
+    "sha256": "14b3d389187ae3cc6aeec47d1c57c2f8db9a984caee986ea46c9ba46602835f8"
+  },
+  {
+    "path": "rtl/assets/animation/desktop.ini",
+    "bytes": 106,
+    "sha256": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046"
+  },
+  {
+    "path": "rtl/assets/boot/desktop.ini",
+    "bytes": 106,
+    "sha256": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046"
+  },
+  {
+    "path": "rtl/assets/desktop.ini",
+    "bytes": 106,
+    "sha256": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046"
+  },
+  {
+    "path": "rtl/assets/stream/desktop.ini",
+    "bytes": 106,
+    "sha256": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046"
+  },
+  {
+    "path": "rtl/common/arithmetic/desktop.ini",
+    "bytes": 106,
+    "sha256": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046"
+  },
+  {
+    "path": "rtl/common/cdc/desktop.ini",
+    "bytes": 106,
+    "sha256": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046"
+  },
+  {
+    "path": "rtl/common/desktop.ini",
+    "bytes": 106,
+    "sha256": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046"
+  },
+  {
+    "path": "rtl/desktop.ini",
+    "bytes": 106,
+    "sha256": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046"
+  },
+  {
+    "path": "rtl/graphics/core/desktop.ini",
+    "bytes": 106,
+    "sha256": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046"
+  },
+  {
+    "path": "rtl/graphics/depth/desktop.ini",
+    "bytes": 106,
+    "sha256": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046"
+  },
+  {
+    "path": "rtl/graphics/desktop.ini",
+    "bytes": 106,
+    "sha256": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046"
+  },
+  {
+    "path": "rtl/graphics/pixel/desktop.ini",
+    "bytes": 106,
+    "sha256": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046"
+  },
+  {
+    "path": "rtl/graphics/raster/desktop.ini",
+    "bytes": 106,
+    "sha256": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046"
+  },
+  {
+    "path": "rtl/graphics/triangle/desktop.ini",
+    "bytes": 106,
+    "sha256": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046"
+  },
+  {
+    "path": "rtl/graphics/vertex/desktop.ini",
+    "bytes": 106,
+    "sha256": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046"
+  },
+  {
+    "path": "rtl/memory/arbiter/desktop.ini",
+    "bytes": 106,
+    "sha256": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046"
+  },
+  {
+    "path": "rtl/memory/desktop.ini",
+    "bytes": 106,
+    "sha256": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046"
+  },
+  {
+    "path": "rtl/memory/framebuffer/desktop.ini",
+    "bytes": 106,
+    "sha256": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046"
+  },
+  {
+    "path": "rtl/memory/interface/desktop.ini",
+    "bytes": 106,
+    "sha256": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046"
+  },
+  {
+    "path": "rtl/memory/video/desktop.ini",
+    "bytes": 106,
+    "sha256": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046"
+  },
+  {
+    "path": "rtl/platform/clock_reset/desktop.ini",
+    "bytes": 106,
+    "sha256": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046"
+  },
+  {
+    "path": "rtl/platform/desktop.ini",
+    "bytes": 106,
+    "sha256": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046"
+  },
+  {
+    "path": "rtl/platform/display/desktop.ini",
+    "bytes": 106,
+    "sha256": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046"
+  },
+  {
+    "path": "rtl/platform/input/desktop.ini",
+    "bytes": 106,
+    "sha256": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046"
+  },
+  {
+    "path": "rtl/scene/desktop.ini",
+    "bytes": 106,
+    "sha256": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046"
+  },
+  {
+    "path": "scripts/__pycache__/build_benchmark_assets.cpython-313.pyc",
+    "bytes": 9809,
+    "sha256": "5784e56df6c1ff6c6d7975ce08db38b974ecc9af49f9b2f3a3548c46ce3b5820"
+  },
+  {
+    "path": "scripts/__pycache__/pipeline_fingerprint.cpython-313.pyc",
+    "bytes": 3239,
+    "sha256": "1ab748f1e585f206017451c646e57ed7f44eba0484cede45d57f2b50e6e1c9c4"
+  },
+  {
+    "path": "scripts/desktop.ini",
+    "bytes": 106,
+    "sha256": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046"
+  },
+  {
+    "path": "verification/data/desktop.ini",
+    "bytes": 106,
+    "sha256": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046"
+  },
+  {
+    "path": "verification/desktop.ini",
+    "bytes": 106,
+    "sha256": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046"
+  },
+  {
+    "path": "verification/models/desktop.ini",
+    "bytes": 106,
+    "sha256": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046"
+  },
+  {
+    "path": "verification/tb/desktop.ini",
+    "bytes": 106,
+    "sha256": "fcaa25beb7d612d538bd1ca496a0057d9f7f4488614b426e786949362d231046"
+  },
+  {
+    "path": "work_gpu/_info",
+    "bytes": 22887,
+    "sha256": "50f2b62dc0781b89b2a3c0215d5ecc25c3812b3aa1fe80342c4ef3c2eca17fbb"
+  },
+  {
+    "path": "work_gpu/_lib.qdb",
+    "bytes": 81920,
+    "sha256": "7670d515c9c2a02e10992783eec0be3dc07a73faa20456c915e0b0e3f0619397"
+  },
+  {
+    "path": "work_gpu/_lib1_0.qdb",
+    "bytes": 73728,
+    "sha256": "142c110846c522331fe1b98fdb106638ffbdf8a4d4fb1be964faa5eed00ab5f8"
+  },
+  {
+    "path": "work_gpu/_lib1_0.qpg",
+    "bytes": 5447680,
+    "sha256": "bc4e1fbeedb14972ad304ab7e73e6c553b53586c11002d035c731908254e14c8"
+  },
+  {
+    "path": "work_gpu/_lib1_0.qtl",
+    "bytes": 836153,
+    "sha256": "5e966dcd2ce6fe033429a27503ab30746c07e252ef10de7b37b8119d293b9d97"
+  },
+  {
+    "path": "work_gpu/_vmake",
+    "bytes": 29,
+    "sha256": "d287f8a335408d3f94fea840ad628f2cbed3775952c49131049ef8f60fd337c9"
+  }
+]

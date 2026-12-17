@@ -1,0 +1,16 @@
+{
+  "status": "PASS_SOFTWARE_MODEL",
+  "masks": 65536,
+  "group_cases": 196608,
+  "aligned_group_distribution": {
+    "0": 1,
+    "1": 60,
+    "2": 1350,
+    "3": 13500,
+    "4": 50625
+  },
+  "old_cycles": 983040,
+  "new_cycles": 393090,
+  "rtl": "PENDING",
+  "quartus": "PENDING"
+}

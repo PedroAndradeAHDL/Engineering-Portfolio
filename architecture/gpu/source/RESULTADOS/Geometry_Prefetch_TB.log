@@ -1,0 +1,24 @@
+Reading C:/intelFPGA_lite/18.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -onfinish stop -t 1ps -lib work_gpu -L altera_mf_ver Geometry_Prefetch_TB -do "onerror {quit -code 1}; run -all; quit -f" 
+# Start time: 11:39:34 on Dec 04,2026
+# Loading sv_std.std
+# Loading work_gpu.Geometry_Prefetch_TB
+# Loading work_gpu.Geometry_SSRAM_Stream
+# Loading work_gpu.Asset_Address_Map
+# Loading work_gpu.Model_Read_Arbiter_GPU
+# Loading work_gpu.Model_Read_Bridge
+# Loading work_gpu.Async_FIFO
+# onerror {quit -code 1}
+#  Warning: onerror command for use within macro
+#  run -all
+# PASS_GEOMETRY_PREFETCH window8 queue32 boundary wrap switch dma reset exact_faces
+# ** Note: $stop    : C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Geometry_Prefetch_TB.v(103)
+#    Time: 98700 ns  Iteration: 1  Instance: /Geometry_Prefetch_TB
+# Break in Module Geometry_Prefetch_TB at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Geometry_Prefetch_TB.v line 103
+# Stopped at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Geometry_Prefetch_TB.v line 103
+#  quit -f
+# End time: 11:39:35 on Dec 04,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0

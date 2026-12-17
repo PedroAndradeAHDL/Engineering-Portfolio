@@ -1,0 +1,24 @@
+Reading C:/intelFPGA_lite/18.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -onfinish stop -t 1ps -lib work_gpu -L altera_mf_ver Memory_Request_CDC_TB -do "onerror {quit -code 1}; run -all; quit -f" 
+# Start time: 11:39:27 on Dec 04,2026
+# Loading sv_std.std
+# Loading work_gpu.Memory_Request_CDC_TB
+# Loading work_gpu.Memory_Request_CDC
+# Loading work_gpu.Async_FIFO
+# ** Warning: (vsim-3017) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Memory_Request_CDC_TB.v(22): [TFMPC] - Too few port connections. Expected 14, found 13.
+#    Time: 0 ps  Iteration: 0  Instance: /Memory_Request_CDC_TB/dut File: C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/assets/stream/Memory_Request_CDC.v
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Memory_Request_CDC_TB.v(22): [TFMPC] - Missing connection for port 'fifo_reset_n'.
+# onerror {quit -code 1}
+#  Warning: onerror command for use within macro
+#  run -all
+# PASS_REQUEST_CDC reset_inflight=OK transactions=128
+# ** Note: $stop    : C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Memory_Request_CDC_TB.v(86)
+#    Time: 22199112 ps  Iteration: 1  Instance: /Memory_Request_CDC_TB
+# Break in Module Memory_Request_CDC_TB at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Memory_Request_CDC_TB.v line 86
+# Stopped at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Memory_Request_CDC_TB.v line 86
+#  quit -f
+# End time: 11:39:27 on Dec 04,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 2

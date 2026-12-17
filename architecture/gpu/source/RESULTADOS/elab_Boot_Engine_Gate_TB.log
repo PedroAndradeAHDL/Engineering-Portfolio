@@ -1,0 +1,19 @@
+Reading C:/intelFPGA_lite/18.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -onfinish stop -t 1ps -lib work_gpu -L altera_mf_ver Boot_Engine_Gate_TB -do "quit -f" 
+# Start time: 11:39:12 on Dec 04,2026
+# Loading sv_std.std
+# Loading work_gpu.Boot_Engine_Gate_TB
+# Loading work_gpu.Boot_Engine_Gate
+# Loading work_gpu.SSRAM_Access_Arbiter
+# ** Warning: (vsim-3017) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Boot_Engine_Gate_TB.v(30): [TFMPC] - Too few port connections. Expected 36, found 32.
+#    Time: 0 ps  Iteration: 0  Instance: /Boot_Engine_Gate_TB/dut_arbiter File: C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/rtl/memory/arbiter/SSRAM_Access_Arbiter.v
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Boot_Engine_Gate_TB.v(30): [TFMPC] - Missing connection for port 'e_req_native'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Boot_Engine_Gate_TB.v(30): [TFMPC] - Missing connection for port 'e_req_extra'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Boot_Engine_Gate_TB.v(30): [TFMPC] - Missing connection for port 'mem_req_native'.
+# ** Warning: (vsim-3722) C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Boot_Engine_Gate_TB.v(30): [TFMPC] - Missing connection for port 'mem_req_extra'.
+# quit -f
+# End time: 11:39:13 on Dec 04,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 5

@@ -1,0 +1,126 @@
+----------------
+; Command Info ;
+----------------
+Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.382 
+
+Tcl Command:
+    report_timing -hold -file C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/CDC_SW16_hold.rpt -from [get_registers {*Boot_Mode_Select:u_boot_mode|mode_meta}] -to [get_registers {*Boot_Mode_Select:u_boot_mode|mode_sync}] -npaths 1 -detail full_path
+
+Options:
+    -from [get_registers {*Boot_Mode_Select:u_boot_mode|mode_meta}] 
+    -to [get_registers {*Boot_Mode_Select:u_boot_mode|mode_sync}] 
+    -hold 
+    -npaths 1 
+    -detail full_path 
+    -file {C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/RESULTADOS/PHY_GPU_110MHZ/timing/SLOW_0/CDC_SW16_hold.rpt} 
+
+Delay Model:
+    Slow 1200mV 0C Model
+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Summary of Paths                                                                                                                                                                                                           ;
++-------+----------------------------------------+----------------------------------------+--------------------------------------------+--------------------------------------------+--------------+------------+------------+
+; Slack ; From Node                              ; To Node                                ; Launch Clock                               ; Latch Clock                                ; Relationship ; Clock Skew ; Data Delay ;
++-------+----------------------------------------+----------------------------------------+--------------------------------------------+--------------------------------------------+--------------+------------+------------+
+; 0.382 ; Boot_Mode_Select:u_boot_mode|mode_meta ; Boot_Mode_Select:u_boot_mode|mode_sync ; u_pll|u_gpu_pll|auto_generated|pll1|clk[0] ; u_pll|u_gpu_pll|auto_generated|pll1|clk[0] ; 0.000        ; 0.082      ; 0.635      ;
++-------+----------------------------------------+----------------------------------------+--------------------------------------------+--------------------------------------------+--------------+------------+------------+
+
+Path #1: Hold slack is 0.382 
+===============================================================================
++-----------------------------------------------------------------+
+; Path Summary                                                    ;
++--------------------+--------------------------------------------+
+; Property           ; Value                                      ;
++--------------------+--------------------------------------------+
+; From Node          ; Boot_Mode_Select:u_boot_mode|mode_meta     ;
+; To Node            ; Boot_Mode_Select:u_boot_mode|mode_sync     ;
+; Launch Clock       ; u_pll|u_gpu_pll|auto_generated|pll1|clk[0] ;
+; Latch Clock        ; u_pll|u_gpu_pll|auto_generated|pll1|clk[0] ;
+; Data Arrival Time  ; 0.743                                      ;
+; Data Required Time ; 0.361                                      ;
+; Slack              ; 0.382                                      ;
++--------------------+--------------------------------------------+
+
++-------------------------------------------------------------------------------------+
+; Statistics                                                                          ;
++------------------------+-------+-------+-------------+------------+--------+--------+
+; Property               ; Value ; Count ; Total Delay ; % of Total ; Min    ; Max    ;
++------------------------+-------+-------+-------------+------------+--------+--------+
+; Hold Relationship      ; 0.000 ;       ;             ;            ;        ;        ;
+; Clock Skew             ; 0.082 ;       ;             ;            ;        ;        ;
+; Data Delay             ; 0.635 ;       ;             ;            ;        ;        ;
+; Number of Logic Levels ;       ; 1     ;             ;            ;        ;        ;
+; Physical Delays        ;       ;       ;             ;            ;        ;        ;
+;  Arrival Path          ;       ;       ;             ;            ;        ;        ;
+;   Clock                ;       ;       ;             ;            ;        ;        ;
+;    IC                  ;       ; 4     ; 6.011       ; 84         ; 0.000  ; 2.423  ;
+;    Cell                ;       ; 4     ; 1.131       ; 16         ; 0.000  ; 0.624  ;
+;    PLL Compensation    ;       ; 1     ; -7.034      ; 0          ; -7.034 ; -7.034 ;
+;   Data                 ;       ;       ;             ;            ;        ;        ;
+;    IC                  ;       ; 2     ; 0.221       ; 35         ; 0.000  ; 0.221  ;
+;    Cell                ;       ; 3     ; 0.201       ; 32         ; 0.000  ; 0.139  ;
+;    uTco                ;       ; 1     ; 0.213       ; 34         ; 0.213  ; 0.213  ;
+;  Required Path         ;       ;       ;             ;            ;        ;        ;
+;   Clock                ;       ;       ;             ;            ;        ;        ;
+;    IC                  ;       ; 4     ; 6.261       ; 84         ; 0.000  ; 2.524  ;
+;    Cell                ;       ; 4     ; 1.170       ; 16         ; 0.000  ; 0.624  ;
+;    PLL Compensation    ;       ; 1     ; -6.858      ; 0          ; -6.858 ; -6.858 ;
++------------------------+-------+-------+-------------+------------+--------+--------+
+Note: Negative delays are omitted from totals when calculating percentages
+
++------------------------------------------------------------------------------------------------------------------------+
+; Data Arrival Path                                                                                                      ;
++----------+----------+----+------+--------+--------------------+--------------------------------------------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location           ; Element                                                ;
++----------+----------+----+------+--------+--------------------+--------------------------------------------------------+
+; 0.000    ; 0.000    ;    ;      ;        ;                    ; launch edge time                                       ;
+; 0.108    ; 0.108    ;    ;      ;        ;                    ; clock path                                             ;
+;   0.000  ;   0.000  ;    ;      ;        ;                    ; source latency                                         ;
+;   0.000  ;   0.000  ;    ;      ; 1      ; PIN_AJ16           ; CLOCK_50                                               ;
+;   0.000  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X57_Y0_N8   ; CLOCK_50~input|i                                       ;
+;   0.624  ;   0.624  ; RR ; CELL ; 2      ; IOIBUF_X57_Y0_N8   ; CLOCK_50~input|o                                       ;
+;   3.047  ;   2.423  ; RR ; IC   ; 1      ; PLL_1              ; u_pll|u_gpu_pll|auto_generated|pll1|inclk[0]           ;
+;   -3.987 ;   -7.034 ; RR ; COMP ; 3      ; PLL_1              ; u_pll|u_gpu_pll|auto_generated|pll1|observablevcoout   ;
+;   -3.987 ;   0.000  ; RR ; CELL ; 1      ; PLL_1              ; u_pll|u_gpu_pll|auto_generated|pll1|clk[0]             ;
+;   -1.890 ;   2.097  ; RR ; IC   ; 1      ; CLKCTRL_G29        ; u_pll|u_gpu_pll|auto_generated|clk[0]~clkctrl|inclk[0] ;
+;   -1.890 ;   0.000  ; RR ; CELL ; 36048  ; CLKCTRL_G29        ; u_pll|u_gpu_pll|auto_generated|clk[0]~clkctrl|outclk   ;
+;   -0.399 ;   1.491  ; RR ; IC   ; 1      ; FF_X51_Y85_N19     ; u_boot_mode|mode_meta|clk                              ;
+;   0.108  ;   0.507  ; RR ; CELL ; 1      ; FF_X51_Y85_N19     ; Boot_Mode_Select:u_boot_mode|mode_meta                 ;
+; 0.743    ; 0.635    ;    ;      ;        ;                    ; data path                                              ;
+;   0.321  ;   0.213  ;    ; uTco ; 1      ; FF_X51_Y85_N19     ; Boot_Mode_Select:u_boot_mode|mode_meta                 ;
+;   0.321  ;   0.000  ; RR ; CELL ; 1      ; FF_X51_Y85_N19     ; u_boot_mode|mode_meta|q                                ;
+;   0.542  ;   0.221  ; RR ; IC   ; 1      ; LCCOMB_X51_Y85_N12 ; u_boot_mode|mode_sync~feeder|datad                     ;
+;   0.681  ;   0.139  ; RR ; CELL ; 1      ; LCCOMB_X51_Y85_N12 ; u_boot_mode|mode_sync~feeder|combout                   ;
+;   0.681  ;   0.000  ; RR ; IC   ; 1      ; FF_X51_Y85_N13     ; u_boot_mode|mode_sync|d                                ;
+;   0.743  ;   0.062  ; RR ; CELL ; 1      ; FF_X51_Y85_N13     ; Boot_Mode_Select:u_boot_mode|mode_sync                 ;
++----------+----------+----+------+--------+--------------------+--------------------------------------------------------+
+
++----------------------------------------------------------------------------------------------------------------------+
+; Data Required Path                                                                                                   ;
++----------+----------+----+------+--------+------------------+--------------------------------------------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location         ; Element                                                ;
++----------+----------+----+------+--------+------------------+--------------------------------------------------------+
+; 0.000    ; 0.000    ;    ;      ;        ;                  ; latch edge time                                        ;
+; 0.190    ; 0.190    ;    ;      ;        ;                  ; clock path                                             ;
+;   0.000  ;   0.000  ;    ;      ;        ;                  ; source latency                                         ;
+;   0.000  ;   0.000  ;    ;      ; 1      ; PIN_AJ16         ; CLOCK_50                                               ;
+;   0.000  ;   0.000  ; RR ; IC   ; 1      ; IOIBUF_X57_Y0_N8 ; CLOCK_50~input|i                                       ;
+;   0.624  ;   0.624  ; RR ; CELL ; 2      ; IOIBUF_X57_Y0_N8 ; CLOCK_50~input|o                                       ;
+;   3.148  ;   2.524  ; RR ; IC   ; 1      ; PLL_1            ; u_pll|u_gpu_pll|auto_generated|pll1|inclk[0]           ;
+;   -3.710 ;   -6.858 ; RR ; COMP ; 3      ; PLL_1            ; u_pll|u_gpu_pll|auto_generated|pll1|observablevcoout   ;
+;   -3.710 ;   0.000  ; RR ; CELL ; 1      ; PLL_1            ; u_pll|u_gpu_pll|auto_generated|pll1|clk[0]             ;
+;   -1.526 ;   2.184  ; RR ; IC   ; 1      ; CLKCTRL_G29      ; u_pll|u_gpu_pll|auto_generated|clk[0]~clkctrl|inclk[0] ;
+;   -1.526 ;   0.000  ; RR ; CELL ; 36048  ; CLKCTRL_G29      ; u_pll|u_gpu_pll|auto_generated|clk[0]~clkctrl|outclk   ;
+;   0.027  ;   1.553  ; RR ; IC   ; 1      ; FF_X51_Y85_N13   ; u_boot_mode|mode_sync|clk                              ;
+;   0.573  ;   0.546  ; RR ; CELL ; 1      ; FF_X51_Y85_N13   ; Boot_Mode_Select:u_boot_mode|mode_sync                 ;
+;   0.190  ;   -0.383 ;    ;      ;        ;                  ; clock pessimism removed                                ;
+; 0.190    ; 0.000    ;    ;      ;        ;                  ; clock uncertainty                                      ;
+; 0.361    ; 0.171    ;    ; uTh  ; 1      ; FF_X51_Y85_N13   ; Boot_Mode_Select:u_boot_mode|mode_sync                 ;
++----------+----------+----+------+--------+------------------+--------------------------------------------------------+
+
+----------------------------
+; Extra Fitter Information ;
+----------------------------
+HTML report is unavailable in plain text report export.
+
+

@@ -1,0 +1,13 @@
+db/
+incremental_db/
+output_files/
+RESULTADOS/
+GRAVACAO_FPGA/
+work_gpu/
+sim_workers_*/
+*.qws
+*.qdf
+*.wlf
+transcript
+modelsim.ini
+__pycache__/

@@ -1,0 +1,15 @@
+[PASS] Preflight: 42 fontes, nomes de modulos e marcadores PASS conferidos.
+[PASS] Preflight: 6 ROMs de TB comportam exatamente 768282 palavras da BIN.
+[MODELSIM] Texture: Intel altera_mf_ver TDP
+[MODELSIM] Binarios: C:\intelFPGA_lite\18.1\modelsim_ase\win32aloem
+[PASS] Compilacao RTL + 1 testbenches
+[MODELSIM] 1 workers (limite MODELSIM_WORKERS; padrao 14).
+[MODELSIM] Escalonamento ponderado: pesado=1 medio=1 leve=1 (orcamento=1).
+[ELABORANDO] Animation_TB
+[OK] elab Animation_TB (1.0 s)
+[PASS] Elaboracao antecipada de 1 testbenches
+[EXECUTANDO] Animation_TB
+[OK] run Animation_TB (1.8 s)
+[PASS] Animation_TB
+[TEMPO] Elaboracao + simulacao: 2.8 s
+[PASS] 1 testbenches do ModelSim aprovados.

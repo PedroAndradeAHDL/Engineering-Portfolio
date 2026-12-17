@@ -1,0 +1,49 @@
+MEMORY
+{
+    ROM (rx)  : ORIGIN = 0x00000000, LENGTH = 0x00090
+    RAM (rwx) : ORIGIN = 0x00000000, LENGTH = 0x00018
+}
+
+SECTIONS
+{
+    .text :
+    {
+        *(.boot)
+        *(.text*)
+        *(.rodata*)
+
+        _etext = .;      /* Fim do código na ROM */
+    } > ROM
+
+    /*
+     * O '>' aponta para onde os dados rodarão (RAM 0x0)
+     * O 'AT' aponta para onde os dados ficarão guardados
+     * (ROM logo após o código)
+     */
+    .data : AT (_etext)
+    {
+        _sdata = .;
+
+        *(.data*)
+
+        _edata = .;
+    } > RAM
+
+    .bss :
+    {
+        _sbss = .;
+
+        *(.bss*)
+        *(COMMON)
+
+        _ebss = .;
+    } > RAM
+
+    /* ... restante do heap e stack ... */
+}
+
+
+
+
+
+https://riscvasm.lucasteske.dev/

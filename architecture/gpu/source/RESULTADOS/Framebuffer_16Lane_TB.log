@@ -1,0 +1,23 @@
+Reading C:/intelFPGA_lite/18.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -onfinish stop -t 1ps -lib work_gpu -L altera_mf_ver Framebuffer_16Lane_TB -do "onerror {quit -code 1}; run -all; quit -f" 
+# Start time: 12:38:13 on Dec 04,2026
+# Loading sv_std.std
+# Loading work_gpu.Framebuffer_16Lane_TB
+# Loading work_gpu.Framebuffer_Write_Port
+# Loading work_gpu.Async_FIFO
+# Loading work_gpu.Framebuffer_Command_Serializer
+# onerror {quit -code 1}
+#  Warning: onerror command for use within macro
+#  run -all
+# BUFFER_FULL_CYCLES=2571 SIMULTANEOUS_PUSH_POP=1770
+# PASS_FB16 all_65536_masks clear fence swap stalls reset elastic_buffer
+# ** Note: $stop    : C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Framebuffer_16Lane_TB.v(139)
+#    Time: 2186054100 ps  Iteration: 1  Instance: /Framebuffer_16Lane_TB
+# Break in Module Framebuffer_16Lane_TB at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Framebuffer_16Lane_TB.v line 139
+# Stopped at C:/Users/__Arsthon_Allow/_OffLine_Folder/GPU_V517/verification/tb/Framebuffer_16Lane_TB.v line 139
+#  quit -f
+# End time: 12:38:16 on Dec 04,2026, Elapsed time: 0:00:03
+# Errors: 0, Warnings: 0
